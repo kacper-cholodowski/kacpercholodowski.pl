@@ -32,18 +32,18 @@ function Card({ t }: { t: Testimonial }) {
   const long = t.text.length > 240;
   const initials = t.name.split(" ").map((w) => w[0]).slice(0, 2).join("").toUpperCase();
   return (
-    <figure className="flex h-full flex-col rounded-lg border border-bone/10 bg-graphite p-7 transition-colors duration-500 hover:border-bone/25 sm:p-8">
+    <figure className="flex h-full flex-col rounded-lg border border-bone/10 bg-graphite p-4 lg:p-7 transition-colors duration-500 hover:border-bone/25 lg:p-8">
       <div className="flex items-center justify-between">
         <Stars />
         <Quote className="h-5 w-5 text-sage/70" strokeWidth={1.3} aria-hidden />
       </div>
-      <blockquote className={`mt-6 flex-1 text-[0.95rem] leading-[1.75] text-bone/85 ${long && !open ? "line-clamp-6" : ""}`}>{t.text}</blockquote>
+      <blockquote className={`mt-3 lg:mt-6 flex-1 text-[0.95rem] leading-[1.75] text-bone/85 ${long && !open ? "line-clamp-6" : ""}`}>{t.text}</blockquote>
       {long && (
         <button type="button" onClick={() => setOpen((v) => !v)} className="mt-3 self-start text-[0.78rem] font-semibold text-sage hover:underline">
           {open ? "Zwiń" : "Czytaj całość"}
         </button>
       )}
-      <figcaption className="mt-8 flex items-center gap-3 border-t border-bone/10 pt-5">
+      <figcaption className="mt-4 lg:mt-8 flex items-center gap-3 border-t border-bone/10 pt-5">
         <span aria-hidden className="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-forest font-display text-[0.7rem] font-bold text-sage">{initials}</span>
         <span className="flex-1">
           <span className="block text-[0.9rem] font-semibold">{t.name}</span>
@@ -105,11 +105,11 @@ export default function Testimonials() {
   return (
     <section id="opinie" aria-labelledby="t-title" className="grain relative overflow-hidden bg-ink py-24 text-bone sm:py-32 lg:py-36">
       <div className="container-x">
-        <div className="flex flex-col gap-10 lg:flex-row lg:items-end lg:justify-between">
+        <div className="flex flex-col gap-4 lg:gap-10 lg:flex-row lg:items-end lg:justify-between">
           <SectionHeading id="t-title" index="07" label="Opinie" lines={["Co mówią moi", "podopieczni?"]} accentFrom={1} size="lg" />
 
           <Reveal delay={0.2}>
-            <a href={site.google.url} target="_blank" rel="noopener noreferrer" className="group flex items-center gap-5 rounded-lg border border-bone/10 bg-graphite px-6 py-5 transition-colors hover:border-sage/50">
+            <a href={site.google.url} target="_blank" rel="noopener noreferrer" className="group flex items-center gap-5 rounded-lg border border-bone/10 bg-graphite px-4 py-3 lg:px-6 lg:py-5 transition-colors hover:border-sage/50">
               <GoogleMark className="h-8 w-8" />
               <span>
                 <span className="flex items-baseline gap-3">
@@ -129,7 +129,7 @@ export default function Testimonials() {
         <ul
           ref={track}
           aria-label="Opinie podopiecznych"
-          className="no-scrollbar mt-14 flex snap-x snap-mandatory gap-4 overflow-x-auto scroll-smooth px-5 pb-2 sm:px-8 lg:px-[max(3rem,calc((100vw_-_84rem)/2_+_3rem))]"
+          className="no-scrollbar mt-6 lg:mt-14 flex snap-x snap-mandatory gap-4 overflow-x-auto scroll-smooth px-5 pb-2 sm:px-8 lg:px-[max(3rem,calc((100vw_-_84rem)/2_+_3rem))]"
         >
           {testimonials.map((t) => (
             <li key={t.name} className="w-[86%] shrink-0 snap-start sm:w-[24rem]">
@@ -139,7 +139,7 @@ export default function Testimonials() {
         </ul>
       </Reveal>
 
-      <div className="container-x mt-8 flex items-center justify-between gap-6">
+      <div className="container-x mt-4 lg:mt-8 flex items-center justify-between gap-6">
         <div className="flex flex-1 gap-1.5" aria-hidden>
           {Array.from({ length: pages }).map((_, i) => (
             <span key={i} className={`h-[3px] flex-1 max-w-10 rounded-full transition-colors duration-500 ${i === page ? "bg-sage" : "bg-bone/15"}`} />
