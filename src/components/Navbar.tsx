@@ -52,6 +52,7 @@ export default function Navbar() {
   }, [open]);
 
   return (
+    <>
     <header
       className={`fixed inset-x-0 top-0 z-50 transition-[background-color,backdrop-filter,border-color,transform] duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] ${
         scrolled || open
@@ -103,6 +104,7 @@ export default function Navbar() {
         </div>
       </nav>
 
+    </header>
       <AnimatePresence>
         {open && (
           <motion.div
@@ -111,7 +113,7 @@ export default function Navbar() {
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
             transition={{ duration: 0.35 }}
-            className="fixed inset-x-0 bottom-0 top-[4.5rem] flex flex-col justify-between overflow-y-auto bg-ink px-5 pb-[max(2rem,env(safe-area-inset-bottom))] pt-8 lg:hidden"
+            className="fixed inset-x-0 bottom-0 top-[4.5rem] z-[49] flex flex-col justify-between overflow-y-auto bg-ink px-5 pb-[max(2rem,env(safe-area-inset-bottom))] pt-8 lg:hidden"
           >
             <ul className="flex flex-col">
               {links.map((l, i) => (
@@ -152,6 +154,6 @@ export default function Navbar() {
           </motion.div>
         )}
       </AnimatePresence>
-    </header>
+    </>
   );
 }
