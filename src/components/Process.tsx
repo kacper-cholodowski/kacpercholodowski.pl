@@ -12,7 +12,7 @@ export default function Process() {
       <div className="container-x">
         <SectionHeading id="process-title" index="05" label="Pierwsze kroki" lines={["Jak wygląda", "współpraca?"]} tone="light" size="lg" />
 
-        <ol className="mt-14 grid gap-10 sm:grid-cols-2 lg:mt-16 lg:grid-cols-4 lg:gap-6">
+        <ol className="mt-6 grid grid-cols-2 gap-4 lg:gap-10 lg:mt-16 lg:grid-cols-4 lg:gap-6">
           {steps.map((s, i) => (
             <li key={s.number} className="relative">
               {/* Kreska rysowana podczas przewijania */}
@@ -39,8 +39,8 @@ export default function Process() {
                 viewport={{ once: true, margin: "0px 0px -10% 0px" }}
                 transition={{ duration: 0.9, delay: 0.35 + i * 0.18, ease }}
               >
-                <p className="mt-7 font-display text-[0.8rem] font-medium text-ink/55">{s.number}</p>
-                <h3 className="mt-5 font-display text-[1.05rem] font-bold tracking-[-0.03em]">{s.title}</h3>
+                <p className="mt-2 lg:mt-7 font-display text-[0.8rem] font-medium text-ink/55">{s.number}</p>
+                <h3 className="mt-1 lg:mt-5 font-display text-[1.05rem] font-bold tracking-[-0.03em]">{s.title}</h3>
                 <p className="mt-3 max-w-[17rem] text-[0.85rem] leading-relaxed text-ink/60">{s.text}</p>
               </motion.div>
             </li>
