@@ -198,17 +198,3 @@
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; }
 }
-
-/* Zdjęcia „premium”: przyciemnione krawędzie + lekka korekta tonów (jak w ramkach sportowych) */
-.vignette { position: relative; }
-.vignette::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  z-index: 2;
-  pointer-events: none;
-  box-shadow: inset 0 0 var(--vig-blur, 110px) var(--vig-spread, 34px) rgba(6, 8, 18, var(--vig-alpha, 0.78));
-}
-.vignette-sm { --vig-blur: 50px; --vig-spread: 12px; --vig-alpha: 0.72; }
-@media (min-width: 1024px) { .vignette-sm { --vig-blur: 80px; --vig-spread: 22px; } }
-.graded img { filter: grayscale(0.2) contrast(1.12) brightness(0.97); }
