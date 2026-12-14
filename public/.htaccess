@@ -16,6 +16,8 @@ ErrorDocument 404 /404.html
 
   # Rezerwacja dla podopiecznych -> kalendarz
   RewriteRule ^rezerwacja/?$ https://moj-kalendarz.kacperch022.workers.dev/ [R=302,L]
+  # Osobiste linki rezerwacji: kacpercholodowski.pl/r#kod (część po # przeglądarka przenosi sama)
+  RewriteRule ^r/?$ https://moj-kalendarz.kacperch022.workers.dev/r [R=302,L]
 
   # /regulamin -> /regulamin/
   RewriteCond %{REQUEST_FILENAME} !-f
