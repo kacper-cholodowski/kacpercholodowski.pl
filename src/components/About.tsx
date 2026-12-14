@@ -7,11 +7,13 @@ import { about, images } from "@/content/site";
 import CountUp from "./CountUp";
 import Photo from "./Photo";
 import Reveal from "./Reveal";
+import useCompactMotion from "./useCompactMotion";
 
 const ease = [0.22, 1, 0.36, 1] as const;
 
 export default function About() {
   const ref = useRef<HTMLDivElement>(null);
+  const compact = useCompactMotion();
   const [more, setMore] = useState(false);
   const { scrollYProgress } = useScroll({ target: ref, offset: ["start end", "end start"] });
   const imgY = useTransform(scrollYProgress, [0, 1], ["-6%", "6%"]);
@@ -30,14 +32,14 @@ export default function About() {
             transition={{ duration: 1.3, ease }}
             className="relative aspect-[4/3] w-[82%] lg:aspect-[3/4] overflow-hidden"
           >
-            <motion.div style={{ y: imgY }} className="absolute -inset-y-[8%] inset-x-0">
+            <motion.div style={compact ? undefined : { y: imgY }} className="absolute -inset-y-[8%] inset-x-0">
               <Photo image={images.aboutMain} label="Zdjęcie: zawody" sizes="(min-width: 1024px) 34vw, 82vw" className="h-full w-full" imgClassName="object-[50%_40%]" />
             </motion.div>
           </motion.div>
 
           {images.aboutSecond?.src && (
             <motion.div
-              style={{ y: secondY }}
+              style={compact ? undefined : { y: secondY }}
               initial={{ opacity: 0, y: 30 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
@@ -47,7 +49,7 @@ export default function About() {
               <Photo image={images.aboutSecond} sizes="(min-width: 1024px) 16vw, 44vw" className="aspect-[4/5] w-full" imgClassName="object-[66%_50%]" />
             </motion.div>
           )}
-          <motion.div style={{ y: badgeY }} className="absolute right-0 top-[6%] w-[34%] max-w-[8.5rem]">
+          <motion.div style={compact ? undefined : { y: badgeY }} className="absolute right-0 top-[6%] w-[34%] max-w-[8.5rem]">
             <motion.div
               initial={{ opacity: 0, scale: 0.85 }}
               whileInView={{ opacity: 1, scale: 1 }}
