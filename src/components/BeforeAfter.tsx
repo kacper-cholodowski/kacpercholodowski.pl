@@ -43,7 +43,7 @@ export default function BeforeAfter({ before, after, name, ratio }: Props) {
       onPointerMove={onMove}
       onPointerUp={onUp}
       onPointerCancel={onUp}
-      style={{ aspectRatio: ratio, width: `min(100%, calc(72svh * ${ratio}))` }}
+      style={{ aspectRatio: ratio, width: `min(100%, calc(var(--comparison-height, 72svh) * ${ratio}))` }}
       className="mobile-comparison relative mx-auto cursor-ew-resize touch-pan-y select-none overflow-hidden rounded-[4px] bg-graphite"
     >
       {/* PO – pod spodem */}
