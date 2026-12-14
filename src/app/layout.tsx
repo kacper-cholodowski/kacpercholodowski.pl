@@ -1,5 +1,7 @@
 import type { Metadata, Viewport } from "next";
-import { Barlow, Barlow_Condensed, Bebas_Neue, Unbounded } from "next/font/google";
+import { Barlow, Barlow_Condensed, Bebas_Neue } from "next/font/google";
+import "@fontsource/unbounded/700.css";
+import "@fontsource/unbounded/800.css";
 import "./globals.css";
 import { site } from "@/content/site";
 import Providers from "@/components/Providers";
@@ -7,7 +9,6 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import MobileCta from "@/components/MobileCta";
 
-const unbounded = Unbounded({ subsets: ["latin", "latin-ext"], weight: ["700", "800"], preload: false, variable: "--font-unbounded", display: "swap" });
 const bebas = Bebas_Neue({ subsets: ["latin", "latin-ext"], weight: "400", variable: "--font-bebas", display: "swap" });
 const condensed = Barlow_Condensed({ subsets: ["latin", "latin-ext"], weight: ["600", "700"], variable: "--font-condensed", display: "swap" });
 const barlow = Barlow({ subsets: ["latin", "latin-ext"], weight: ["400", "500", "600", "700"], variable: "--font-barlow", display: "swap" });
@@ -51,7 +52,7 @@ export const viewport: Viewport = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="pl" className={`${unbounded.variable} ${barlow.variable} ${bebas.variable} ${condensed.variable}`}>
+    <html lang="pl" className={`${barlow.variable} ${bebas.variable} ${condensed.variable}`}>
       <body>
         <Providers>
           <Navbar />

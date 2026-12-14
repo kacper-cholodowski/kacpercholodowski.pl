@@ -19,7 +19,7 @@
   --color-bp-2: #1f3a2e;
   --color-bpsage: #bad3bd;
 
-  --font-display: var(--font-unbounded), "Unbounded", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Unbounded", ui-sans-serif, system-ui, sans-serif;
   --font-sans: var(--font-barlow), "Barlow", ui-sans-serif, system-ui, sans-serif;
 
   --ease-soft: cubic-bezier(0.22, 1, 0.36, 1);
