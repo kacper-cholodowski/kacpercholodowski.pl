@@ -307,7 +307,7 @@ export default function BodyProject() {
               Sprawdź BodyProject <ArrowUpRight className="h-4 w-4" strokeWidth={2} />
             </a>
             <p className="mt-5 flex items-center gap-2 text-[0.72rem] text-ink/45">
-              <Activity className="h-3.5 w-3.5" aria-hidden /> {bodyproject.note} Od 99 zł miesięcznie.
+              <Activity className="h-3.5 w-3.5" aria-hidden /> {bodyproject.note}
             </p>
           </Reveal>
         </div>

@@ -106,7 +106,7 @@ export default function Testimonials() {
     <section id="opinie" aria-labelledby="t-title" className="grain relative overflow-hidden bg-ink py-24 text-bone sm:py-32 lg:py-36">
       <div className="container-x">
         <div className="flex flex-col gap-10 lg:flex-row lg:items-end lg:justify-between">
-          <SectionHeading id="t-title" index="06" label="Opinie" lines={["Co mówią moi", "podopieczni?"]} accentFrom={1} size="lg" />
+          <SectionHeading id="t-title" index="06" label="Opinie" lines={["Opinie", "z Google."]} accentFrom={1} size="lg" />
 
           <Reveal delay={0.2}>
             <a href={site.google.url} target="_blank" rel="noopener noreferrer" className="group flex items-center gap-5 rounded-lg border border-bone/10 bg-graphite px-6 py-5 transition-colors hover:border-sage/50">

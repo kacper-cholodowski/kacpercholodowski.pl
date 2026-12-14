@@ -11,7 +11,7 @@ export default function Contact() {
     <section id="kontakt" aria-labelledby="contact-title" className="grain relative bg-ink py-24 text-bone sm:py-32 lg:py-36">
       <div className="container-x grid gap-14 lg:grid-cols-12 lg:gap-10">
         <div className="lg:col-span-5">
-          <SectionHeading id="contact-title" index="08" label="Kontakt" lines={["Porozmawiajmy", "o Twoim celu."]} accentFrom={1} size="lg" />
+          <SectionHeading id="contact-title" index="08" label="Kontakt" lines={["Napisz", "do mnie."]} accentFrom={1} size="lg" />
           <Reveal delay={0.2}>
             <p className="mt-10 text-[1.1rem] leading-[1.6] text-bone/70">
               Napisz kilka słów o sobie.<br />Sprawdźmy, jak mogę Ci pomóc.

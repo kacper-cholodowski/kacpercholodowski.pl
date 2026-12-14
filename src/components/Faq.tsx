@@ -13,9 +13,9 @@ export default function Faq() {
       <div className="container-x grid gap-12 lg:grid-cols-12">
         <div className="lg:col-span-5">
           <div className="lg:sticky lg:top-32">
-            <SectionHeading id="faq-title" index="07" label="FAQ" lines={["Masz pytania?", "To dobry początek."]} accentFrom={1} tone="light" />
+            <SectionHeading id="faq-title" index="07" label="FAQ" lines={["Najczęstsze", "pytania."]} accentFrom={1} tone="light" />
             <Reveal delay={0.2}>
-              <p className="mt-7 text-[0.9rem] leading-relaxed text-ink/55">Nie musisz wiedzieć wszystkiego,<br />zanim zaczniemy.</p>
+              <p className="mt-7 text-[0.9rem] leading-relaxed text-ink/55">Nie ma tu Twojego pytania?<br />Napisz albo zadzwoń.</p>
               <a href="#kontakt" className="text-link diag mt-8">
                 Zapytaj mnie bezpośrednio <ArrowUpRight className="h-4 w-4" strokeWidth={1.8} />
               </a>

@@ -15,7 +15,7 @@ export default function Footer() {
       <div className="container-x">
         <div className="flex flex-col gap-10 sm:flex-row sm:items-center sm:justify-between">
           <a href={sectionHref("#top")} aria-label="Kacper Chołodowski – na górę strony"><Brand /></a>
-          <p className="text-[0.78rem] leading-relaxed text-muted">Trening dopasowany do Ciebie.<br />Zamość i online.</p>
+          <p className="text-[0.78rem] leading-relaxed text-muted">Trener personalny<br />Zamość i online.</p>
           <a href={sectionHref("#top")} className="eyebrow group flex items-center gap-3 !text-[0.6rem] hover:text-sage">
             Wróć na górę <ArrowUpRight className="h-4 w-4 -rotate-45 transition-transform duration-500 group-hover:-translate-y-1" strokeWidth={1.8} />
           </a>
@@ -39,7 +39,7 @@ export default function Footer() {
             <a href="/polityka-prywatnosci" className="hover:text-bone">Polityka prywatności</a>
             <a href="/regulamin" className="hover:text-bone">Regulamin</a>
           </div>
-          <p className="eyebrow !text-[0.55rem]">Z planem. Po swojemu.</p>
+          <p className="eyebrow !text-[0.55rem]">FitLife · Revia Park, Zamość</p>
         </div>
       </div>
     </footer>

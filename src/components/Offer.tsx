@@ -88,7 +88,7 @@ export default function Offer() {
     <section id="wspolpraca" aria-labelledby="offer-title" className="grain relative bg-ink py-24 text-bone sm:py-32 lg:py-36">
       <div className="container-x">
         <div className="flex flex-col gap-8 lg:flex-row lg:items-end lg:justify-between">
-          <SectionHeading id="offer-title" index="02" label="Współpraca" lines={["Twój cel.", "Nasza wspólna praca."]} accentFrom={1} size="lg" />
+          <SectionHeading id="offer-title" index="02" label="Współpraca" lines={["Jak możemy", "współpracować."]} accentFrom={1} size="lg" />
           <Reveal delay={0.2} className="text-[0.88rem] leading-relaxed text-muted lg:pb-3">
             {offerIntro[0]}<br />{offerIntro[1]}
           </Reveal>

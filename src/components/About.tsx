@@ -53,7 +53,7 @@ export default function About() {
         </div>
 
         <div className="lg:col-span-6 lg:col-start-7">
-          <SectionHeading id="about-title" index="01" label="O mnie" lines={["Poznajmy się."]} tone="light" size="lg" />
+          <SectionHeading id="about-title" index="01" label="O mnie" lines={["Trener", "i zawodnik."]} tone="light" size="lg" />
           <Reveal delay={0.15}>
             <p className="mt-8 max-w-sm text-[1.45rem] font-medium leading-[1.35] tracking-[-0.02em]">{about.lead}</p>
           </Reveal>

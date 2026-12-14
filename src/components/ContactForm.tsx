@@ -178,7 +178,7 @@ export default function ContactForm() {
                 )}
               </button>
               <div aria-live="polite">
-                {status !== "error" && <p className="text-[0.72rem] text-muted">Bez zobowiązań. Najpierw porozmawiajmy o Twoim celu.</p>}
+                {status !== "error" && <p className="text-[0.72rem] text-muted">Wysłanie formularza do niczego nie zobowiązuje.</p>}
                 {status === "error" && (
                   <p id="form-error" className="flex items-start gap-2 text-sm text-[#e6a796]">
                     <AlertCircle className="mt-0.5 h-4 w-4 shrink-0" aria-hidden />

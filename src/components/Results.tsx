@@ -54,7 +54,7 @@ export default function Results() {
             {/* Opis + wybór */}
             <div className="flex flex-col gap-10 p-7 sm:p-10 lg:col-span-5">
               <div>
-                <p className="eyebrow !text-[0.58rem] text-sage">Każda historia jest inna</p>
+                <p className="eyebrow !text-[0.58rem] text-sage">Wybierz osobę</p>
                 <div role="tablist" aria-label="Wybierz metamorfozę" className="mt-6 flex flex-wrap gap-2">
                   {items.map((item, i) => (
                     <button
@@ -85,7 +85,7 @@ export default function Results() {
                     className="mt-8"
                   >
                     <h3 className="font-display text-[1.5rem] font-bold leading-[1.15] tracking-[-0.035em] sm:text-[1.75rem]">
-                      {t.name ?? "Za każdą zmianą stoi człowiek."}
+                      {t.name ?? "Podopieczny"}
                     </h3>
                     {t.result && (
                       <p className="mt-5 font-display text-[clamp(2.6rem,8vw,4rem)] font-extrabold leading-none tracking-[-0.06em] text-sage">
@@ -94,7 +94,7 @@ export default function Results() {
                     )}
                     {t.duration && <p className="mt-3 text-[0.85rem] text-muted">Czas współpracy: {t.duration}</p>}
                     <p className="mt-4 text-[0.9rem] leading-relaxed text-muted">
-                      {t.description ?? "Cel, regularna praca i plan, który pasuje do codzienności. Tak podchodzę do współpracy."}
+                      {t.description ?? "Redukcja tkanki tłuszczowej."}
                     </p>
                   </motion.div>
                 </AnimatePresence>
