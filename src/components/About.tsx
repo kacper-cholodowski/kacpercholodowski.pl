@@ -19,8 +19,8 @@ export default function About() {
   const secondY = useTransform(scrollYProgress, [0, 1], [30, -30]);
 
   return (
-    <section id="o-mnie" aria-labelledby="about-title" className="relative overflow-hidden bg-bone pb-20 pt-24 text-ink sm:pt-32 lg:pb-24 lg:pt-36">
-      <div className="container-x grid items-center gap-20 lg:grid-cols-12 lg:gap-12">
+    <section id="o-mnie" aria-labelledby="about-title" className="mobile-about relative overflow-hidden bg-bone pb-10 pt-12 text-ink lg:pt-32 lg:pb-24 lg:pt-36">
+      <div className="container-x grid items-center gap-8 lg:grid-cols-12 lg:gap-12">
         <div ref={ref} className="relative lg:col-span-5">
           {/* Zdjęcie odsłaniane „kurtyną” od dołu */}
           <motion.div
@@ -28,7 +28,7 @@ export default function About() {
             whileInView={{ clipPath: "inset(0% 0 0 0)" }}
             viewport={{ once: true, margin: "0px 0px -15% 0px" }}
             transition={{ duration: 1.3, ease }}
-            className="relative aspect-[3/4] w-[82%] overflow-hidden"
+            className="relative aspect-[4/3] w-[82%] lg:aspect-[3/4] overflow-hidden"
           >
             <motion.div style={{ y: imgY }} className="absolute -inset-y-[8%] inset-x-0">
               <Photo image={images.aboutMain} label="Zdjęcie: zawody" sizes="(min-width: 1024px) 34vw, 82vw" className="h-full w-full" imgClassName="object-[50%_40%]" />
@@ -104,7 +104,7 @@ export default function About() {
               onClick={() => setMore((v) => !v)}
               aria-expanded={more}
               aria-controls="about-more"
-              className="eyebrow mt-6 inline-flex items-center gap-2 border-b border-ink/40 pb-1 !text-[0.62rem] text-ink transition-colors hover:border-ink"
+              className="eyebrow mt-3 min-h-11 lg:mt-6 inline-flex items-center gap-2 border-b border-ink/40 pb-1 !text-[0.62rem] text-ink transition-colors hover:border-ink"
             >
               {more ? "Zwiń" : "Czytaj więcej"} <Plus className={`h-3 w-3 transition-transform duration-300 ${more ? "rotate-45" : ""}`} strokeWidth={2.2} aria-hidden />
             </button>
@@ -128,7 +128,7 @@ export default function About() {
             )}
           </AnimatePresence>
 
-          <dl className="mt-9 grid grid-cols-1 gap-x-8 gap-y-5 border-t border-ink/10 pt-8 sm:grid-cols-2">
+          <dl className="mt-5 grid grid-cols-2 gap-x-3 gap-y-4 border-t border-ink/10 pt-5 lg:mt-9 lg:gap-x-8 lg:gap-y-5 lg:pt-8">
             {about.credentials.map((c, i) => (
               <Reveal key={c.title} delay={0.25 + i * 0.05}>
                 <dt className="font-display text-[0.92rem] font-bold tracking-[-0.02em] text-ink">{c.title}</dt>
