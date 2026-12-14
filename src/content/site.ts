@@ -74,7 +74,7 @@ export const images = {
   hero: { src: "/images/trener/hero.jpg", alt: "Kacper Chołodowski – trener personalny w Zamościu, zawodnik Classic Physique" } as Img,
   aboutMain: { src: "/images/trener/zawody-classic-physique.jpg", alt: "Kacper Chołodowski z medalami po zawodach IFBB Pro League / NPC Worldwide – European Festival of Bodybuilding & Fitness" } as Img,
   /** Mniejsze zdjęcie w sekcji O mnie – puste = brak */
-  aboutSecond: { src: "/images/trener/trening-z-podopieczna.jpg", alt: "Kacper Chołodowski koryguje technikę ćwiczenia podczas treningu personalnego" } as Img,
+  aboutSecond: { src: "/images/trener/trening-z-podopieczna.jpg?v=2", alt: "Kacper Chołodowski koryguje technikę ćwiczenia podczas treningu personalnego" } as Img,
   /** Zdjęcie przy formularzu – puste = sekcja bez zdjęcia */
   contact: { src: "/images/trener/kontakt.jpg", alt: "Kacper Chołodowski z hantlami na siłowni" } as Img,
   /** Pas zdjęć z treningów pod sekcją O mnie */
@@ -82,11 +82,7 @@ export const images = {
     { src: "/images/trener/uginanie-hantla-2.jpg", alt: "Kacper Chołodowski podczas treningu bicepsa z hantlem w FitLife" },
     { src: "/images/trener/lustro.jpg", alt: "Kacper Chołodowski przed lustrem na siłowni" },
   ] as Img[],  /** Rząd pionowych zdjęć sylwetki pod pasem – puste = brak */
-  form: [
-    { src: "/images/trener/forma-przod.jpg", alt: "Kacper Chołodowski – sylwetka z przodu, poza front lat spread" },
-    { src: "/images/trener/forma-bok.jpg", alt: "Kacper Chołodowski – poza side chest" },
-    { src: "/images/trener/forma-medale.jpg", alt: "Kacper Chołodowski z medalami IFBB Pro League" },
-  ] as Img[],
+  form: [] as Img[],
 };
 
 export const hero = {
@@ -152,8 +148,8 @@ export const transformations: Transformation[] = [
     result: "−7 kg",
     resultDetail: "i −14 cm w pasie",
     description: "Redukcja z planem treningowym i jadłospisem ułożonym pod jej grafik.",
-    before: { src: "/images/metamorfozy/weronika-przed.jpg", alt: "Weronika przed rozpoczęciem współpracy" },
-    after: { src: "/images/metamorfozy/weronika-po.jpg", alt: "Weronika po współpracy: −7 kg i −14 cm w pasie" },
+    before: { src: "/images/metamorfozy/weronika-przed.jpg?v=2", alt: "Weronika przed rozpoczęciem współpracy" },
+    after: { src: "/images/metamorfozy/weronika-po.jpg?v=2", alt: "Weronika po współpracy: −7 kg i −14 cm w pasie" },
     ratio: 603 / 962,
     published: true,
   },
@@ -161,8 +157,8 @@ export const transformations: Transformation[] = [
     name: "Patrycja",
     result: "−10 kg",
     description: "Trenowała w domu, na sprzęcie, który miała pod ręką. Bez głodówek.",
-    before: { src: "/images/metamorfozy/m1-przed.jpg", alt: "Patrycja przed rozpoczęciem współpracy" },
-    after: { src: "/images/metamorfozy/m1-po.jpg", alt: "Patrycja po współpracy: −10 kg" },
+    before: { src: "/images/metamorfozy/m1-przed.jpg?v=2", alt: "Patrycja przed rozpoczęciem współpracy" },
+    after: { src: "/images/metamorfozy/m1-po.jpg?v=2", alt: "Patrycja po współpracy: −10 kg" },
     ratio: 694 / 1400,
     published: true,
   },
@@ -171,8 +167,8 @@ export const transformations: Transformation[] = [
     result: "−7 kg",
     duration: "16 tygodni",
     description: "16 tygodni regularnych treningów i diety, której dało się trzymać na co dzień.",
-    before: { src: "/images/metamorfozy/m2-przed.jpg", alt: "Paulina przed rozpoczęciem współpracy" },
-    after: { src: "/images/metamorfozy/m2-po.jpg", alt: "Paulina po 16 tygodniach współpracy: −7 kg" },
+    before: { src: "/images/metamorfozy/m2-przed.jpg?v=2", alt: "Paulina przed rozpoczęciem współpracy" },
+    after: { src: "/images/metamorfozy/m2-po.jpg?v=2", alt: "Paulina po 16 tygodniach współpracy: −7 kg" },
     ratio: 642 / 1400,
     published: true,
   },
@@ -182,8 +178,8 @@ export const transformations: Transformation[] = [
     resultDetail: "i −12 cm w pasie",
     duration: "10 tygodni",
     description: "Pierwsze 10 tygodni redukcji. Kamil redukuje dalej.",
-    before: { src: "/images/metamorfozy/kamil-przed.jpg", alt: "Kamil przed rozpoczęciem współpracy, widok z tyłu" },
-    after: { src: "/images/metamorfozy/kamil-po.jpg", alt: "Kamil po 10 tygodniach: −8 kg i −12 cm w pasie" },
+    before: { src: "/images/metamorfozy/kamil-przed.jpg?v=2", alt: "Kamil przed rozpoczęciem współpracy, widok z tyłu" },
+    after: { src: "/images/metamorfozy/kamil-po.jpg?v=2", alt: "Kamil po 10 tygodniach: −8 kg i −12 cm w pasie" },
     ratio: 593 / 1347,
     published: true,
   },
@@ -191,14 +187,14 @@ export const transformations: Transformation[] = [
     name: "Darek",
     result: "Rekompozycja",
     description: "Mniej tkanki tłuszczowej, więcej mięśni. Zmieniły się proporcje całej sylwetki.",
-    before: { src: "/images/metamorfozy/m3-przed.jpg", alt: "Darek przed rozpoczęciem współpracy" },
-    after: { src: "/images/metamorfozy/m3-po.jpg", alt: "Darek po rekompozycji sylwetki" },
+    before: { src: "/images/metamorfozy/m3-przed.jpg?v=2", alt: "Darek przed rozpoczęciem współpracy" },
+    after: { src: "/images/metamorfozy/m3-po.jpg?v=2", alt: "Darek po rekompozycji sylwetki" },
     ratio: 1076 / 1800,
     published: true,
   },
   {
-    before: { src: "/images/metamorfozy/m4-przed.jpg", alt: "Podopieczny przed redukcją" },
-    after: { src: "/images/metamorfozy/m4-po.jpg", alt: "Podopieczny po redukcji – widoczne mięśnie brzucha" },
+    before: { src: "/images/metamorfozy/m4-przed.jpg?v=2", alt: "Podopieczny przed redukcją" },
+    after: { src: "/images/metamorfozy/m4-po.jpg?v=2", alt: "Podopieczny po redukcji – widoczne mięśnie brzucha" },
     ratio: 679 / 1400,
     published: true,
   },
@@ -215,8 +211,8 @@ export const results = [
 /** Galeria – zawsze „przed” po lewej, „po” po prawej. ratio = szerokość / wysokość jednego zdjęcia. */
 export type GalleryItem = { before: Img; after: Img; ratio: number; caption?: string };
 const g = (n: string, ratio: number, caption?: string): GalleryItem => ({
-  before: { src: `/images/metamorfozy/para-${n}-przed.jpg`, alt: `${caption ?? "Podopieczny"} – zdjęcie przed rozpoczęciem współpracy` },
-  after: { src: `/images/metamorfozy/para-${n}-po.jpg`, alt: `${caption ?? "Podopieczny"} – zdjęcie po współpracy` },
+  before: { src: `/images/metamorfozy/para-${n}-przed.jpg?v=2`, alt: `${caption ?? "Podopieczny"} – zdjęcie przed rozpoczęciem współpracy` },
+  after: { src: `/images/metamorfozy/para-${n}-po.jpg?v=2`, alt: `${caption ?? "Podopieczny"} – zdjęcie po współpracy` },
   ratio,
   caption,
 });

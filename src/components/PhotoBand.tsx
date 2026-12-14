@@ -48,7 +48,7 @@ export default function PhotoBand() {
           </div>
         )}
         <p className="eyebrow col-span-12 mt-2 !text-[0.54rem] text-ink/45">
-          Z treningów i przygotowań <span className="mx-1 opacity-60">/</span> {site.gym}, {site.gymPlace}, {site.city}
+          Z treningów <span className="mx-1 opacity-60">/</span> {site.gym}, {site.gymPlace}, {site.city}
         </p>
       </div>
     </section>
