@@ -29,7 +29,12 @@ export default function Page() {
       </section>
       <section>
         <h2>4. Odwoływanie treningów</h2>
-        <p>Zasady odwoływania i przekładania treningów ustalamy przed pierwszym treningiem.</p>
+        <ul>
+          <li>Zapisy na trening są możliwe do godz. 21:00 dnia poprzedniego.</li>
+          <li>Trening można bezpłatnie odwołać przed godz. 20:00 dnia poprzedniego.</li>
+          <li>Odwołanie od godz. 20:00 dnia poprzedniego lub nieobecność oznacza, że trening jest płatny w całości: z pakietu odliczany jest jeden trening, a przy płatności po treningu naliczana jest ustalona stawka.</li>
+          <li>Jeżeli trening odwoła trener, klient nie ponosi kosztów.</li>
+        </ul>
       </section>
       <section>
         <h2>5. Zdrowie i bezpieczeństwo</h2>
