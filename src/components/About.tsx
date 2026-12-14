@@ -16,6 +16,7 @@ export default function About() {
   const { scrollYProgress } = useScroll({ target: ref, offset: ["start end", "end start"] });
   const imgY = useTransform(scrollYProgress, [0, 1], ["-6%", "6%"]);
   const badgeY = useTransform(scrollYProgress, [0, 1], [40, -40]);
+  const secondY = useTransform(scrollYProgress, [0, 1], [30, -30]);
 
   return (
     <section id="o-mnie" aria-labelledby="about-title" className="relative overflow-hidden bg-bone pb-20 pt-24 text-ink sm:pt-32 lg:pb-24 lg:pt-36">
@@ -27,29 +28,41 @@ export default function About() {
             whileInView={{ clipPath: "inset(0% 0 0 0)" }}
             viewport={{ once: true, margin: "0px 0px -15% 0px" }}
             transition={{ duration: 1.3, ease }}
-            className="relative aspect-[4/5] w-[88%] overflow-hidden"
+            className="relative aspect-[3/4] w-[82%] overflow-hidden"
           >
             <motion.div style={{ y: imgY }} className="absolute -inset-y-[8%] inset-x-0">
-              <Photo image={images.aboutMain} label="Zdjęcie: trener na siłowni" sizes="(min-width: 1024px) 36vw, 88vw" className="h-full w-full" imgClassName="object-[66%_50%]" />
+              <Photo image={images.aboutMain} label="Zdjęcie: zawody" sizes="(min-width: 1024px) 34vw, 82vw" className="h-full w-full" imgClassName="object-[50%_40%]" />
             </motion.div>
           </motion.div>
 
-          <motion.div style={{ y: badgeY }} className="absolute bottom-[8%] right-0 w-[40%] max-w-[9.5rem]">
+          {images.aboutSecond?.src && (
+            <motion.div
+              style={{ y: secondY }}
+              initial={{ opacity: 0, y: 30 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 1, delay: 0.3, ease }}
+              className="absolute -bottom-[6%] right-0 w-[44%] border-[6px] border-bone shadow-[0_30px_60px_-20px_rgba(10,14,28,0.4)]"
+            >
+              <Photo image={images.aboutSecond} sizes="(min-width: 1024px) 16vw, 44vw" className="aspect-[4/5] w-full" imgClassName="object-[66%_50%]" />
+            </motion.div>
+          )}
+          <motion.div style={{ y: badgeY }} className="absolute right-0 top-[6%] w-[34%] max-w-[8.5rem]">
             <motion.div
               initial={{ opacity: 0, scale: 0.85 }}
               whileInView={{ opacity: 1, scale: 1 }}
               viewport={{ once: true }}
               transition={{ duration: 0.9, delay: 0.4, ease }}
-              className="aspect-square bg-sage p-5 shadow-[0_30px_60px_-20px_rgba(10,14,28,0.35)] sm:p-6"
+              className="aspect-square bg-sage p-4 shadow-[0_30px_60px_-20px_rgba(10,14,28,0.35)] sm:p-5"
             >
-              <p className="font-display text-[2.6rem] font-extrabold leading-none tracking-[-0.06em] sm:text-[3.1rem]">
+              <p className="font-display text-[2.2rem] font-extrabold leading-none tracking-[-0.06em] sm:text-[2.7rem]">
                 <CountUp to={8} />
                 <span className="ml-1 text-[1.05rem] font-bold tracking-[-0.03em]">lat</span>
               </p>
               <p className="mt-3 text-[0.72rem] leading-snug text-ink/70">doświadczenia<br />treningowego</p>
             </motion.div>
           </motion.div>
-          <p className="eyebrow mt-5 !text-[0.54rem] text-ink/45">{about.caption}</p>
+          <p className="eyebrow mt-5 max-w-[50%] !text-[0.54rem] leading-relaxed text-ink/45">{about.caption}</p>
         </div>
 
         <div className="lg:col-span-6 lg:col-start-7">

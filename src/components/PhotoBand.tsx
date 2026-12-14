@@ -26,7 +26,7 @@ export default function PhotoBand() {
           className="relative col-span-12 aspect-[3/2] overflow-hidden lg:col-span-7"
         >
           <motion.div style={{ y: y1 }} className="absolute -inset-y-[6%] inset-x-0">
-            <Photo image={a} sizes="(min-width: 1024px) 56vw, 100vw" className="h-full w-full" imgClassName="object-[60%_50%]" />
+            <Photo image={a} sizes="(min-width: 1024px) 56vw, 100vw" className="h-full w-full" imgClassName="object-[48%_40%]" />
           </motion.div>
         </motion.div>
         <motion.div style={{ y: y2 }} className="col-span-12 lg:col-span-5 lg:self-end">

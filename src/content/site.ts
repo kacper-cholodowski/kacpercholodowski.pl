@@ -72,12 +72,14 @@ export const nav = [
 
 export const images = {
   hero: { src: "/images/trener/hero.jpg", alt: "Kacper Chołodowski – trener personalny w Zamościu, zawodnik Classic Physique" } as Img,
-  aboutMain: { src: "/images/trener/trening-z-podopieczna.jpg", alt: "Kacper Chołodowski koryguje technikę ćwiczenia podczas treningu personalnego" } as Img,
+  aboutMain: { src: "/images/trener/zawody-classic-physique.jpg", alt: "Kacper Chołodowski z medalami po zawodach IFBB Pro League / NPC Worldwide – European Festival of Bodybuilding & Fitness" } as Img,
+  /** Mniejsze zdjęcie w sekcji O mnie – puste = brak */
+  aboutSecond: { src: "/images/trener/trening-z-podopieczna.jpg", alt: "Kacper Chołodowski koryguje technikę ćwiczenia podczas treningu personalnego" } as Img,
   /** Zdjęcie przy formularzu – puste = sekcja bez zdjęcia */
   contact: { src: "/images/trener/kontakt.jpg", alt: "Kacper Chołodowski z hantlami na siłowni" } as Img,
   /** Pas zdjęć z treningów pod sekcją O mnie */
   band: [
-    { src: "/images/trener/technika.jpg", alt: "Trening personalny – nauka techniki z podopieczną" },
+    { src: "/images/trener/uginanie-hantla.jpg", alt: "Kacper Chołodowski podczas treningu bicepsa z hantlem w FitLife" },
     { src: "/images/trener/lustro.jpg", alt: "Kacper Chołodowski przed lustrem na siłowni" },
   ] as Img[],
 };
@@ -91,7 +93,7 @@ export const hero = {
 
 export const about = {
   lead: "Zanim cokolwiek rozpiszę, pytam o pracę, sen, kontuzje i to, co lubisz jeść.",
-  caption: "Kacper Chołodowski / trener i zawodnik",
+  caption: "European Festival of Bodybuilding / IFBB Pro League",
   checks: ["Zawodnik Classic Physique", "Stacjonarnie i online", "Twórca BodyProject"],
   paragraphs: [
     "Mam na imię Kacper. Trenuję od około 8 lat i startuję w zawodach Classic Physique, więc redukcję, budowanie masy i pracę nad sylwetką znam też z własnego doświadczenia.",
