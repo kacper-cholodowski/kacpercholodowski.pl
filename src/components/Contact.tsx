@@ -22,7 +22,7 @@ export default function Contact() {
               </a>
             )}
             {site.phone && (
-              <a href={`tel:${site.phone.replace(/\s/g, "")}`} className="mt-5 flex items-center gap-3 text-bone/80 hover:text-sage">
+              <a href={`tel:${site.phoneIntl}`} className="mt-5 flex items-center gap-3 text-bone/80 hover:text-sage">
                 <Phone className="h-4 w-4" strokeWidth={1.6} aria-hidden /> {site.phone}
               </a>
             )}

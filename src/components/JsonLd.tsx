@@ -33,7 +33,7 @@ export default function JsonLd() {
         image: `${site.url}${site.ogImage}`,
         description: site.description,
         founder: { "@id": personId },
-        ...(site.phone ? { telephone: site.phone } : {}),
+        ...(site.phone ? { telephone: site.phoneIntl } : {}),
         ...(site.email ? { email: site.email } : {}),
         address: {
           "@type": "PostalAddress",

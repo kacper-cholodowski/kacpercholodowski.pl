@@ -37,7 +37,8 @@ export const site = {
 
   /** Kontakt bezpośredni. Pusty e-mail/telefon = nie wyświetla się. */
   email: "trenercholodowski@gmail.com",
-  phone: "535 596 806",
+  phone: "535 396 806",
+  get phoneIntl() { return `+48${this.phone.replace(/\s/g, "")}`; },
 
   /** Rezerwacja treningów dla stałych podopiecznych (przekierowanie na kalendarz – patrz public/.htaccess) */
   booking: "/rezerwacja",
