@@ -208,7 +208,6 @@ export const results = [
   { name: "Patrycja", value: "−10 kg", detail: "" },
   { name: "Paulina", value: "−7 kg", detail: "w 16 tygodni" },
   { name: "Kamil", value: "−8 kg", detail: "−12 cm w pasie, 10 tygodni" },
-  { name: "Fabianini", value: "−42 kg", detail: "125 → 83 kg w 2 lata" },
 ];
 
 /** Galeria – zawsze „przed” po lewej, „po” po prawej. ratio = szerokość / wysokość jednego zdjęcia. */
