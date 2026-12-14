@@ -226,9 +226,9 @@ function Phones() {
   };
 
   return (
-    <div ref={ref} onPointerMove={onMove} onPointerLeave={() => setTilt({ x: 0, y: 0 })} className="relative [perspective:1600px]">
+    <div ref={ref} onPointerMove={onMove} onPointerLeave={() => setTilt({ x: 0, y: 0 })} className="mobile-phone-preview relative [perspective:1600px]">
       <div
-        className="relative grid grid-cols-3 items-center gap-2.5 px-1 py-12 transition-transform duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] [transform-style:preserve-3d] sm:gap-4 sm:px-4"
+        className="relative grid grid-cols-3 items-center gap-2.5 px-1 py-4 lg:py-12 transition-transform duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] [transform-style:preserve-3d] sm:gap-4 sm:px-4"
         style={{ transform: `rotateX(${tilt.x}deg) rotateY(${tilt.y}deg)` }}
       >
         {[<DietScreen key="d" />, <TrainingScreen key="t" />, <MeasureScreen key="m" />].map((screen, i) => (
@@ -263,11 +263,11 @@ export default function BodyProject() {
 
   return (
     <section id="bodyproject" aria-labelledby="bp-title" className="relative overflow-hidden bg-bone py-24 text-ink sm:py-32 lg:py-36">
-      <div className="container-x grid items-center gap-14 lg:grid-cols-12 lg:gap-10">
+      <div className="container-x grid items-center gap-4 lg:grid-cols-12 lg:gap-10">
         <div className="lg:col-span-5">
           <Reveal>
             <p className="eyebrow !text-[0.62rem] text-ink/55">06 <span className="mx-1 opacity-60">/</span> BodyProject.app</p>
-            <a href={site.social.bodyproject} target="_blank" rel="noopener" className="mt-7 inline-block" aria-label="BodyProject.app">
+            <a href={site.social.bodyproject} target="_blank" rel="noopener" className="mt-3 lg:mt-7 inline-block" aria-label="BodyProject.app">
               <span className="flex items-center gap-3 font-display text-[1.25rem] font-bold tracking-[-0.03em]">
                 <span className="grid h-10 w-10 place-items-center rounded-[10px] bg-forest text-white">
                   <Smartphone className="h-5 w-5" strokeWidth={1.6} aria-hidden />
@@ -276,7 +276,7 @@ export default function BodyProject() {
               </span>
             </a>
           </Reveal>
-          <h2 ref={titleRef} id="bp-title" className="mt-8 font-display text-[clamp(2.1rem,5.6vw,3.5rem)] font-bold leading-[1.08] tracking-[-0.045em] text-ink">
+          <h2 ref={titleRef} id="bp-title" className="mt-4 lg:mt-8 font-display text-[clamp(1.6rem,5.6vw,3.5rem)] font-bold leading-[1.08] tracking-[-0.045em] text-ink">
             {bodyproject.title.map((line, i) => (
               <span key={line} className="block overflow-hidden pb-[0.06em]">
                 <motion.span
@@ -291,8 +291,8 @@ export default function BodyProject() {
             ))}
           </h2>
           <Reveal delay={0.25}>
-            <p className="mt-7 max-w-md text-[0.95rem] leading-[1.85] text-ink/65">{bodyproject.text}</p>
-            <ul className="mt-8 grid grid-cols-2 gap-x-5 gap-y-3">
+            <p className="mt-3 lg:mt-7 max-w-md text-[0.95rem] leading-[1.85] text-ink/65">{bodyproject.text}</p>
+            <ul className="mt-4 lg:mt-8 grid grid-cols-2 gap-x-3 lg:gap-x-5 gap-y-3">
               {bodyproject.features.map(([title, detail]) => (
                 <li key={title} className="flex items-start gap-2 text-[0.82rem] font-semibold">
                   <span className="grid h-5 w-5 shrink-0 place-items-center rounded-full bg-forest text-white">
@@ -302,7 +302,7 @@ export default function BodyProject() {
                 </li>
               ))}
             </ul>
-            <a href={site.social.bodyproject} target="_blank" rel="noopener" className="btn btn-forest mt-10">
+            <a href={site.social.bodyproject} target="_blank" rel="noopener" className="btn btn-forest mt-5 lg:mt-10">
               Zobacz, jak działa BodyProject <ArrowUpRight className="h-4 w-4" strokeWidth={2} />
             </a>
             <p className="mt-5 flex items-center gap-2 text-[0.72rem] text-ink/70">
