@@ -412,7 +412,7 @@ export const faq = [
   },
   {
     "q": "Czy mogę przełożyć lub odwołać trening?",
-    "a": "Tak. Możesz bezpłatnie zmienić termin lub odwołać trening najpóźniej 24 godziny przed rozpoczęciem. Przy późniejszej zmianie, odwołaniu lub nieobecności obowiązuje pełna opłata albo odliczenie treningu z pakietu. Poważne sytuacje losowe rozpatruję indywidualnie."
+    "a": "Tak. Co najmniej 24 godziny przed treningiem możesz bezpłatnie zmienić termin lub odwołać spotkanie. Jeśli do treningu zostało mniej niż 24 godziny, możesz go bezpłatnie przełożyć wyłącznie na następny dzień kalendarzowy po pierwotnym terminie, o ile są wolne miejsca i zapisy są otwarte. Późne odwołanie, inna zmiana lub nieobecność oznacza pełną opłatę albo odliczenie treningu z pakietu. Poważne sytuacje losowe rozpatruję indywidualnie."
   }
 ];
 

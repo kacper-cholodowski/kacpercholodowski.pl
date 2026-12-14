@@ -32,7 +32,8 @@ export default function Page() {
         <ul>
           <li>Na trening możesz zapisać się najpóźniej do godz. 20:00 dnia poprzedniego.</li>
           <li>Trening możesz bezpłatnie odwołać lub przełożyć najpóźniej <strong>24 godziny przed jego rozpoczęciem</strong>.</li>
-          <li>W przypadku późniejszego odwołania, zmiany terminu lub nieobecności obowiązuje pełna opłata za trening lub odliczenie go z pakietu.</li>
+          <li>Jeśli do treningu zostało mniej niż 24 godziny, możesz go bezpłatnie przełożyć wyłącznie na następny dzień kalendarzowy po pierwotnym terminie, o ile są wolne miejsca i zapisy są otwarte.</li>
+          <li>Przy odwołaniu lub innej zmianie terminu na mniej niż 24 godziny przed treningiem oraz w przypadku nieobecności obowiązuje pełna opłata za trening lub odliczenie go z pakietu.</li>
           <li>Wyjątek mogą stanowić wyłącznie poważne i uzasadnione sytuacje losowe, takie jak nagła choroba, wypadek lub inne niezależne od Ciebie zdarzenia uniemożliwiające udział w treningu. Każdą taką sytuację rozpatruję indywidualnie.</li>
           <li>Jeżeli trening odwoła trener, klient nie ponosi kosztów.</li>
         </ul>
