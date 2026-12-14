@@ -21,14 +21,14 @@ export default function Hero() {
       id="top"
       ref={ref}
       aria-labelledby="hero-title"
-      className="grain relative isolate flex min-h-[100svh] flex-col overflow-hidden bg-ink text-bone"
+      className="mobile-hero grain relative isolate flex min-h-[min(88svh,48rem)] lg:min-h-[100svh] flex-col overflow-hidden bg-ink text-bone"
     >
       {/* Zdjęcie – odsłaniane od prawej, z paralaksą i lekko wygaszonym kolorem */}
       <motion.div
         initial={{ clipPath: "inset(0 0 0 100%)" }}
         animate={{ clipPath: "inset(0 0 0 0%)" }}
         transition={{ duration: 1.5, delay: 0.1, ease }}
-        className="absolute inset-0 -z-10 lg:left-auto lg:w-[58%]"
+        className="mobile-hero-photo absolute inset-0 -z-10 lg:left-auto lg:w-[58%]"
       >
         <motion.div style={{ y: imgY, scale: imgScale }} className="h-full w-full">
           <motion.div
@@ -52,7 +52,7 @@ export default function Hero() {
       <div aria-hidden className="absolute inset-0 -z-10 bg-[linear-gradient(to_top,#0A0E1C_10%,rgba(10,14,28,0.86)_45%,rgba(10,14,28,0.2)_100%)] lg:bg-[linear-gradient(to_right,#0A0E1C_42%,rgba(10,14,28,0.5)_58%,rgba(10,14,28,0)_78%)]" />
       <div aria-hidden className="absolute inset-x-0 bottom-0 -z-10 h-48 bg-gradient-to-t from-ink to-transparent" />
 
-      <motion.div style={{ y: textY, opacity: fade }} className="container-x flex flex-1 flex-col justify-end pb-32 pt-32 lg:justify-center lg:pb-28 lg:pt-44">
+      <motion.div style={{ y: textY, opacity: fade }} className="mobile-hero-copy container-x flex flex-1 flex-col justify-end pb-8 pt-28 sm:pb-24 sm:pt-32 lg:justify-center lg:pb-28 lg:pt-44">
         <motion.p
           initial={{ opacity: 0, y: 12 }}
           animate={{ opacity: 1, y: 0 }}
@@ -71,11 +71,11 @@ export default function Hero() {
           ))}
         </motion.p>
 
-        <h1 id="hero-title" aria-label="Kacper Chołodowski – trener personalny w Zamościu" className="mt-7 font-display font-normal uppercase leading-[1.02] tracking-[0.015em]">
+        <h1 id="hero-title" aria-label="Kacper Chołodowski – trener personalny w Zamościu" className="mt-4 lg:mt-7 font-display font-normal uppercase leading-[1.02] tracking-[0.015em]">
           {["Kacper", "Chołodowski"].map((word, i) => (
             <span key={word} className="block overflow-hidden pb-[0.04em]">
               <motion.span
-                className="block text-[clamp(2.9rem,15.5vw,5.6rem)] sm:text-[clamp(5rem,12vw,6.6rem)] lg:text-[clamp(5.5rem,8.8vw,8.5rem)]"
+                className="block text-[clamp(1.7rem,7.3vw,3.8rem)] sm:text-[clamp(3rem,7.3vw,5.6rem)] lg:text-[clamp(5.5rem,8.8vw,8.5rem)]"
                 initial={{ y: "110%", rotate: 3 }}
                 animate={{ y: "0%", rotate: 0 }}
                 transition={{ duration: 1.15, delay: 0.45 + i * 0.13, ease }}
@@ -92,10 +92,10 @@ export default function Hero() {
           transition={{ duration: 0.9, delay: 0.85, ease }}
           className="max-w-[29rem]"
         >
-          <p className="mt-8 text-[1.3rem] font-medium tracking-[-0.02em] sm:text-[1.4rem]">{hero.subtitle}</p>
-          <p className="mt-4 text-[0.95rem] leading-[1.85] text-muted">{hero.text}</p>
+          <p className="mt-4 lg:mt-8 text-[1.15rem] font-medium tracking-[-0.02em] sm:text-[1.4rem]">{hero.subtitle}</p>
+          <p className="mt-2 lg:mt-4 text-[0.95rem] leading-relaxed lg:leading-[1.85] text-muted">{hero.text}</p>
 
-          <div className="mt-9 flex flex-col items-start gap-6">
+          <div className="mt-5 lg:mt-9 flex flex-col items-start gap-3 lg:gap-6">
             <a href="#kontakt" className="btn btn-sage w-full sm:w-auto sm:min-w-[15rem]">
               Zapytaj o współpracę <ArrowUpRight className="h-4 w-4" strokeWidth={2} />
             </a>
@@ -111,7 +111,7 @@ export default function Hero() {
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
         transition={{ delay: 1.4, duration: 1 }}
-        className="container-x absolute inset-x-0 bottom-6 hidden items-center justify-between sm:flex"
+        className="container-x absolute inset-x-0 bottom-6 hidden items-center justify-between lg:flex"
       >
         <a href="#dla-kogo" className="group flex items-center gap-4 text-bone/70 transition-colors hover:text-sage">
           <span className="grid h-10 w-10 place-items-center overflow-hidden rounded-full border border-bone/25 transition-colors group-hover:border-sage">
