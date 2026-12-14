@@ -61,13 +61,13 @@ export default function Gallery() {
   const item = open !== null ? gallery[open] : null;
 
   return (
-    <div className="mt-20">
-      <div className="flex items-end justify-between gap-6 border-b border-bone/10 pb-5">
+    <div className="mt-8 lg:mt-20">
+      <div className="flex flex-wrap items-end justify-between gap-2 lg:gap-6 border-b border-bone/10 pb-5">
         <h3 className="font-display text-[1.15rem] font-bold tracking-[-0.03em]">Więcej metamorfoz</h3>
-        <p className="text-[0.75rem] text-muted">Przed po lewej, po po prawej · kliknij, aby powiększyć</p>
+        <p className="text-[0.75rem] text-muted">Przed i po · przesuń galerię lub kliknij, aby powiększyć</p>
       </div>
 
-      <ul className="mt-8 columns-1 gap-4 sm:columns-2 lg:columns-3">
+      <ul className="mt-4 flex snap-x snap-mandatory items-start gap-3 overflow-x-auto pb-2 lg:mt-8 lg:block lg:columns-3 lg:gap-4 lg:overflow-visible">
         {visible.map((g, i) => (
           <motion.li
             key={g.before.src}
@@ -75,7 +75,7 @@ export default function Gallery() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "0px 0px -5% 0px" }}
             transition={{ duration: 0.8, delay: (i % 3) * 0.08, ease }}
-            className="mb-4 break-inside-avoid"
+            className="mb-0 w-[78%] shrink-0 snap-start lg:mb-4 lg:w-auto break-inside-avoid"
           >
             <button
               type="button"
