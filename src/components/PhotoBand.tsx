@@ -1,0 +1,41 @@
+"use client";
+
+import { useRef } from "react";
+import { motion, useScroll, useTransform } from "motion/react";
+import { images, site } from "@/content/site";
+import Photo from "./Photo";
+
+const ease = [0.22, 1, 0.36, 1] as const;
+
+/** Pas zdjęć z treningów – trzy kadry przesuwające się z różną prędkością */
+export default function PhotoBand() {
+  const ref = useRef<HTMLDivElement>(null);
+  const { scrollYProgress } = useScroll({ target: ref, offset: ["start end", "end start"] });
+  const y1 = useTransform(scrollYProgress, [0, 1], ["-5%", "5%"]);
+  const y2 = useTransform(scrollYProgress, [0, 1], [40, -40]);
+  const [a, b] = images.band;
+
+  return (
+    <section aria-label="Zdjęcia z treningów" className="overflow-hidden bg-bone pb-24 text-ink sm:pb-32">
+      <div ref={ref} className="container-x grid grid-cols-12 gap-3 sm:gap-5">
+        <motion.div
+          initial={{ clipPath: "inset(0 100% 0 0)" }}
+          whileInView={{ clipPath: "inset(0 0% 0 0)" }}
+          viewport={{ once: true, margin: "0px 0px -10% 0px" }}
+          transition={{ duration: 1.4, ease }}
+          className="relative col-span-12 aspect-[3/2] overflow-hidden lg:col-span-7"
+        >
+          <motion.div style={{ y: y1 }} className="absolute -inset-y-[6%] inset-x-0">
+            <Photo image={a} sizes="(min-width: 1024px) 56vw, 100vw" className="h-full w-full" imgClassName="object-[60%_50%]" />
+          </motion.div>
+        </motion.div>
+        <motion.div style={{ y: y2 }} className="col-span-12 lg:col-span-5 lg:self-end">
+          <Photo image={b} sizes="(min-width: 1024px) 38vw, 100vw" className="aspect-[3/2] lg:aspect-[4/5]" imgClassName="object-[28%_50%]" />
+        </motion.div>
+        <p className="eyebrow col-span-12 mt-2 !text-[0.54rem] text-ink/45">
+          Z treningów <span className="mx-1 opacity-60">/</span> {site.gym}, {site.gymPlace}, {site.city}
+        </p>
+      </div>
+    </section>
+  );
+}
