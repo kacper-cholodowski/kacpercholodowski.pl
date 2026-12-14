@@ -93,10 +93,22 @@ export const hero = {
 };
 
 export const goals = [
-  ["Chcesz schudnąć", "Masz za sobą kilka prób odchudzania i trudno Ci utrzymać efekty? Sprawdzimy, jak wygląda Twój dzień, i ustalimy, ile jeść oraz jak często trenować."],
-  ["Budujesz mięśnie", "Ćwiczysz regularnie, ale od kilku miesięcy Twoja sylwetka wygląda podobnie? Przyjrzymy się technice, obciążeniom, odżywianiu i regeneracji."],
-  ["Dopiero zaczynasz", "Na pierwszych treningach pokażę Ci, jak ustawić maszyny, dobrać ciężar i wykonać każde ćwiczenie. Możesz pytać o wszystko, nawet jeśli wydaje Ci się to oczywiste."],
-  ["Wracasz po przerwie", "Zaczniemy od sprawdzenia, które ćwiczenia i ciężary są dziś dla Ciebie odpowiednie. W miarę jak będziesz odzyskiwać siłę, stopniowo zwiększymy obciążenie."],
+  [
+    "Redukcja tkanki tłuszczowej",
+    "Masz dość diet, po których waga wraca ze zdwojoną siłą? Połączymy treningi z prostym systemem żywieniowym w mojej aplikacji BodyProject.app – dostajesz konkretne posiłki, gotową listę zakupów i jasny plan, dzięki czemu chudniesz bez głodówek i zgadywania, co dziś zjeść."
+  ],
+  [
+    "Budowa sylwetki i siły",
+    "Trenujesz od miesięcy, ale w lustrze niewiele się zmienia? Przeanalizujemy technikę, bodźce treningowe i regenerację, a w aplikacji BodyProject.app dopniemy kalorie i makroskładniki pod budowę masy. Wszystko masz pod ręką w telefonie, żeby każdy trening w końcu zaczął przynosić rezultat."
+  ],
+  [
+    "Pierwsze kroki na siłowni",
+    "Nie wiesz, od czego zacząć? Przeprowadzę Cię przez wszystko od zera – od ustawienia maszyn i bezpiecznej techniki, po proste nawyki żywieniowe w aplikacji BodyProject.app. Pełne wsparcie zarówno na sali, jak i poza nią."
+  ],
+  [
+    "Powrót do formy po przerwie",
+    "Długa pauza, kontuzja albo brak czasu wybiły Cię z rytmu? Wrócimy do obciążeń bezpiecznym tempem, a dzięki gotowym jadłospisom i śledzeniu postępów w aplikacji BodyProject.app odzyskasz regularność bez stresu i wywracania całego dnia do góry nogami."
+  ]
 ];
 
 export const about = {
