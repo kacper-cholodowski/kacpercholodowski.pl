@@ -29,6 +29,7 @@ export default function BeforeAfter({ before, after, name, ratio }: Props) {
   const onUp = () => (dragging.current = false);
 
   const onKey = (e: KeyboardEvent) => {
+    if (["ArrowLeft", "ArrowRight", "Home", "End"].includes(e.key)) e.preventDefault();
     if (e.key === "ArrowLeft") setPos((p) => Math.max(3, p - 5));
     if (e.key === "ArrowRight") setPos((p) => Math.min(97, p + 5));
     if (e.key === "Home") setPos(3);
@@ -43,7 +44,7 @@ export default function BeforeAfter({ before, after, name, ratio }: Props) {
       onPointerUp={onUp}
       onPointerCancel={onUp}
       style={{ aspectRatio: ratio, width: `min(100%, calc(72svh * ${ratio}))` }}
-      className="relative mx-auto cursor-ew-resize touch-pan-y select-none overflow-hidden rounded-[4px] bg-graphite"
+      className="mobile-comparison relative mx-auto cursor-ew-resize touch-pan-y select-none overflow-hidden rounded-[4px] bg-graphite"
     >
       {/* PO – pod spodem */}
       <Photo image={after} label={`${name} – zdjęcie PO`} className="absolute inset-0" sizes="(min-width: 1024px) 30vw, 90vw" />
@@ -71,8 +72,8 @@ export default function BeforeAfter({ before, after, name, ratio }: Props) {
           role="slider"
           tabIndex={0}
           aria-label={`Porównanie sylwetki ${name} przed i po`}
-          aria-valuemin={0}
-          aria-valuemax={100}
+          aria-valuemin={3}
+          aria-valuemax={97}
           aria-valuenow={Math.round(pos)}
           aria-valuetext={`${Math.round(pos)}% zdjęcia przed`}
           onKeyDown={onKey}
