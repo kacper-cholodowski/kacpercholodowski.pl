@@ -71,11 +71,11 @@ export default function Hero() {
           ))}
         </motion.p>
 
-        <h1 id="hero-title" aria-label="Kacper Chołodowski – trener personalny w Zamościu" className="mt-7 font-display font-extrabold uppercase leading-[1.04] tracking-[-0.035em]">
+        <h1 id="hero-title" aria-label="Kacper Chołodowski – trener personalny w Zamościu" className="mt-7 font-display font-normal uppercase leading-[1.02] tracking-[0.015em]">
           {["Kacper", "Chołodowski"].map((word, i) => (
             <span key={word} className="block overflow-hidden pb-[0.04em]">
               <motion.span
-                className="block text-[clamp(1.85rem,8.6vw,3.2rem)] sm:text-[clamp(2.8rem,7.6vw,4.2rem)] lg:text-[clamp(3.4rem,5.2vw,5.9rem)]"
+                className="block text-[clamp(2.9rem,15.5vw,5.6rem)] sm:text-[clamp(5rem,12vw,6.6rem)] lg:text-[clamp(5.5rem,8.8vw,8.5rem)]"
                 initial={{ y: "110%", rotate: 3 }}
                 animate={{ y: "0%", rotate: 0 }}
                 transition={{ duration: 1.15, delay: 0.45 + i * 0.13, ease }}

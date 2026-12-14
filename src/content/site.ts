@@ -89,7 +89,7 @@ export const hero = {
   eyebrow: ["Trener personalny", "Zamość i online"],
   caption: "FitLife · Revia Park, Zamość",
   subtitle: "Pomogę Ci schudnąć, zbudować mięśnie i poczuć się pewniej na siłowni.",
-  text: "Prowadzę treningi personalne w Zamościu i pracuję z podopiecznymi online. Jeśli dopiero zaczynasz, pokażę Ci, jak ćwiczyć. Jeśli trenujesz już od kilku lat, wspólnie sprawdzimy, co warto zmienić w treningu i odżywianiu.",
+  text: "Prowadzę treningi personalne w Zamościu i pracuję z podopiecznymi online. Jeśli dopiero zaczynasz, pokażę Ci, jak ćwiczyć. Jeśli trenujesz już od jakiegoś czasu, wspólnie sprawdzimy, co warto zmienić w treningu i odżywianiu.",
 };
 
 export const goals = [

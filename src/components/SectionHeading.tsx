@@ -34,7 +34,7 @@ export default function SectionHeading({ id, index, label, lines, accentFrom = 9
       >
         {index} <span className="mx-1 opacity-60">/</span> {label}
       </motion.p>
-      <h2 id={id} className={`h-section mt-6 ${size === "lg" ? "!text-[clamp(2.2rem,6.4vw,4rem)]" : ""}`}>
+      <h2 id={id} className={`h-section mt-6 ${size === "lg" ? "!text-[clamp(2rem,10vw,3.45rem)] sm:!text-[clamp(3.4rem,6.5vw,5.25rem)]" : ""}`}>
         {lines.map((line, i) => (
           <span key={i} className="block overflow-hidden pb-[0.08em]">
             <motion.span

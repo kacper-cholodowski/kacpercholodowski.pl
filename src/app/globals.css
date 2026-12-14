@@ -20,7 +20,7 @@
   --color-bpsage: #bad3bd;
 
   --font-display: var(--font-unbounded), "Unbounded", ui-sans-serif, system-ui, sans-serif;
-  --font-sans: var(--font-manrope), "Manrope", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-barlow), "Barlow", ui-sans-serif, system-ui, sans-serif;
 
   --ease-soft: cubic-bezier(0.22, 1, 0.36, 1);
 }
@@ -65,7 +65,7 @@
   @media (min-width: 1024px) { .container-x { padding-inline: 3rem; } }
 
   .eyebrow {
-    font-family: var(--font-sans);
+    font-family: var(--font-condensed), sans-serif;
     font-size: 0.68rem;
     font-weight: 700;
     letter-spacing: 0.24em;
@@ -73,14 +73,19 @@
   }
 
   .h-section {
-    font-family: var(--font-display);
-    font-weight: 700;
-    letter-spacing: -0.045em;
+    font-family: var(--font-bebas), sans-serif;
+    font-weight: 400;
+    letter-spacing: 0.02em;
     line-height: 1.04;
-    font-size: clamp(2rem, 5.6vw, 3.4rem);
+    font-size: clamp(2rem, 9.5vw, 4.5rem);
     text-wrap: balance;
   }
 
+  .btn, .text-link, nav a:not([aria-label]), #wspolpraca article > a {
+    font-family: var(--font-condensed), sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 0.07em;
+  }
   .btn {
     position: relative;
     display: inline-flex;
@@ -92,11 +97,13 @@
     border-radius: 5px;
     font-weight: 700;
     font-size: 0.9rem;
-    letter-spacing: -0.01em;
+    letter-spacing: 0.075em;
     overflow: hidden;
     isolation: isolate;
     transition: color 0.45s var(--ease-soft), border-color 0.45s var(--ease-soft), transform 0.35s var(--ease-soft);
-    white-space: nowrap;
+    white-space: normal;
+    text-align: left;
+    line-height: 1.2;
   }
   /* Wypełnienie przesuwające się od dołu przy najechaniu */
   .btn::before {
@@ -197,4 +204,23 @@
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; }
+}
+
+/* Zachowaj firmowy krój w monogramie i na ekranach aplikacji. */
+:is(h1,h2,h3).font-display, :is(h1,h2,h3).font-display > button,
+main dt.font-display, #wspolpraca article p.font-display {
+  font-family: var(--font-bebas), sans-serif;
+  font-weight: 400;
+  letter-spacing: .02em;
+  font-synthesis: none;
+}
+#about-title, #bp-title { font-size: clamp(2.6rem, 9.5vw, 4.25rem); }
+main h3.font-display, main dt.font-display { font-size: clamp(1.45rem, 2.2vw, 1.8rem); line-height: 1.15; }
+#wspolpraca article h3 { max-width: 15ch; font-size: 2rem; }
+#wspolpraca article p.font-display { font-size: 2rem; }
+.eyebrow { font-size: .79rem !important; letter-spacing: .16em; }
+nav a:not([aria-label]) { font-weight: 600; font-size: .94rem; }
+@media (max-width: 639px) {
+  .btn { gap: .875rem; padding: .8rem 1rem; }
+  .btn svg { flex-shrink: 0; }
 }
