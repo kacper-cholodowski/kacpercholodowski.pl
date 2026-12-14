@@ -28,7 +28,7 @@ jobs:
           NEXT_PUBLIC_SITE_URL: https://kacpercholodowski.pl
 
       - name: Instalacja lftp
-        run: sudo apt-get update -qq && sudo apt-get install -y -qq lftp
+        run: sudo rm -f /etc/apt/sources.list.d/microsoft*.list /etc/apt/sources.list.d/microsoft*.sources; (sudo apt-get update -qq || true) && sudo apt-get install -y -qq lftp
 
       - name: Wysyłka na Hostido (FTPS)
         env:
