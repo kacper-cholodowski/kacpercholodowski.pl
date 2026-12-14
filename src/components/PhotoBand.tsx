@@ -32,8 +32,23 @@ export default function PhotoBand() {
         <motion.div style={{ y: y2 }} className="col-span-12 lg:col-span-5 lg:self-end">
           <Photo image={b} sizes="(min-width: 1024px) 38vw, 100vw" className="aspect-[4/5] sm:aspect-[3/2] lg:aspect-[4/5]" imgClassName="object-[0%_40%]" />
         </motion.div>
+        {images.form?.length > 0 && (
+          <div className="col-span-12 mt-14 grid grid-cols-3 gap-2 sm:mt-16 sm:gap-5 lg:mt-24">
+            {images.form.map((img, i) => (
+              <motion.div
+                key={img.src}
+                initial={{ opacity: 0, y: 40 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true, margin: "0px 0px -10% 0px" }}
+                transition={{ duration: 1, delay: i * 0.12, ease }}
+              >
+                <Photo image={img} sizes="(min-width: 1024px) 30vw, 33vw" className="aspect-[1/2] w-full lg:aspect-[3/5]" imgClassName="object-[50%_20%]" />
+              </motion.div>
+            ))}
+          </div>
+        )}
         <p className="eyebrow col-span-12 mt-2 !text-[0.54rem] text-ink/45">
-          Z treningów <span className="mx-1 opacity-60">/</span> {site.gym}, {site.gymPlace}, {site.city}
+          Z treningów i przygotowań <span className="mx-1 opacity-60">/</span> {site.gym}, {site.gymPlace}, {site.city}
         </p>
       </div>
     </section>

@@ -81,6 +81,11 @@ export const images = {
   band: [
     { src: "/images/trener/uginanie-hantla.jpg", alt: "Kacper Chołodowski podczas treningu bicepsa z hantlem w FitLife" },
     { src: "/images/trener/lustro.jpg", alt: "Kacper Chołodowski przed lustrem na siłowni" },
+  ] as Img[],  /** Rząd pionowych zdjęć sylwetki pod pasem – puste = brak */
+  form: [
+    { src: "/images/trener/forma-przod.jpg", alt: "Kacper Chołodowski – sylwetka z przodu, poza front lat spread" },
+    { src: "/images/trener/forma-bok.jpg", alt: "Kacper Chołodowski – poza side chest" },
+    { src: "/images/trener/forma-medale.jpg", alt: "Kacper Chołodowski z medalami IFBB Pro League" },
   ] as Img[],
 };
 
