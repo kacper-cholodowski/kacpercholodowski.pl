@@ -13,11 +13,11 @@ export default function MobileCta() {
     let contactInView = false;
     const contact = document.getElementById("kontakt");
     const io = contact
-      ? new IntersectionObserver(([e]) => { contactInView = e.isIntersecting; onScroll(); }, { threshold: 0.05 })
+      ? new IntersectionObserver(([e]) => { contactInView = e.isIntersecting; onScroll(); }, { threshold: 0 })
       : null;
     if (contact && io) io.observe(contact);
     function onScroll() {
-      setVisible(window.scrollY > window.innerHeight * 0.75 && !contactInView);
+      setVisible(window.scrollY > window.innerHeight * 0.55 && !contactInView);
     }
     onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });
@@ -35,7 +35,7 @@ export default function MobileCta() {
           animate={{ y: 0, opacity: 1 }}
           exit={{ y: 90, opacity: 0 }}
           transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
-          className="fixed inset-x-0 bottom-0 z-40 px-4 pb-[max(1rem,env(safe-area-inset-bottom))] lg:hidden"
+          className="fixed inset-x-0 bottom-0 z-40 px-4 pb-[max(0.5rem,env(safe-area-inset-bottom))] lg:hidden"
         >
           <a href={sectionHref("#kontakt")} className="btn btn-sage w-full shadow-[0_14px_40px_-10px_rgba(0,0,0,0.6)]">
             Rozpocznij współpracę <ArrowRight className="h-4 w-4" strokeWidth={2} />
