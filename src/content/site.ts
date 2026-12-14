@@ -79,7 +79,7 @@ export const images = {
   contact: { src: "/images/trener/kontakt.jpg", alt: "Kacper Chołodowski z hantlami na siłowni" } as Img,
   /** Pas zdjęć z treningów pod sekcją O mnie */
   band: [
-    { src: "/images/trener/uginanie-hantla.jpg", alt: "Kacper Chołodowski podczas treningu bicepsa z hantlem w FitLife" },
+    { src: "/images/trener/uginanie-hantla-2.jpg", alt: "Kacper Chołodowski podczas treningu bicepsa z hantlem w FitLife" },
     { src: "/images/trener/lustro.jpg", alt: "Kacper Chołodowski przed lustrem na siłowni" },
   ] as Img[],  /** Rząd pionowych zdjęć sylwetki pod pasem – puste = brak */
   form: [

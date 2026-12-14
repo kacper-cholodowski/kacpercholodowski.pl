@@ -75,7 +75,7 @@ export default function About() {
           >
             01 <span className="mx-1 opacity-60">/</span> {about.label}
           </motion.p>
-          <h2 id="about-title" className="mt-5 font-display text-[clamp(2.3rem,6.2vw,4.4rem)] font-extrabold uppercase leading-[0.95] tracking-[-0.045em]">
+          <h2 id="about-title" className="mt-5 font-display text-[clamp(1.75rem,4.4vw,3.3rem)] font-extrabold uppercase leading-[0.95] tracking-[-0.045em]">
             {about.name.map((line, i) => (
               <span key={line} className="block overflow-hidden pb-[0.06em]">
                 <motion.span
