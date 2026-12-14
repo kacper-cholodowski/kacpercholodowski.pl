@@ -232,17 +232,20 @@ nav a:not([aria-label]) { font-weight: 600; font-size: .94rem; }
   #main > section:not(#top):not(.mobile-about):not(.mobile-photo-band) { padding-block: 3rem; }
   #main > #dla-kogo { padding-block: 2.5rem; }
   .container-x { padding-inline: 1rem; }
-  .mobile-reveal { opacity: 1 !important; transform: none !important; }
   .mobile-heading-line { transform: none !important; }
   .mobile-hero-copy { transform: none !important; opacity: 1 !important; }
   .mobile-hero-photo, .mobile-hero-photo > div, .mobile-hero-photo > div > div { transform: none !important; clip-path: none !important; }
   .mobile-hero h1 span { transform: none !important; }
   .mobile-hero h1 { overflow-wrap: anywhere; }
   .mobile-hero h1 > span > span { font-size: clamp(1.7rem, 7.3vw, 4.2rem); }
+  .mobile-about [style*="clip-path"], .mobile-photo-band [style*="clip-path"] { clip-path: none !important; }
+  .mobile-about h2 span, #bp-title span { transform: none !important; }
   .mobile-about [style*="translateY"], .mobile-photo-band [style*="translateY"] { transform: none !important; }
+  .grain::before, .grain::after { background-image: none; }
   .mobile-comparison { --comparison-height: 48svh; max-width: 100%; }
   .mobile-phone-preview { max-width: 32rem; margin-inline: auto; perspective: none !important; }
-  .mobile-phone-preview > div, .mobile-phone-preview > div > div, .mobile-phone-preview > div > div > div { transform: none !important; opacity: 1 !important; }
+  .mobile-phone-preview > div, .mobile-phone-preview > div > div { transform: none !important; }
+  .mobile-phone-preview > div > div > div { transform: none !important; opacity: 1 !important; }
   #wspolpraca article details > summary { list-style: none; }
   #wspolpraca article details > summary::-webkit-details-marker { display: none; }
   #wspolpraca article details[open] > summary > span { transform: rotate(45deg); }
