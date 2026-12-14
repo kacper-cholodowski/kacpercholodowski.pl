@@ -39,6 +39,10 @@ export const site = {
   email: "trenercholodowski@gmail.com",
   phone: "535 596 806",
 
+  /** Rezerwacja treningów dla stałych podopiecznych (przekierowanie na kalendarz – patrz public/.htaccess) */
+  booking: "/rezerwacja",
+  bookingTarget: "https://moj-kalendarz.kacperch022.workers.dev/",
+
   social: {
     instagram: "https://www.instagram.com/kacper_cholodowski/",
     instagramHandle: "@kacper_cholodowski",

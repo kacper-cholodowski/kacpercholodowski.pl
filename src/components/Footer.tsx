@@ -6,6 +6,7 @@ export default function Footer() {
   const year = new Date().getFullYear();
   const links = [
     ...nav.map((l) => ({ ...l, href: sectionHref(l.href), ext: false })),
+    { href: site.booking, label: "Rezerwacja dla podopiecznych", ext: false },
     { href: site.social.instagram, label: "Instagram", ext: true },
     { href: site.social.facebook, label: "Facebook", ext: true },
     { href: site.social.bodyproject, label: "BodyProject.app", ext: true },

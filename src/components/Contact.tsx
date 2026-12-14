@@ -38,6 +38,15 @@ export default function Contact() {
                 </a>
               </div>
             </div>
+            <div className="rounded-lg border border-bone/10 bg-graphite/60 p-5">
+              <p className="text-[0.9rem] font-bold">Trenujesz już ze mną?</p>
+              <p className="mt-2 text-[0.78rem] leading-relaxed text-muted">
+                Wolny termin zarezerwujesz sam w moim kalendarzu. Jeśli dopiero zaczynamy, napisz najpierw przez formularz.
+              </p>
+              <a href={site.booking} className="btn btn-ghost-light mt-4 !min-h-10 !px-4 !text-[0.78rem]">
+                Zarezerwuj trening <ArrowUpRight className="h-4 w-4" aria-hidden />
+              </a>
+            </div>
             <div className="flex gap-7 text-[0.8rem] font-semibold">
               <a href={site.social.instagram} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 hover:text-sage">
                 <InstagramIcon className="h-5 w-5" /> Instagram <ArrowUpRight className="h-3.5 w-3.5" aria-hidden />

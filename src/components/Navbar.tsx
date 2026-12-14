@@ -84,6 +84,9 @@ export default function Navbar() {
         </ul>
 
         <div className="flex items-center gap-2">
+          <a href={site.booking} className="hidden px-3 text-[0.8rem] font-semibold text-bone/70 transition-colors hover:text-sage xl:inline-block">
+            Rezerwacja
+          </a>
           <a href={sectionHref("#kontakt")} className="btn btn-ghost-light hidden !min-h-11 !gap-6 !px-4 !text-[0.8rem] sm:inline-flex">
             Rozpocznij współpracę <ArrowUpRight className="h-4 w-4" strokeWidth={1.8} />
           </a>
@@ -133,6 +136,9 @@ export default function Navbar() {
             <div className="mt-10 space-y-6">
               <a href={sectionHref("#kontakt")} onClick={() => setOpen(false)} className="btn btn-sage w-full">
                 Rozpocznij współpracę <ArrowUpRight className="h-4 w-4" />
+              </a>
+              <a href={site.booking} onClick={() => setOpen(false)} className="btn btn-ghost-light w-full">
+                Rezerwacja dla podopiecznych <ArrowUpRight className="h-4 w-4" />
               </a>
               <div className="flex items-center justify-center gap-6 text-sm text-bone/60">
                 <a href={site.social.instagram} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 hover:text-bone">
