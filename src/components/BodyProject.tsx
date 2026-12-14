@@ -1,6 +1,7 @@
 "use client";
 
 import { useRef, useState, type PointerEvent, type ReactNode } from "react";
+import useCompactMotion from "./useCompactMotion";
 import Image from "next/image";
 import { motion, useScroll, useTransform } from "motion/react";
 import { Activity, ArrowLeftRight, ArrowUpRight, Check, Dumbbell, Flame, Ruler, ShoppingCart, Smartphone, Utensils } from "lucide-react";
@@ -214,13 +215,14 @@ function MeasureScreen() {
 
 /** Trzy telefony – środkowy reaguje na kursor, boczne przesuwają się z paralaksą */
 function Phones() {
+  const compact = useCompactMotion();
   const ref = useRef<HTMLDivElement>(null);
   const { scrollYProgress } = useScroll({ target: ref, offset: ["start end", "end start"] });
   const side = useTransform(scrollYProgress, [0, 1], [40, -30]);
   const mid = useTransform(scrollYProgress, [0, 1], [70, -70]);
   const [tilt, setTilt] = useState({ x: 0, y: 0 });
   const onMove = (e: PointerEvent<HTMLDivElement>) => {
-    if (e.pointerType !== "mouse") return;
+    if (compact || e.pointerType !== "mouse") return;
     const r = e.currentTarget.getBoundingClientRect();
     setTilt({ x: ((e.clientY - r.top) / r.height - 0.5) * -8, y: ((e.clientX - r.left) / r.width - 0.5) * 10 });
   };
@@ -234,7 +236,7 @@ function Phones() {
         {[<DietScreen key="d" />, <TrainingScreen key="t" />, <MeasureScreen key="m" />].map((screen, i) => (
           <motion.div
             key={i}
-            style={{ y: i === 1 ? mid : side }}
+            style={compact ? undefined : { y: i === 1 ? mid : side }}
             className={i === 1 ? "z-10 scale-[1.1]" : "opacity-95"}
           >
             <motion.div
