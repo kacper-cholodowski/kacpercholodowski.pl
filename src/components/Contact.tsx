@@ -41,7 +41,7 @@ export default function Contact() {
             <div className="rounded-lg border border-bone/10 bg-graphite/60 p-5">
               <p className="text-[0.9rem] font-bold">Trenujesz już ze mną?</p>
               <p className="mt-2 text-[0.78rem] leading-relaxed text-muted">
-                Wolny termin zarezerwujesz sam w moim kalendarzu. Jeśli dopiero zaczynamy, napisz najpierw przez formularz.
+                Wpisz imię i nazwisko i wybierz wolny termin, albo odwołaj i przełóż trening. Jeśli dopiero zaczynamy, napisz najpierw przez formularz.
               </p>
               <a href={site.booking} className="btn btn-ghost-light mt-4 !min-h-10 !px-4 !text-[0.78rem]">
                 Zarezerwuj trening <ArrowUpRight className="h-4 w-4" aria-hidden />
