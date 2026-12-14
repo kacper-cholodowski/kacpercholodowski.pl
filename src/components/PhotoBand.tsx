@@ -4,12 +4,14 @@ import { useRef } from "react";
 import { motion, useScroll, useTransform } from "motion/react";
 import { images, site } from "@/content/site";
 import Photo from "./Photo";
+import useCompactMotion from "./useCompactMotion";
 
 const ease = [0.22, 1, 0.36, 1] as const;
 
 /** Pas zdjęć z treningów – trzy kadry przesuwające się z różną prędkością */
 export default function PhotoBand() {
   const ref = useRef<HTMLDivElement>(null);
+  const compact = useCompactMotion();
   const { scrollYProgress } = useScroll({ target: ref, offset: ["start end", "end start"] });
   const y1 = useTransform(scrollYProgress, [0, 1], ["-5%", "5%"]);
   const y2 = useTransform(scrollYProgress, [0, 1], [40, -40]);
@@ -25,11 +27,11 @@ export default function PhotoBand() {
           transition={{ duration: 1.4, ease }}
           className="relative col-span-6 aspect-[4/5] lg:aspect-[3/2] overflow-hidden lg:col-span-7"
         >
-          <motion.div style={{ y: y1 }} className="absolute -inset-y-[6%] inset-x-0">
+          <motion.div style={compact ? undefined : { y: y1 }} className="absolute -inset-y-[6%] inset-x-0">
             <Photo image={a} sizes="(min-width: 1024px) 56vw, 100vw" className="h-full w-full" imgClassName="object-[50%_30%]" />
           </motion.div>
         </motion.div>
-        <motion.div style={{ y: y2 }} className="col-span-6 lg:col-span-5 lg:self-end">
+        <motion.div style={compact ? undefined : { y: y2 }} className="col-span-6 lg:col-span-5 lg:self-end">
           <Photo image={b} sizes="(min-width: 1024px) 38vw, 100vw" className="aspect-[4/5]" imgClassName="object-[0%_40%]" />
         </motion.div>
         {images.form?.length > 0 && (
