@@ -14,7 +14,7 @@ function Card({ plan, i }: { plan: Plan; i: number }) {
   const featured = !!plan.featured;
   const Icon = icons[plan.icon];
   const muted = featured ? "text-white/70" : "text-muted";
-  const linkCls = `group/link mt-auto flex items-center justify-between border-t pt-5 text-[0.88rem] font-bold transition-colors ${
+  const linkCls = `group/link mt-auto flex items-center justify-between border-t min-h-11 pt-3 lg:pt-5 text-[0.88rem] font-bold transition-colors ${
     featured ? "border-white/20 hover:text-sage" : "border-bone/10 hover:text-sage"
   }`;
   const arrow = <ArrowUpRight className="h-4 w-4 transition-transform duration-500 group-hover/link:-translate-y-0.5 group-hover/link:translate-x-0.5 group-hover/link:rotate-45" strokeWidth={1.8} />;
@@ -25,7 +25,7 @@ function Card({ plan, i }: { plan: Plan; i: number }) {
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, margin: "0px 0px -10% 0px" }}
       transition={{ duration: 1, delay: i * 0.12, ease }}
-      className={`group relative flex flex-col rounded-lg border p-7 transition-[transform,box-shadow,border-color] duration-500 hover:-translate-y-1.5 sm:p-8 ${
+      className={`group relative flex flex-col rounded-lg border p-4 lg:p-7 transition-[transform,box-shadow,border-color] duration-500 hover:-translate-y-1.5 lg:p-8 ${
         featured
           ? "border-forest bg-forest text-white shadow-[0_40px_80px_-40px_rgba(61,94,240,0.6)]"
           : "border-bone/10 bg-graphite text-bone hover:border-bone/25 hover:shadow-[0_40px_80px_-40px_rgba(0,0,0,0.8)]"
@@ -41,12 +41,22 @@ function Card({ plan, i }: { plan: Plan; i: number }) {
         </span>
       )}
 
-      <h3 className="mt-10 max-w-[11ch] font-display text-[1.45rem] font-bold leading-[1.15] tracking-[-0.035em] sm:text-[1.6rem]">{plan.title}</h3>
-      <p className={`mt-5 text-[0.85rem] leading-relaxed ${muted}`}>
+      <h3 className="mt-3 lg:mt-10 max-w-none lg:max-w-[11ch] font-display text-[1.45rem] font-bold leading-[1.15] tracking-[-0.035em] sm:text-[1.6rem]">{plan.title}</h3>
+      <p className={`mt-2 lg:mt-5 text-[0.85rem] leading-relaxed ${muted}`}>
         {plan.tagline[0]}{" "}{plan.tagline[1]}
       </p>
 
-      <ul className="mt-8 space-y-3">
+      <div className="hidden lg:block"><ul className="mt-3 space-y-2 lg:mt-8 lg:space-y-3">
+        {plan.features.map((f) => (
+          <li key={f} className="flex items-start gap-3 text-[0.85rem]">
+            <Check className="mt-0.5 h-3.5 w-3.5 shrink-0" strokeWidth={2.2} aria-hidden />
+            <span>{f}</span>
+          </li>
+        ))}
+      </ul></div>
+      <details className="mt-2 lg:hidden">
+        <summary className="flex min-h-11 cursor-pointer items-center justify-between text-sm font-semibold">Co obejmuje współpraca? <span aria-hidden>＋</span></summary>
+        <ul className="mt-3 space-y-2 lg:mt-8 lg:space-y-3">
         {plan.features.map((f) => (
           <li key={f} className="flex items-start gap-3 text-[0.85rem]">
             <Check className="mt-0.5 h-3.5 w-3.5 shrink-0" strokeWidth={2.2} aria-hidden />
@@ -54,14 +64,16 @@ function Card({ plan, i }: { plan: Plan; i: number }) {
           </li>
         ))}
       </ul>
+      </details>
+
 
       {plan.location && (
-        <p className={`mt-7 flex items-center gap-2 text-[0.75rem] ${muted}`}>
+        <p className={`mt-3 lg:mt-7 flex items-center gap-2 text-[0.75rem] ${muted}`}>
           <MapPin className="h-3.5 w-3.5" strokeWidth={1.6} aria-hidden /> {plan.location}
         </p>
       )}
 
-      <div className="mb-6 mt-auto pt-8">
+      <div className="mb-3 mt-3 pt-0 lg:mb-6 lg:mt-auto lg:pt-8">
         {plan.badge && (
           <p className={`mb-2 inline-block rounded-[4px] px-2 py-1 text-[0.68rem] font-semibold ${featured ? "bg-white/15 text-white" : "bg-sage/15 text-sage"}`}>{plan.badge}</p>
         )}
@@ -97,7 +109,7 @@ export default function Offer() {
           </Reveal>
         </div>
 
-        <div className="mt-14 grid gap-4 lg:mt-16 lg:grid-cols-3">
+        <div className="mt-6 grid gap-3 lg:mt-14 lg:gap-4 lg:mt-16 lg:grid-cols-3">
           {plans.map((plan, i) => (
             <Card key={plan.id} plan={plan} i={i} />
           ))}
