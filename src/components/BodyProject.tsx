@@ -42,7 +42,7 @@ function Tabs({ active }: { active: "Dieta" | "Trening" | "Pomiary" }) {
 /** Ramka telefonu */
 function Phone({ children, className = "" }: { children: ReactNode; className?: string }) {
   return (
-    <div className={`relative rounded-[2.2rem] bg-[#121413] p-[0.4rem] shadow-[0_45px_80px_-35px_rgba(40,70,56,0.55),0_0_0_1px_rgba(16,18,17,0.9)] ${className}`}>
+    <div className={`relative rounded-[2.2rem] bg-[#121413] p-[0.4rem] ring-1 ring-[#121413] ${className}`}>
       <div className={`relative aspect-[9/19.5] overflow-hidden rounded-[1.85rem] ${APP.bg} text-[#1d2b22]`}>
         <span aria-hidden className="absolute left-1/2 top-1.5 z-10 h-[0.9rem] w-[30%] -translate-x-1/2 rounded-full bg-[#121413]" />
         <div className="flex h-full flex-col gap-2 px-2.5 pb-3 pt-7 font-sans">{children}</div>
@@ -227,7 +227,6 @@ function Phones() {
 
   return (
     <div ref={ref} onPointerMove={onMove} onPointerLeave={() => setTilt({ x: 0, y: 0 })} className="relative [perspective:1600px]">
-      <div aria-hidden className="absolute inset-x-[4%] bottom-[2%] top-[10%] rounded-[2.5rem] bg-[radial-gradient(120%_90%_at_50%_30%,#c9d5ff_0%,#dfe6ff_45%,rgba(223,230,255,0)_75%)]" />
       <div
         className="relative grid grid-cols-3 items-center gap-2.5 px-1 py-12 transition-transform duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] [transform-style:preserve-3d] sm:gap-4 sm:px-4"
         style={{ transform: `rotateX(${tilt.x}deg) rotateY(${tilt.y}deg)` }}
