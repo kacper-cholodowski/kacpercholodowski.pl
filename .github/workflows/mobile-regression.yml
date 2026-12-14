@@ -23,7 +23,7 @@ jobs:
       - name: Build both versions
         run: |
           for dir in baseline candidate; do
-            (cd "$dir" && npm ci && npm run build && npm run typecheck) || exit 1
+            (cd "$dir" && (npm ci || npm install) && npm run build && npm run typecheck) || exit 1
           done
         env:
           NEXT_PUBLIC_SITE_URL: https://kacpercholodowski.pl
