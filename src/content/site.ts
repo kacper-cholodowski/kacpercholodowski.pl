@@ -74,7 +74,7 @@ export const images = {
   hero: { src: "/images/trener/hero.jpg", alt: "Kacper Chołodowski – trener personalny w Zamościu, zawodnik Classic Physique" } as Img,
   aboutMain: { src: "/images/trener/zawody-classic-physique.jpg", alt: "Kacper Chołodowski z medalami po zawodach IFBB Pro League / NPC Worldwide – European Festival of Bodybuilding & Fitness" } as Img,
   /** Mniejsze zdjęcie w sekcji O mnie – puste = brak */
-  aboutSecond: { src: "/images/trener/trening-z-podopieczna.jpg?v=2", alt: "Kacper Chołodowski koryguje technikę ćwiczenia podczas treningu personalnego" } as Img,
+  aboutSecond: { src: "/images/trener/trening-z-podopieczna.jpg?v=3", alt: "Kacper Chołodowski koryguje technikę ćwiczenia podczas treningu personalnego" } as Img,
   /** Zdjęcie przy formularzu – puste = sekcja bez zdjęcia */
   contact: { src: "/images/trener/kontakt.jpg", alt: "Kacper Chołodowski z hantlami na siłowni" } as Img,
   /** Pas zdjęć z treningów pod sekcją O mnie */
