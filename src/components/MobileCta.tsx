@@ -34,7 +34,7 @@ export default function MobileCta() {
           initial={{ y: 90, opacity: 0 }}
           animate={{ y: 0, opacity: 1 }}
           exit={{ y: 90, opacity: 0 }}
-          transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
+          transition={{ duration: 0.25, ease: [0.22, 1, 0.36, 1] }}
           className="fixed inset-x-0 bottom-0 z-40 px-4 pb-[max(0.5rem,env(safe-area-inset-bottom))] lg:hidden"
         >
           <a href={sectionHref("#kontakt")} className="btn btn-sage w-full shadow-[0_14px_40px_-10px_rgba(0,0,0,0.6)]">
