@@ -4,7 +4,7 @@ import { site } from "@/content/site";
 
 export const metadata: Metadata = {
   title: "Regulamin",
-  alternates: { canonical: "/regulamin" },
+  alternates: { canonical: "/regulamin/" },
 };
 
 export default function Page() {

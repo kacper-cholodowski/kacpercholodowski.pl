@@ -22,7 +22,7 @@ export default function JsonLd() {
         url: site.url,
         image: `${site.url}${site.ogImage}`,
         knowsAbout: ["trening siłowy", "redukcja tkanki tłuszczowej", "budowanie masy mięśniowej", "Classic Physique", "dieta"],
-        sameAs: [site.social.instagram, site.social.facebook, site.social.bodyproject],
+        sameAs: [site.social.instagram, site.social.facebook],
         worksFor: { "@id": businessId },
       },
       {
@@ -33,11 +33,13 @@ export default function JsonLd() {
         image: `${site.url}${site.ogImage}`,
         description: site.description,
         founder: { "@id": personId },
+        hasMap: site.mapsUrl,
+        priceRange: "120–150 PLN za trening personalny",
         ...(site.phone ? { telephone: site.phoneIntl } : {}),
         ...(site.email ? { email: site.email } : {}),
         address: {
           "@type": "PostalAddress",
-          ...(site.streetAddress ? { streetAddress: `${site.gym}, ${site.gymPlace}, ${site.streetAddress}` } : {}),
+          ...(site.streetAddress ? { streetAddress: site.streetAddress } : {}),
           ...(site.postalCode ? { postalCode: site.postalCode } : {}),
           addressLocality: site.city,
           addressRegion: site.region,
@@ -56,7 +58,6 @@ export default function JsonLd() {
             itemOffered: { "@type": "Service", name: p.title, description: [...p.tagline, ...p.features].join(" ") },
           })),
         },
-        aggregateRating: { "@type": "AggregateRating", ratingValue: "5", bestRating: "5", reviewCount: site.google.count },
         sameAs: [site.social.instagram, site.social.facebook],
       },
       {

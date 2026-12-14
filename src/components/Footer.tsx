@@ -16,12 +16,17 @@ export default function Footer() {
       <div className="container-x">
         <div className="flex flex-col gap-10 sm:flex-row sm:items-center sm:justify-between">
           <a href={sectionHref("#top")} aria-label="Kacper Chołodowski – na górę strony"><Brand /></a>
-          <p className="text-[0.78rem] leading-relaxed text-muted">Trener personalny<br />Zamość i online.</p>
+          <p className="text-[0.78rem] leading-relaxed text-muted">Trener personalny w Zamościu<br />{site.gym} · {site.gymPlace}, ul. {site.streetAddress}</p>
           <a href={sectionHref("#top")} className="eyebrow group flex items-center gap-3 !text-[0.6rem] hover:text-sage">
             Wróć na górę <ArrowUpRight className="h-4 w-4 -rotate-45 transition-transform duration-500 group-hover:-translate-y-1" strokeWidth={1.8} />
           </a>
         </div>
 
+        <address className="mt-7 flex flex-wrap gap-x-7 gap-y-2 text-base not-italic text-sage">
+          <a href={`tel:${site.phoneIntl}`}>{site.phone}</a>
+          <a href={`mailto:${site.email}`}>{site.email}</a>
+          <a href={site.mapsUrl} target="_blank" rel="noopener noreferrer">Jak dojechać do FitLife?</a>
+        </address>
         <nav aria-label="Nawigacja w stopce" className="mt-12">
           <ul className="flex flex-wrap gap-x-6 gap-y-3 text-[0.78rem] text-muted">
             {links.map((l) => (
@@ -37,8 +42,8 @@ export default function Footer() {
         <div className="mt-10 flex flex-col gap-4 border-t border-bone/[0.08] pt-7 text-[0.68rem] text-bone/40 sm:flex-row sm:items-center sm:justify-between">
           <p>© {year} Kacper Chołodowski. Wszelkie prawa zastrzeżone.</p>
           <div className="flex gap-6">
-            <a href="/polityka-prywatnosci" className="hover:text-bone">Polityka prywatności</a>
-            <a href="/regulamin" className="hover:text-bone">Regulamin</a>
+            <a href="/polityka-prywatnosci/" className="hover:text-bone">Polityka prywatności</a>
+            <a href="/regulamin/" className="hover:text-bone">Regulamin</a>
           </div>
           <p className="eyebrow !text-[0.55rem]">FitLife · Revia Park, Zamość</p>
         </div>

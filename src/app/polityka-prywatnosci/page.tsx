@@ -4,7 +4,7 @@ import { site } from "@/content/site";
 
 export const metadata: Metadata = {
   title: "Polityka prywatności",
-  alternates: { canonical: "/polityka-prywatnosci" },
+  alternates: { canonical: "/polityka-prywatnosci/" },
   robots: { index: true, follow: true },
 };
 
