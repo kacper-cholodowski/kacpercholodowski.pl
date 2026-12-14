@@ -11,7 +11,7 @@ const icons = { dumbbell: Dumbbell, devices: MonitorSmartphone, phone: Smartphon
 const ease = [0.22, 1, 0.36, 1] as const;
 
 function Card({ plan, i }: { plan: Plan; i: number }) {
-  const featured = plan.id === "online";
+  const featured = !!plan.featured;
   const Icon = icons[plan.icon];
   const muted = featured ? "text-white/70" : "text-muted";
   const linkCls = `group/link mt-auto flex items-center justify-between border-t pt-5 text-[0.88rem] font-bold transition-colors ${
@@ -61,7 +61,10 @@ function Card({ plan, i }: { plan: Plan; i: number }) {
         </p>
       )}
 
-      <div className="mb-6 mt-8">
+      <div className="mb-6 mt-auto pt-8">
+        {plan.badge && (
+          <p className={`mb-2 inline-block rounded-[4px] px-2 py-1 text-[0.68rem] font-semibold ${featured ? "bg-white/15 text-white" : "bg-sage/15 text-sage"}`}>{plan.badge}</p>
+        )}
         {plan.price && (
           <p className="font-display text-[1.35rem] font-bold tracking-[-0.03em]">
             {plan.price} <span className={`font-sans text-xs font-medium ${muted}`}>{plan.priceUnit}</span>

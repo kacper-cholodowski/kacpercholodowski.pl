@@ -20,12 +20,12 @@ export default function Page() {
         <ul>
           <li>Treningi personalne prowadzone stacjonarnie w siłowni {site.gym}, {site.gymPlace}, {site.city}.</li>
           <li>Prowadzenie online obejmujące plan treningowy, plan żywieniowy i analizę raportów.</li>
-          <li>Dostęp do aplikacji BodyProject – na zasadach opisanych w regulaminie serwisu bodyproject.app.</li>
+          <li>Prowadzenie online odbywa się w aplikacji BodyProject, na zasadach opisanych w regulaminie serwisu bodyproject.app.</li>
         </ul>
       </section>
       <section>
         <h2>3. Zawarcie umowy i płatności</h2>
-        <p>Zakres współpracy, cenę i formę płatności ustalamy przed jej rozpoczęciem i potwierdzamy wiadomością e-mail, SMS lub na komunikatorze. Ceny podane na stronie: trening personalny 1:1 (60 minut) – 120 zł, prowadzenie online – 349 zł miesięcznie. Ceny pakietów BodyProject są podane na bodyproject.app.</p>
+        <p>Zakres współpracy, cenę i formę płatności ustalamy przed jej rozpoczęciem i potwierdzamy wiadomością e-mail, SMS lub na komunikatorze. Ceny podane na stronie: pojedynczy trening personalny (60 minut) – 149 zł, trening personalny przy stałej współpracy – 120 zł, prowadzenie online w aplikacji BodyProject – 349 zł miesięcznie.</p>
       </section>
       <section>
         <h2>4. Odwoływanie treningów</h2>

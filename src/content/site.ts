@@ -217,7 +217,7 @@ export const gallery: GalleryItem[] = [
  * price: "od 120 zł" → wyświetla się cena + priceUnit
  */
 export type Plan = {
-  id: "personalne" | "online" | "bodyproject";
+  id: "personalne" | "pakiet" | "online";
   number: string;
   title: string;
   tagline: [string, string];
@@ -232,36 +232,62 @@ export type Plan = {
   cta: string;
   href?: string; // zewnętrzny link – jeśli brak, przycisk przewija do formularza
   formValue: string;
+  /** Wyróżniona karta (niebieska) */
+  featured?: boolean;
+  /** Krótki dopisek nad ceną, np. oszczędność */
+  badge?: string;
 };
 
 export const plans: Plan[] = [
   {
     id: "personalne",
     number: "01",
-    title: "Treningi personalne",
-    subtitle: "1:1 w Zamościu",
-    tagline: ["Trenujemy razem na siłowni.", "Pilnuję techniki i ciężarów."],
+    title: "Trening personalny",
+    subtitle: "Pojedynczy trening",
+    tagline: ["Umawiamy się na jeden trening,", "bez stałego grafiku."],
     icon: "dumbbell",
     location: "FitLife Zamość, Galeria Revia",
     features: [
       "Trening 1:1, 60 minut",
       "Nauka techniki od podstaw",
-      "Plan pod Twój poziom i cel",
+      "Dobór ćwiczeń i ciężarów",
+      "Dobry na start albo od czasu do czasu",
+    ],
+    price: "149 zł",
+    priceUnit: "/ trening 60 min",
+    priceNote: "",
+    cta: "Umów trening",
+    formValue: "Trening personalny (pojedynczy)",
+  },
+  {
+    id: "pakiet",
+    number: "02",
+    title: "Stała współpraca",
+    subtitle: "Treningi personalne",
+    tagline: ["Trenujemy regularnie,", "a każdy trening kosztuje mniej."],
+    icon: "dumbbell",
+    location: "FitLife Zamość, Galeria Revia",
+    badge: "Taniej o 29 zł za trening",
+    featured: true,
+    features: [
+      "Trening 1:1, 60 minut",
+      "Regularne treningi w ustalonych terminach",
+      "Plan pod Twój cel i poziom",
       "Zapisujemy ciężary i postępy",
       "Kontakt ze mną między treningami",
     ],
     price: "120 zł",
     priceUnit: "/ trening 60 min",
     priceNote: "",
-    cta: "Umów pierwszy trening",
-    formValue: "Treningi personalne (Zamość)",
+    cta: "Zacznij stałą współpracę",
+    formValue: "Treningi personalne – stała współpraca",
   },
   {
     id: "online",
-    number: "02",
+    number: "03",
     title: "Prowadzenie online",
-    subtitle: "Z każdego miejsca",
-    tagline: ["Plan masz w aplikacji,", "raporty sprawdzam co tydzień."],
+    subtitle: "W aplikacji BodyProject",
+    tagline: ["Plan i kontakt ze mną masz", "w aplikacji BodyProject."],
     icon: "devices",
     vertical: "Z całej Polski",
     features: [
@@ -270,35 +296,12 @@ export const plans: Plan[] = [
       "Raport co tydzień i moja odpowiedź",
       "Zmiany w planie, gdy coś nie działa",
       "Kontakt bezpośrednio ze mną",
-      "Dostęp do aplikacji BodyProject",
     ],
     price: "349 zł",
     priceUnit: "/ miesiąc",
     priceNote: "",
     cta: "Rozpocznij prowadzenie",
     formValue: "Prowadzenie online",
-  },
-  {
-    id: "bodyproject",
-    number: "03",
-    title: "BodyProject",
-    subtitle: "Aplikacja dietetyczno-treningowa",
-    tagline: ["Jadłospis, trening i pomiary", "w jednej aplikacji."],
-    icon: "phone",
-    features: [
-      "Automatycznie dopasowany jadłospis",
-      "Zamienniki posiłków",
-      "Lista zakupów",
-      "Plany treningowe zależnie od pakietu",
-      "Dziennik treningowy",
-      "Monitorowanie postępów",
-    ],
-    price: "od 99 zł",
-    priceUnit: "/ miesiąc",
-    priceNote: "Pakiety i ceny na bodyproject.app",
-    cta: "Poznaj aplikację",
-    href: "https://bodyproject.app",
-    formValue: "BodyProject",
   },
 ];
 
@@ -309,17 +312,17 @@ export const steps = [
   { number: "04", title: "Kontrola", text: "Co tydzień sprawdzamy wagę, obwody i samopoczucie. Jeśli coś nie działa, zmieniam plan." },
 ];
 
-export const offerIntro = ["Trening na siłowni w Zamościu,", "prowadzenie online albo sama aplikacja."];
+export const offerIntro = ["Treningi na siłowni w Zamościu", "albo prowadzenie online w aplikacji."];
 
 export const bodyproject = {
   title: ["Jadłospis,", "trening i pomiary", "w telefonie."],
-  note: "Pakiety od 99 zł miesięcznie.",
+  note: "Prowadzenie online – 349 zł miesięcznie.",
   rows: [
     { title: "Jadłospis", text: "z zamiennikami i listą zakupów", icon: "food" },
     { title: "Trening", text: "plan i dziennik ćwiczeń", icon: "dumbbell" },
     { title: "Pomiary", text: "waga, obwody i zdjęcia", icon: "chart" },
   ] as const,
-  text: "BodyProject to moja aplikacja. Masz w niej jadłospis z zamiennikami i listą zakupów, plan treningowy z dziennikiem oraz pomiary. Korzystają z niej moi podopieczni online, ale możesz też wykupić sam dostęp do aplikacji.",
+  text: "BodyProject to moja aplikacja. Masz w niej jadłospis z zamiennikami i listą zakupów, plan treningowy z dziennikiem oraz pomiary. W niej prowadzę wszystkich podopiecznych online: tu dostajesz plan, wysyłasz raporty i piszesz do mnie.",
   features: ["Jadłospis i zamienniki", "Lista zakupów", "Dziennik treningowy", "Pomiary i postępy"],
 };
 
@@ -382,12 +385,12 @@ export const faq = [
     a: "To zależy od celu i czasu, jakim dysponujesz. Dla większości osób dobrym startem są 2–4 treningi siłowe w tygodniu. Ważniejsza od liczby jest regularność, dlatego plan układam tak, żeby dało się go realnie wykonać.",
   },
   {
-    q: "Jak wygląda współpraca przez BodyProject?",
-    a: "Wybierasz pakiet i wypełniasz ankietę, a aplikacja przygotowuje jadłospis dopasowany do Twojego celu. Możesz wymieniać posiłki, tworzyć listę zakupów, zapisywać treningi i śledzić pomiary. Zakres planów treningowych zależy od pakietu.",
+    q: "Jak wygląda prowadzenie w aplikacji BodyProject?",
+    a: "Wypełniasz ankietę, a aplikacja przygotowuje jadłospis pod Twój cel. Plan treningowy i zmiany w planie robię ja. W aplikacji wymieniasz posiłki, robisz listę zakupów, zapisujesz treningi, wysyłasz cotygodniowy raport i piszesz do mnie.",
   },
   {
     q: "Jaki jest koszt współpracy?",
-    a: "Trening personalny 1:1 (60 minut) kosztuje 120 zł. Prowadzenie online to 349 zł miesięcznie. Pakiety BodyProject zaczynają się od 99 zł miesięcznie.",
+    a: "Pojedynczy trening personalny (60 minut) kosztuje 149 zł. Przy stałej współpracy trening kosztuje 120 zł. Prowadzenie online w aplikacji BodyProject to 349 zł miesięcznie.",
   },
 ];
 
@@ -399,7 +402,7 @@ export const contactOptions = {
     "Nauka techniki ćwiczeń",
     "Inny cel",
   ],
-  forms: ["Treningi personalne (Zamość)", "Prowadzenie online", "BodyProject", "Jeszcze nie wiem"],
+  forms: ["Trening personalny (pojedynczy)", "Treningi personalne – stała współpraca", "Prowadzenie online", "Jeszcze nie wiem"],
 };
 
 /** Podgląd szkieletu sekcji bez danych (tylko w wersji demonstracyjnej) */
