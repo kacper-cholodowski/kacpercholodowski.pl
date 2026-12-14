@@ -24,9 +24,9 @@ export default function Results() {
     <section id="metamorfozy" aria-labelledby="results-title" className="grain relative bg-ink py-24 text-bone sm:py-32 lg:py-36">
       <div className="container-x">
         <div className="flex flex-col gap-8 lg:flex-row lg:items-end lg:justify-between">
-          <SectionHeading id="results-title" index="04" label="Metamorfozy" lines={["Efekty moich", "podopiecznych."]} accentFrom={1} size="lg" />
-          <Reveal delay={0.2} className="text-[0.88rem] leading-relaxed text-muted lg:pb-3">
-            Nie tylko liczby.<br />Zmiana codziennych nawyków.
+          <SectionHeading id="results-title" index="03" label="Metamorfozy" lines={["Efekty moich", "podopiecznych"]} accentFrom={1} size="lg" />
+          <Reveal delay={0.2} className="max-w-sm text-[0.88rem] leading-relaxed text-muted lg:pb-3">
+            Każda z tych osób zaczynała z innym doświadczeniem i celem. Zobacz, jak zmieniały się ich sylwetki w trakcie naszej współpracy.
           </Reveal>
         </div>
 
@@ -88,7 +88,7 @@ export default function Results() {
                       {t.name ?? "Podopieczny"}
                     </h3>
                     {t.result && (
-                      <p className="mt-5 font-display text-[clamp(2.6rem,8vw,4rem)] font-extrabold leading-none tracking-[-0.06em] text-sage">
+                      <p className="mt-5 font-display text-[clamp(1.55rem,4vw,3rem)] font-extrabold leading-none tracking-[-0.06em] text-sage">
                         {t.result} {t.resultDetail && <span className="text-[1rem] font-semibold tracking-normal text-bone/70">{t.resultDetail}</span>}
                       </p>
                     )}
@@ -115,13 +115,14 @@ export default function Results() {
               )}
 
               <a href="#kontakt" className="btn btn-sage self-start">
-                Chcę rozpocząć współpracę <ArrowUpRight className="h-4 w-4" strokeWidth={2} />
+                Porozmawiajmy o współpracy <ArrowUpRight className="h-4 w-4" strokeWidth={2} />
               </a>
             </div>
           </Reveal>
         )}
 
         <Gallery />
+        <p className="mt-6 text-xs leading-relaxed text-muted">To indywidualne wyniki podopiecznych. Tempo zmian zależy m.in. od punktu wyjścia, stanu zdrowia i regularności treningów.</p>
       </div>
     </section>
   );

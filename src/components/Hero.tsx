@@ -71,7 +71,7 @@ export default function Hero() {
           ))}
         </motion.p>
 
-        <h1 id="hero-title" className="mt-7 font-display font-extrabold uppercase leading-[1.04] tracking-[-0.035em]">
+        <h1 id="hero-title" aria-label="Kacper Chołodowski – trener personalny w Zamościu" className="mt-7 font-display font-extrabold uppercase leading-[1.04] tracking-[-0.035em]">
           {["Kacper", "Chołodowski"].map((word, i) => (
             <span key={word} className="block overflow-hidden pb-[0.04em]">
               <motion.span
@@ -97,7 +97,7 @@ export default function Hero() {
 
           <div className="mt-9 flex flex-col items-start gap-6">
             <a href="#kontakt" className="btn btn-sage w-full sm:w-auto sm:min-w-[15rem]">
-              Rozpocznij współpracę <ArrowUpRight className="h-4 w-4" strokeWidth={2} />
+              Zapytaj o współpracę <ArrowUpRight className="h-4 w-4" strokeWidth={2} />
             </a>
             <a href="#metamorfozy" className="text-link">
               Zobacz efekty podopiecznych <ArrowRight className="h-4 w-4" strokeWidth={1.8} />
@@ -113,13 +113,13 @@ export default function Hero() {
         transition={{ delay: 1.4, duration: 1 }}
         className="container-x absolute inset-x-0 bottom-6 hidden items-center justify-between sm:flex"
       >
-        <a href="#o-mnie" className="group flex items-center gap-4 text-bone/70 transition-colors hover:text-sage">
+        <a href="#dla-kogo" className="group flex items-center gap-4 text-bone/70 transition-colors hover:text-sage">
           <span className="grid h-10 w-10 place-items-center overflow-hidden rounded-full border border-bone/25 transition-colors group-hover:border-sage">
             <motion.span animate={{ y: [-14, 0, 0, 14] }} transition={{ duration: 2.4, repeat: Infinity, times: [0, 0.3, 0.7, 1], ease: "easeInOut" }}>
               <ArrowDown className="h-4 w-4" strokeWidth={1.6} />
             </motion.span>
           </span>
-          <span className="eyebrow !text-[0.58rem]">Poznaj mnie</span>
+          <span className="eyebrow !text-[0.58rem]">Dla kogo</span>
         </a>
         <p className="eyebrow hidden !text-[0.56rem] text-bone/45 lg:block">{hero.caption}</p>
         <p className="eyebrow !text-[0.58rem] text-bone/50">01 — KC</p>

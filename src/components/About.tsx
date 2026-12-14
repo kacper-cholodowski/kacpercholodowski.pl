@@ -59,7 +59,7 @@ export default function About() {
                 <CountUp to={9} />
                 <span className="ml-1 text-[1.05rem] font-bold tracking-[-0.03em]">lat</span>
               </p>
-              <p className="mt-3 text-[0.72rem] leading-snug text-ink/70">doświadczenia</p>
+              <p className="mt-3 text-[0.72rem] leading-snug text-ink/70">treningu siłowego</p>
             </motion.div>
           </motion.div>
           <p className="eyebrow mt-5 max-w-[50%] !text-[0.54rem] leading-relaxed text-ink/45">{about.caption}</p>
@@ -73,9 +73,9 @@ export default function About() {
             transition={{ duration: 0.7, ease }}
             className="eyebrow !text-[0.62rem] text-ink/55"
           >
-            01 <span className="mx-1 opacity-60">/</span> {about.label}
+            02 <span className="mx-1 opacity-60">/</span> {about.label}
           </motion.p>
-          <h2 id="about-title" className="mt-5 font-display text-[clamp(1.75rem,4.4vw,3.3rem)] font-extrabold uppercase leading-[0.95] tracking-[-0.045em]">
+          <h2 id="about-title" className="mt-5 font-display text-[clamp(1.75rem,4.4vw,3.3rem)] font-extrabold uppercase leading-[1.12] tracking-[-0.045em]">
             {about.name.map((line, i) => (
               <span key={line} className="block overflow-hidden pb-[0.06em]">
                 <motion.span
@@ -139,7 +139,7 @@ export default function About() {
 
           <Reveal delay={0.5} className="mt-10 flex flex-wrap items-center gap-x-7 gap-y-4">
             <a href="#kontakt" className="btn btn-forest">
-              Rozpocznij współpracę <ArrowUpRight className="h-4 w-4" strokeWidth={1.8} />
+              Zapytaj o współpracę <ArrowUpRight className="h-4 w-4" strokeWidth={1.8} />
             </a>
             <a href="#metamorfozy" className="text-link diag">
               Zobacz metamorfozy <ArrowUpRight className="h-4 w-4" strokeWidth={1.8} />

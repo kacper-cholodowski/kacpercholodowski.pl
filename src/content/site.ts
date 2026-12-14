@@ -15,19 +15,19 @@ export const site = {
   name: "Kacper Chołodowski",
   shortName: "KC",
   url: (process.env.NEXT_PUBLIC_SITE_URL || "https://kacpercholodowski.pl").replace(/\/$/, ""),
-  title: "Kacper Chołodowski | Trener personalny Zamość i online",
+  title: "Trener personalny Zamość – Kacper Chołodowski | Online",
   description:
-    "Trener personalny w Zamościu (FitLife, Revia Park) i prowadzenie online. Trening, dieta i cotygodniowa kontrola postępów. Trening 1:1 – 120 zł.",
+    "Kacper Chołodowski – trener personalny w Zamościu. FitLife, Revia Park. Trening 60 min za 150 zł, w pakiecie lub przy stałej współpracy 120 zł. Prowadzenie online.",
   ogImage: "/og.jpg",
 
   city: "Zamość",
   region: "lubelskie",
   gym: "FitLife",
-  gymPlace: "Galeria Revia",
+  gymPlace: "Revia Park",
   /** Adres siłowni (Revia Park) – do danych dla Google */
   streetAddress: "Lubelska 40",
   postalCode: "22-400",
-  mapsUrl: "https://www.google.com/maps/search/?api=1&query=FitLife+Galeria+Revia+Zamo%C5%9B%C4%87",
+  mapsUrl: "https://www.google.com/maps/search/?api=1&query=FitLife+Revia+Park+Zamo%C5%9B%C4%87",
   /** Wizytówka Google – ocena i link do opinii */
   google: {
     rating: "5,0",
@@ -63,8 +63,8 @@ export const site = {
 
 export const nav = [
   { href: "#o-mnie", label: "O mnie" },
-  { href: "#wspolpraca", label: "Współpraca" },
   { href: "#metamorfozy", label: "Metamorfozy" },
+  { href: "#wspolpraca", label: "Oferta i ceny" },
   { href: "#bodyproject", label: "BodyProject" },
   { href: "#opinie", label: "Opinie" },
   { href: "#kontakt", label: "Kontakt" },
@@ -86,38 +86,35 @@ export const images = {
 };
 
 export const hero = {
-  eyebrow: ["Trener personalny", "Zamość + online"],
+  eyebrow: ["Trener personalny", "Zamość i online"],
   caption: "FitLife · Revia Park, Zamość",
-  subtitle: "Trenuję ludzi w Zamościu i online.",
-  text: "Najczęściej pomagam schudnąć albo zbudować mięśnie. Rozpisuję trening i jedzenie pod Twój grafik, uczę techniki na siłowni, a co tydzień sprawdzamy wyniki i poprawiamy plan.",
+  subtitle: "Pomogę Ci schudnąć, zbudować mięśnie i poczuć się pewniej na siłowni.",
+  text: "Prowadzę treningi personalne w Zamościu i pracuję z podopiecznymi online. Jeśli dopiero zaczynasz, pokażę Ci, jak ćwiczyć. Jeśli trenujesz już od kilku lat, wspólnie sprawdzimy, co warto zmienić w treningu i odżywianiu.",
 };
 
+export const goals = [
+  ["Chcesz schudnąć", "Masz za sobą kilka prób odchudzania i trudno Ci utrzymać efekty? Sprawdzimy, jak wygląda Twój dzień, i ustalimy, ile jeść oraz jak często trenować."],
+  ["Chcesz zbudować mięśnie", "Ćwiczysz regularnie, ale od kilku miesięcy Twoja sylwetka wygląda podobnie? Przyjrzymy się technice, obciążeniom, odżywianiu i regeneracji."],
+  ["Dopiero zaczynasz", "Na pierwszych treningach pokażę Ci, jak ustawić maszyny, dobrać ciężar i wykonać każde ćwiczenie. Możesz pytać o wszystko, nawet jeśli wydaje Ci się to oczywiste."],
+  ["Wracasz po przerwie", "Zaczniemy od sprawdzenia, które ćwiczenia i ciężary są dziś dla Ciebie odpowiednie. W miarę jak będziesz odzyskiwać siłę, stopniowo zwiększymy obciążenie."],
+];
+
 export const about = {
-  label: "Kim jestem",
-  name: ["Kacper", "Chołodowski"],
-  /** Wstęp – fragmenty w ** ** są pogrubione */
-  lead: "Od 9 lat trenuję i **startuję w Classic Physique**. Redukcję, budowanie masy i przygotowanie sylwetki znam z własnej skóry, a teraz prowadzę w tym innych – **w FitLife w Zamościu i online**.",
+  label: "O mnie",
+  name: ["Cześć,", "jestem Kacper."],
+  lead: "Trenuję siłowo od 9 lat. Jako zawodnik startuję w zawodach w kategorii **Classic Physique**. Na co dzień prowadzę treningi personalne w **FitLife w Zamościu** i pracuję z podopiecznymi online.",
   caption: "European Festival of Bodybuilding / IFBB Pro League",
-  /** Rozwijane po kliknięciu „Czytaj więcej” */
   paragraphs: [
-    "Trenuję głównie osoby, które chcą zrzucić kilka albo kilkadziesiąt kilogramów, zbudować mięśnie albo wrócić do formy po przerwie. Są wśród nich zupełni początkujący i ludzie, którzy ćwiczą od lat.",
-    "Zanim cokolwiek rozpiszę, pytam o pracę, sen, kontuzje i to, co lubisz jeść. Plan ma pasować do Twojego dnia, a nie odwrotnie.",
-    "Z osobami spoza Zamościa pracuję online. Zrobiłem do tego aplikację BodyProject, w której podopieczni mają jadłospis, plan treningowy i pomiary.",
+    "Przygotowania do zawodów nauczyły mnie cierpliwości. Z własnego doświadczenia wiem, jak łatwo ocenić cały tydzień po jednym ważeniu albo słabszym treningu. Dlatego z podopiecznymi patrzę też na obwody, wyniki na siłowni i samopoczucie.",
+    "Zanim ułożę Ci plan, pytam, jak pracujesz, ile masz czasu na treningi i co lubisz jeść. Chcę też wiedzieć, co sprawiało Ci do tej pory największą trudność.",
+    "Zależy mi na tym, żeby z czasem samodzielny trening był dla Ciebie czymś naturalnym. Dlatego tłumaczę, po co wykonujemy dane ćwiczenie, jak dobrać ciężar i kiedy go zwiększyć.",
+    "Stworzyłem też aplikację BodyProject. Dzięki niej moi podopieczni mają pod ręką plan treningowy, jadłospis i historię pomiarów.",
   ],
-  /** Siatka osiągnięć – tytuł + krótki podpis. Wpisuj tylko potwierdzone informacje. */
   credentials: [
-    { title: "Zawodnik Classic Physique", sub: "Sporty sylwetkowe" },
-    { title: "European Festival of Bodybuilding", sub: "IFBB Pro League / NPC Worldwide Poland" },
-    { title: "9 lat doświadczenia", sub: "Trening i dieta na co dzień" },
-    { title: "FitLife, Revia Park", sub: "Treningi 1:1 w Zamościu" },
-    { title: "Prowadzenie online", sub: "Plan, dieta i kontakt w aplikacji" },
-    { title: "Twórca BodyProject", sub: "Aplikacja dla podopiecznych" },
-  ],
-  highlights: [
-    { value: "9 lat", label: "doświadczenia" },
-    { value: "Classic Physique", label: "zawodnik sportów sylwetkowych" },
-    { value: "Zamość + online", label: "treningi stacjonarne i online" },
-    { value: "BodyProject", label: "twórca aplikacji" },
+    { title: "9 lat", sub: "Własnego treningu siłowego" },
+    { title: "Classic Physique", sub: "Moja kategoria startowa" },
+    { title: "NPC Worldwide", sub: "Starty w zawodach sylwetkowych" },
+    { title: "BodyProject", sub: "Twórca aplikacji dietetyczno-treningowej" },
   ],
 };
 
@@ -147,7 +144,7 @@ export const transformations: Transformation[] = [
     name: "Weronika",
     result: "−7 kg",
     resultDetail: "i −14 cm w pasie",
-    description: "Redukcja z planem treningowym i jadłospisem ułożonym pod jej grafik.",
+    description: "Weronika schudła 7 kg, a w pasie straciła 14 cm. Treningi i posiłki zaplanowaliśmy tak, żeby mogła pogodzić je z codziennymi obowiązkami.",
     before: { src: "/images/metamorfozy/weronika-przed.jpg?v=2", alt: "Weronika przed rozpoczęciem współpracy" },
     after: { src: "/images/metamorfozy/weronika-po.jpg?v=2", alt: "Weronika po współpracy: −7 kg i −14 cm w pasie" },
     ratio: 603 / 962,
@@ -156,7 +153,7 @@ export const transformations: Transformation[] = [
   {
     name: "Patrycja",
     result: "−10 kg",
-    description: "Trenowała w domu, na sprzęcie, który miała pod ręką. Bez głodówek.",
+    description: "Patrycja trenowała w domu. Ułożyłem jej treningi z wykorzystaniem sprzętu, który już miała. W trakcie współpracy schudła 10 kg.",
     before: { src: "/images/metamorfozy/m1-przed.jpg?v=2", alt: "Patrycja przed rozpoczęciem współpracy" },
     after: { src: "/images/metamorfozy/m1-po.jpg?v=2", alt: "Patrycja po współpracy: −10 kg" },
     ratio: 694 / 1400,
@@ -166,7 +163,7 @@ export const transformations: Transformation[] = [
     name: "Paulina",
     result: "−7 kg",
     duration: "16 tygodni",
-    description: "16 tygodni regularnych treningów i diety, której dało się trzymać na co dzień.",
+    description: "Przez 16 tygodni Paulina regularnie trenowała i realizowała ustalony plan żywieniowy. W tym czasie schudła 7 kg.",
     before: { src: "/images/metamorfozy/m2-przed.jpg?v=2", alt: "Paulina przed rozpoczęciem współpracy" },
     after: { src: "/images/metamorfozy/m2-po.jpg?v=2", alt: "Paulina po 16 tygodniach współpracy: −7 kg" },
     ratio: 642 / 1400,
@@ -177,7 +174,7 @@ export const transformations: Transformation[] = [
     result: "−8 kg",
     resultDetail: "i −12 cm w pasie",
     duration: "10 tygodni",
-    description: "Pierwsze 10 tygodni redukcji. Kamil redukuje dalej.",
+    description: "Zdjęcia pokazują pierwsze 10 tygodni naszej współpracy. Kamil schudł w tym czasie 8 kg, a obwód pasa zmniejszył się o 12 cm.",
     before: { src: "/images/metamorfozy/kamil-przed.jpg?v=2", alt: "Kamil przed rozpoczęciem współpracy, widok z tyłu" },
     after: { src: "/images/metamorfozy/kamil-po.jpg?v=2", alt: "Kamil po 10 tygodniach: −8 kg i −12 cm w pasie" },
     ratio: 593 / 1347,
@@ -186,7 +183,7 @@ export const transformations: Transformation[] = [
   {
     name: "Darek",
     result: "Rekompozycja",
-    description: "Mniej tkanki tłuszczowej, więcej mięśni. Zmieniły się proporcje całej sylwetki.",
+    description: "Z Darkiem pracowaliśmy nad proporcjami sylwetki. Naszym celem było zmniejszenie ilości tkanki tłuszczowej i rozbudowanie mięśni.",
     before: { src: "/images/metamorfozy/m3-przed.jpg?v=2", alt: "Darek przed rozpoczęciem współpracy" },
     after: { src: "/images/metamorfozy/m3-po.jpg?v=2", alt: "Darek po rekompozycji sylwetki" },
     ratio: 1076 / 1800,
@@ -261,44 +258,45 @@ export const plans: Plan[] = [
   {
     id: "personalne",
     number: "01",
-    title: "Trening personalny",
+    title: "Pojedynczy trening",
     subtitle: "Pojedynczy trening",
-    tagline: ["Umawiamy się na jeden trening,", "bez stałego grafiku."],
+    tagline: ["Chcesz zacząć ćwiczyć lub sprawdzić technikę?", "Umówmy się na jedno spotkanie."],
     icon: "dumbbell",
-    location: "FitLife Zamość, Galeria Revia",
+    location: "FitLife Zamość, Revia Park",
     features: [
       "Trening 1:1, 60 minut",
       "Nauka techniki od podstaw",
       "Dobór ćwiczeń i ciężarów",
-      "Dobry na start albo od czasu do czasu",
+      "Omówienie ćwiczeń z Twojego planu",
     ],
-    price: "149 zł",
-    priceUnit: "/ trening 60 min",
+    price: "150 zł",
+    priceUnit: "/ trening (60 min)",
     priceNote: "",
-    cta: "Umów trening",
+    cta: "Umów pierwszy trening",
     formValue: "Trening personalny (pojedynczy)",
   },
   {
     id: "pakiet",
     number: "02",
-    title: "Stała współpraca",
+    title: "Regularne treningi",
     subtitle: "Treningi personalne",
-    tagline: ["Trenujemy regularnie,", "a każdy trening kosztuje mniej."],
+    tagline: ["W pakiecie lub przy stałej współpracy", "każdy trening kosztuje 120 zł."],
     icon: "dumbbell",
-    location: "FitLife Zamość, Galeria Revia",
-    badge: "Taniej o 29 zł za trening",
+    location: "FitLife Zamość, Revia Park",
+    badge: "Oszczędzasz 30 zł na treningu",
     featured: true,
     features: [
       "Trening 1:1, 60 minut",
       "Regularne treningi w ustalonych terminach",
-      "Plan pod Twój cel i poziom",
+      "Indywidualny plan treningowy",
+      "Bieżąca korekta techniki ćwiczeń",
       "Zapisujemy ciężary i postępy",
       "Kontakt ze mną między treningami",
     ],
     price: "120 zł",
-    priceUnit: "/ trening 60 min",
+    priceUnit: "/ trening (60 min)",
     priceNote: "",
-    cta: "Zacznij stałą współpracę",
+    cta: "Zapytaj o wolne terminy",
     formValue: "Treningi personalne – stała współpraca",
   },
   {
@@ -306,43 +304,44 @@ export const plans: Plan[] = [
     number: "03",
     title: "Prowadzenie online",
     subtitle: "W aplikacji BodyProject",
-    tagline: ["Plan i kontakt ze mną masz", "w aplikacji BodyProject."],
+    tagline: ["Trenujesz w domu lub na swojej siłowni.", "Co tydzień omawiamy Twoje postępy."],
     icon: "devices",
     vertical: "Z całej Polski",
     features: [
-      "Plan treningowy pod Twój sprzęt",
+      "Plan dopasowany do dostępnego sprzętu",
       "Jadłospis z zamiennikami",
-      "Raport co tydzień i moja odpowiedź",
-      "Zmiany w planie, gdy coś nie działa",
+      "Dostęp do aplikacji BodyProject",
+      "Cotygodniowa analiza raportów",
+      "Korekty treningu i jadłospisu",
       "Kontakt bezpośrednio ze mną",
     ],
     price: "349 zł",
     priceUnit: "/ miesiąc",
     priceNote: "",
-    cta: "Rozpocznij prowadzenie",
+    cta: "Zapytaj o prowadzenie online",
     formValue: "Prowadzenie online",
   },
 ];
 
 export const steps = [
-  { number: "01", title: "Kontakt", text: "Wypełniasz formularz, dzwonisz albo piszesz na Instagramie." },
-  { number: "02", title: "Rozmowa", text: "Pytam o cel, doświadczenie, kontuzje, pracę i to, jak teraz jesz." },
-  { number: "03", title: "Plan", text: "Rozpisuję trening i jedzenie na najbliższe tygodnie." },
-  { number: "04", title: "Kontrola", text: "Co tydzień sprawdzamy wagę, obwody i samopoczucie. Jeśli coś nie działa, zmieniam plan." },
+  { number: "01", title: "Napisz do mnie", text: "Powiedz mi, co chcesz osiągnąć i jak teraz trenujesz. Możesz skorzystać z formularza, zadzwonić lub napisać na Instagramie." },
+  { number: "02", title: "Poznajmy się", text: "Porozmawiamy o Twoich obowiązkach, odżywianiu i ewentualnych ograniczeniach zdrowotnych. Razem wybierzemy formę współpracy." },
+  { number: "03", title: "Pierwszy trening", text: "Na siłowni sprawdzimy, jak wykonujesz ćwiczenia i dobierzemy ciężary. Jeśli wybierzesz prowadzenie online, otrzymasz dostęp do BodyProject i przygotuję Twój plan." },
+  { number: "04", title: "Dalsza praca", text: "Przy regularnej współpracy sprawdzamy, jak zmieniają się Twoja siła, sylwetka i samopoczucie. Na tej podstawie ustalamy, co warto zmienić." },
 ];
 
-export const offerIntro = ["Treningi na siłowni w Zamościu", "albo prowadzenie online w aplikacji."];
+export const offerIntro = ["Spotykamy się w FitLife w Zamościu.", "Jeśli wolisz trenować samodzielnie, mogę prowadzić Cię online."];
 
 export const bodyproject = {
-  title: ["Jadłospis,", "trening i pomiary", "w telefonie."],
-  note: "Prowadzenie online – 349 zł miesięcznie.",
-  rows: [
-    { title: "Jadłospis", text: "z zamiennikami i listą zakupów", icon: "food" },
-    { title: "Trening", text: "plan i dziennik ćwiczeń", icon: "dumbbell" },
-    { title: "Pomiary", text: "waga, obwody i zdjęcia", icon: "chart" },
-  ] as const,
-  text: "BodyProject to moja aplikacja. Masz w niej jadłospis z zamiennikami i listą zakupów, plan treningowy z dziennikiem oraz pomiary. W niej prowadzę wszystkich podopiecznych online: tu dostajesz plan, wysyłasz raporty i piszesz do mnie.",
-  features: ["Jadłospis i zamienniki", "Lista zakupów", "Dziennik treningowy", "Pomiary i postępy"],
+  title: ["Twój trening", "i dieta w jednej", "aplikacji"],
+  note: "Z BodyProject możesz korzystać samodzielnie lub w ramach indywidualnej współpracy ze mną.",
+  text: "Stworzyłem BodyProject z myślą o swoich podopiecznych. W sklepie sprawdzisz, co kupić na cały tydzień, a na siłowni od razu zobaczysz, z jakim ciężarem udało Ci się wykonać ostatnią serię.",
+  features: [
+    ["Jadłospis", "Wybierasz zamienniki posiłków i korzystasz z gotowej listy zakupów."],
+    ["Trening", "Sprawdzasz plan, zapisujesz ciężary i liczbę powtórzeń."],
+    ["Pomiary", "Porównujesz wagę, obwody i zdjęcia sylwetki z kolejnych tygodni."],
+    ["Kontakt ze mną", "W ramach prowadzenia online przesyłasz mi raporty i omawiamy zmiany w planie."],
+  ],
 };
 
 /**
@@ -376,41 +375,45 @@ export const testimonialsEmpty = {
 
 export const faq = [
   {
-    q: "Czy mogę zacząć bez doświadczenia na siłowni?",
-    a: "Tak. Zaczynamy od podstaw: techniki, ustawienia ciała i doboru ciężaru. Tempo dopasowuję do Ciebie, a trudniejsze ćwiczenia wprowadzamy dopiero wtedy, gdy dobrze opanujesz podstawowe ruchy.",
+    "q": "Czy mogę zacząć bez doświadczenia na siłowni?",
+    "a": "Oczywiście. Pokażę Ci, jak korzystać ze sprzętu, wykonywać ćwiczenia i dobierać ciężar. Na początku przećwiczymy każdy ruch w spokojnym tempie."
   },
   {
-    q: "Gdzie odbywają się treningi personalne?",
-    a: "W siłowni FitLife w Revia Park w Zamościu (ul. Lubelska 40). Jeśli mieszkasz dalej albo wolisz trenować sam, możemy współpracować online.",
+    "q": "Jak wygląda pierwszy trening personalny?",
+    "a": "Najpierw porozmawiamy o Twoim celu, doświadczeniu i ewentualnych dolegliwościach. Później przejdziemy do ćwiczeń. Sprawdzę Twoją technikę i dobierzemy obciążenia."
   },
   {
-    q: "Jak wygląda pierwsze spotkanie?",
-    a: "Najpierw rozmawiamy o Twoim celu, doświadczeniu, ewentualnych kontuzjach i planie dnia. Potem sprawdzam, jak się poruszasz, i robimy pierwszy trening w spokojnym tempie. Wychodzisz z jasnym obrazem tego, jak będzie wyglądała dalsza praca.",
+    "q": "Czy prowadzisz również kobiety?",
+    "a": "Tak, pracuję z kobietami i mężczyznami. W metamorfozach możesz zobaczyć między innymi efekty Weroniki, Patrycji i Pauliny."
   },
   {
-    q: "Czy prowadzisz również kobiety?",
-    a: "Tak. Pracuję zarówno z kobietami, jak i z mężczyznami. Efekty kilku moich podopiecznych zobaczysz w sekcji Metamorfozy.",
+    "q": "Ile razy w tygodniu trzeba trenować?",
+    "a": "Często na początek wystarczą dwa lub trzy treningi w tygodniu. Ustalimy to razem, biorąc pod uwagę Twój cel, doświadczenie i czas na regenerację."
   },
   {
-    q: "Czy muszę stosować restrykcyjną dietę?",
-    a: "Nie. Plan żywienia układam pod Twoje zapotrzebowanie i produkty, które lubisz. Sposób jedzenia ma dać się utrzymać na co dzień, a nie tylko przez kilka tygodni. Posiłki możesz wymieniać na zamienniki.",
+    "q": "Czy muszę rezygnować z ulubionych produktów?",
+    "a": "Nie. Porozmawiamy o tym, co lubisz jeść i jak uwzględnić te produkty w jadłospisie. W BodyProject możesz też wymieniać posiłki."
   },
   {
-    q: "Czy mogę współpracować z Tobą online?",
-    a: "Tak. Dostajesz plan treningowy i żywieniowy, co tydzień wysyłasz raport, a ja analizuję postępy i wprowadzam korekty. Kontaktujesz się bezpośrednio ze mną, a cały plan masz w aplikacji BodyProject.",
+    "q": "Czy mogę trenować w domu?",
+    "a": "Tak. Przy prowadzeniu online przygotuję plan na podstawie sprzętu, który masz w domu. W ten sposób trenowała Patrycja, która w trakcie naszej współpracy schudła 10 kg."
   },
   {
-    q: "Ile treningów tygodniowo potrzebuję?",
-    a: "To zależy od celu i czasu, jakim dysponujesz. Dla większości osób dobrym startem są 2–4 treningi siłowe w tygodniu. Ważniejsza od liczby jest regularność, dlatego plan układam tak, żeby dało się go realnie wykonać.",
+    "q": "Jak wygląda prowadzenie online?",
+    "a": "Wypełniasz ankietę w BodyProject. Aplikacja przygotowuje jadłospis na podstawie Twoich odpowiedzi, a ja układam plan treningowy. Co tydzień analizuję Twój raport, odpowiadam na pytania i w razie potrzeby wprowadzam zmiany."
   },
   {
-    q: "Jak wygląda prowadzenie w aplikacji BodyProject?",
-    a: "Wypełniasz ankietę, a aplikacja przygotowuje jadłospis pod Twój cel. Plan treningowy i zmiany w planie robię ja. W aplikacji wymieniasz posiłki, robisz listę zakupów, zapisujesz treningi, wysyłasz cotygodniowy raport i piszesz do mnie.",
+    "q": "Gdzie odbywają się treningi personalne?",
+    "a": "Spotykamy się w siłowni FitLife w Revia Park w Zamościu, przy ul. Lubelskiej 40."
   },
   {
-    q: "Jaki jest koszt współpracy?",
-    a: "Pojedynczy trening personalny (60 minut) kosztuje 149 zł. Przy stałej współpracy trening kosztuje 120 zł. Prowadzenie online w aplikacji BodyProject to 349 zł miesięcznie.",
+    "q": "Ile kosztuje współpraca?",
+    "a": "Pojedynczy trening personalny kosztuje 150 zł. W pakiecie lub przy stałej współpracy płacisz 120 zł za trening. Każde spotkanie trwa 60 minut. Prowadzenie online kosztuje 349 zł miesięcznie."
   },
+  {
+    "q": "Czy mogę przełożyć lub odwołać trening?",
+    "a": "Tak. Możesz bezpłatnie zmienić termin lub odwołać trening najpóźniej 24 godziny przed rozpoczęciem. Przy późniejszej zmianie, odwołaniu lub nieobecności obowiązuje pełna opłata albo odliczenie treningu z pakietu. Poważne sytuacje losowe rozpatruję indywidualnie."
+  }
 ];
 
 export const contactOptions = {

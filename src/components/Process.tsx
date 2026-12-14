@@ -10,7 +10,7 @@ export default function Process() {
   return (
     <section aria-labelledby="process-title" className="bg-bone py-24 text-ink sm:py-28 lg:py-32">
       <div className="container-x">
-        <SectionHeading id="process-title" index="03" label="Pierwszy krok" lines={["Jak zaczynamy?"]} tone="light" size="lg" />
+        <SectionHeading id="process-title" index="05" label="Pierwsze kroki" lines={["Jak wygląda", "współpraca?"]} tone="light" size="lg" />
 
         <ol className="mt-14 grid gap-10 sm:grid-cols-2 lg:mt-16 lg:grid-cols-4 lg:gap-6">
           {steps.map((s, i) => (

@@ -89,7 +89,7 @@ export default function Navbar() {
             Rezerwacja
           </a>
           <a href={sectionHref("#kontakt")} className="btn btn-ghost-light hidden !min-h-11 !gap-6 !px-4 !text-[0.8rem] sm:inline-flex">
-            Rozpocznij współpracę <ArrowUpRight className="h-4 w-4" strokeWidth={1.8} />
+            Zapytaj o współpracę <ArrowUpRight className="h-4 w-4" strokeWidth={1.8} />
           </a>
           <button
             type="button"
@@ -137,7 +137,7 @@ export default function Navbar() {
             </ul>
             <div className="mt-8 space-y-5">
               <a href={sectionHref("#kontakt")} onClick={() => setOpen(false)} className="btn btn-sage w-full">
-                Rozpocznij współpracę <ArrowUpRight className="h-4 w-4" />
+                Zapytaj o współpracę <ArrowUpRight className="h-4 w-4" />
               </a>
               <a href={site.booking} onClick={() => setOpen(false)} className="btn btn-ghost-light w-full">
                 Rezerwacja dla podopiecznych <ArrowUpRight className="h-4 w-4" />

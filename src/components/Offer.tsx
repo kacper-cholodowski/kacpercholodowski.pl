@@ -43,7 +43,7 @@ function Card({ plan, i }: { plan: Plan; i: number }) {
 
       <h3 className="mt-10 max-w-[11ch] font-display text-[1.45rem] font-bold leading-[1.15] tracking-[-0.035em] sm:text-[1.6rem]">{plan.title}</h3>
       <p className={`mt-5 text-[0.85rem] leading-relaxed ${muted}`}>
-        {plan.tagline[0]}<br />{plan.tagline[1]}
+        {plan.tagline[0]}{" "}{plan.tagline[1]}
       </p>
 
       <ul className="mt-8 space-y-3">
@@ -91,8 +91,8 @@ export default function Offer() {
     <section id="wspolpraca" aria-labelledby="offer-title" className="grain relative bg-ink py-24 text-bone sm:py-32 lg:py-36">
       <div className="container-x">
         <div className="flex flex-col gap-8 lg:flex-row lg:items-end lg:justify-between">
-          <SectionHeading id="offer-title" index="02" label="Współpraca" lines={["Jak możemy", "współpracować."]} accentFrom={1} size="lg" />
-          <Reveal delay={0.2} className="text-[0.88rem] leading-relaxed text-muted lg:pb-3">
+          <SectionHeading id="offer-title" index="04" label="Oferta i ceny" lines={["Jak możemy", "współpracować?"]} accentFrom={1} size="lg" />
+          <Reveal delay={0.2} className="max-w-sm text-[0.88rem] leading-relaxed text-muted lg:pb-3">
             {offerIntro[0]}<br />{offerIntro[1]}
           </Reveal>
         </div>

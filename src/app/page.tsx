@@ -1,3 +1,4 @@
+import Goals from "@/components/Goals";
 import Hero from "@/components/Hero";
 import About from "@/components/About";
 import PhotoBand from "@/components/PhotoBand";
@@ -15,6 +16,7 @@ export default function Home() {
     <main id="main">
       <JsonLd />
       <Hero />
+      <Goals />
       <About />
       <PhotoBand />
       <Results />

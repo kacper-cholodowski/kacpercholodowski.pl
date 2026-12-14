@@ -25,14 +25,15 @@ export default function Page() {
       </section>
       <section>
         <h2>3. Zawarcie umowy i płatności</h2>
-        <p>Zakres współpracy, cenę i formę płatności ustalamy przed jej rozpoczęciem i potwierdzamy wiadomością e-mail, SMS lub na komunikatorze. Ceny podane na stronie: pojedynczy trening personalny (60 minut) – 149 zł, trening personalny przy stałej współpracy – 120 zł, prowadzenie online w aplikacji BodyProject – 349 zł miesięcznie.</p>
+        <p>Zakres współpracy, cenę i formę płatności ustalamy przed jej rozpoczęciem i potwierdzamy wiadomością e-mail, SMS lub na komunikatorze. Ceny podane na stronie: pojedynczy trening personalny (60 minut) – 150 zł, trening personalny (60 minut) w pakiecie lub przy stałej współpracy – 120 zł za spotkanie, prowadzenie online w aplikacji BodyProject – 349 zł miesięcznie.</p>
       </section>
       <section>
-        <h2>4. Odwoływanie treningów</h2>
+        <h2>4. Rezerwacja, zmiana terminu i odwoływanie treningów</h2>
         <ul>
-          <li>Zapisy na trening są możliwe przed godz. 20:00 dnia poprzedniego.</li>
-          <li>Trening można bezpłatnie odwołać przed godz. 20:00 dnia poprzedniego.</li>
-          <li>Odwołanie od godz. 20:00 dnia poprzedniego lub nieobecność oznacza, że trening jest płatny w całości: z pakietu odliczany jest jeden trening, a przy płatności po treningu naliczana jest ustalona stawka.</li>
+          <li>Na trening możesz zapisać się najpóźniej do godz. 20:00 dnia poprzedniego.</li>
+          <li>Trening możesz bezpłatnie odwołać lub przełożyć najpóźniej <strong>24 godziny przed jego rozpoczęciem</strong>.</li>
+          <li>W przypadku późniejszego odwołania, zmiany terminu lub nieobecności obowiązuje pełna opłata za trening lub odliczenie go z pakietu.</li>
+          <li>Wyjątek mogą stanowić wyłącznie poważne i uzasadnione sytuacje losowe, takie jak nagła choroba, wypadek lub inne niezależne od Ciebie zdarzenia uniemożliwiające udział w treningu. Każdą taką sytuację rozpatruję indywidualnie.</li>
           <li>Jeżeli trening odwoła trener, klient nie ponosi kosztów.</li>
         </ul>
       </section>

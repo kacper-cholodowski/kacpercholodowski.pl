@@ -84,7 +84,7 @@ export default function Testimonials() {
     return (
       <section id="opinie" aria-labelledby="t-title" className="grain relative bg-ink py-24 text-bone sm:py-28">
         <div className="container-x grid gap-12 lg:grid-cols-2 lg:items-center">
-          <SectionHeading id="t-title" index="06" label="Opinie" lines={["Co mówią moi", "podopieczni?"]} />
+          <SectionHeading id="t-title" index="07" label="Opinie" lines={["Co mówią moi", "podopieczni?"]} />
           <Reveal delay={0.2} className="lg:pl-10">
             <Quote className="h-8 w-8 text-sage" strokeWidth={1.2} aria-hidden />
             <p className="mt-5 max-w-md text-[1.35rem] font-medium leading-[1.45] tracking-[-0.02em]">{testimonialsEmpty.quote}</p>
@@ -106,7 +106,7 @@ export default function Testimonials() {
     <section id="opinie" aria-labelledby="t-title" className="grain relative overflow-hidden bg-ink py-24 text-bone sm:py-32 lg:py-36">
       <div className="container-x">
         <div className="flex flex-col gap-10 lg:flex-row lg:items-end lg:justify-between">
-          <SectionHeading id="t-title" index="06" label="Opinie" lines={["Opinie", "z Google."]} accentFrom={1} size="lg" />
+          <SectionHeading id="t-title" index="07" label="Opinie" lines={["Co mówią moi", "podopieczni?"]} accentFrom={1} size="lg" />
 
           <Reveal delay={0.2}>
             <a href={site.google.url} target="_blank" rel="noopener noreferrer" className="group flex items-center gap-5 rounded-lg border border-bone/10 bg-graphite px-6 py-5 transition-colors hover:border-sage/50">
@@ -117,7 +117,7 @@ export default function Testimonials() {
                   <Stars className="h-4 w-4" />
                 </span>
                 <span className="mt-1.5 flex items-center gap-1.5 text-[0.75rem] text-muted group-hover:text-sage">
-                  {site.google.count} opinii w Google <ArrowUpRight className="h-3.5 w-3.5" aria-hidden />
+                  Zobacz opinie w Google ({site.google.count}) <ArrowUpRight className="h-3.5 w-3.5" aria-hidden />
                 </span>
               </span>
             </a>

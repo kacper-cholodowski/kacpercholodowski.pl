@@ -85,9 +85,9 @@ export default function ContactForm() {
             className="flex min-h-[26rem] flex-col items-start justify-center rounded-lg border border-sage/30 bg-forest/40 p-8 sm:p-10"
           >
             <CheckCircle2 className="h-10 w-10 text-sage" strokeWidth={1.4} aria-hidden />
-            <h3 className="mt-6 font-display text-2xl font-bold tracking-[-0.03em]">Dziękuję, wiadomość dotarła.</h3>
+            <h3 className="mt-6 font-display text-2xl font-bold tracking-[-0.03em]">Dziękuję za wiadomość!</h3>
             <p className="mt-3 max-w-sm leading-relaxed text-bone/70">
-              Odezwę się do Ciebie, żeby ustalić szczegóły. Jeśli wolisz szybszy kontakt, napisz też na Instagramie.
+              Zapoznam się z Twoją wiadomością i odezwę się do Ciebie, żeby omówić szczegóły współpracy.
             </p>
             <button type="button" onClick={() => setStatus("idle")} className="btn btn-ghost-light mt-8">
               Wyślij kolejną wiadomość
@@ -105,8 +105,8 @@ export default function ContactForm() {
             className="grid gap-x-5 gap-y-6 sm:grid-cols-2"
           >
             <div>
-              <label htmlFor="name" className={labelCls}>Imię</label>
-              <input id="name" name="name" autoComplete="given-name" className="field" placeholder="Jak masz na imię?" maxLength={80}
+              <label htmlFor="name" className={labelCls}>Jak masz na imię?</label>
+              <input id="name" name="name" autoComplete="given-name" className="field" placeholder="Imię" maxLength={80}
                 aria-invalid={!!errors.name} aria-describedby={errors.name ? "name-error" : undefined} />
               {err("name")}
             </div>
@@ -117,11 +117,11 @@ export default function ContactForm() {
               {err("email")}
             </div>
             <div>
-              <label htmlFor="phone" className={labelCls}>Telefon <span className="font-normal text-bone/40">(opcjonalnie)</span></label>
+              <label htmlFor="phone" className={labelCls}>Numer telefonu <span className="font-normal text-bone/40">(opcjonalnie)</span></label>
               <input id="phone" name="phone" type="tel" inputMode="tel" autoComplete="tel" className="field" placeholder="+48" maxLength={20} />
             </div>
             <div>
-              <label htmlFor="goal" className={labelCls}>Cel współpracy</label>
+              <label htmlFor="goal" className={labelCls}>Co chcesz osiągnąć?</label>
               <select id="goal" name="goal" defaultValue="" className="field" aria-invalid={!!errors.goal} aria-describedby={errors.goal ? "goal-error" : undefined}>
                 <option value="" disabled>Wybierz cel</option>
                 {contactOptions.goals.map((g) => <option key={g} value={g}>{g}</option>)}
@@ -130,13 +130,13 @@ export default function ContactForm() {
             </div>
             <div className="sm:col-span-2">
               <fieldset>
-                <legend className={labelCls.replace("block ", "")}>Preferowana forma współpracy</legend>
+                <legend className={labelCls.replace("block ", "")}>Jaka forma współpracy Cię interesuje?</legend>
                 <div className="mt-1 flex flex-wrap gap-2">
                   {contactOptions.forms.map((f) => (
                     <label key={f} className="cursor-pointer">
                       <input type="radio" name="form" value={f} checked={form === f} onChange={() => setForm(f)} className="peer sr-only" />
                       <span className="inline-flex rounded-[5px] border border-bone/15 bg-bone/[0.03] px-4 py-2.5 text-[0.82rem] text-bone/75 transition-colors peer-checked:border-sage peer-checked:bg-sage peer-checked:text-ink peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-sage hover:border-bone/50">
-                        {f}
+                        {f === "Treningi personalne – stała współpraca" ? "Pakiet lub stała współpraca" : f}
                       </span>
                     </label>
                   ))}
@@ -145,9 +145,9 @@ export default function ContactForm() {
               </fieldset>
             </div>
             <div className="sm:col-span-2">
-              <label htmlFor="message" className={labelCls}>Wiadomość</label>
+              <label htmlFor="message" className={labelCls}>Opowiedz mi krótko o sobie</label>
               <textarea id="message" name="message" rows={4} className="field resize-none" maxLength={3000}
-                placeholder="Opowiedz krótko o sobie: doświadczenie, ile razy w tygodniu możesz trenować, co chcesz zmienić."
+                placeholder="Chcę schudnąć około 10 kg. Do tej pory ćwiczyłam sporadycznie i mogę trenować dwa razy w tygodniu po pracy."
                 aria-invalid={!!errors.message} aria-describedby={errors.message ? "message-error" : undefined} />
               {err("message")}
             </div>

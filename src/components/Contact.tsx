@@ -11,10 +11,10 @@ export default function Contact() {
     <section id="kontakt" aria-labelledby="contact-title" className="grain relative bg-ink py-24 text-bone sm:py-32 lg:py-36">
       <div className="container-x grid gap-14 lg:grid-cols-12 lg:gap-10">
         <div className="lg:col-span-5">
-          <SectionHeading id="contact-title" index="08" label="Kontakt" lines={["Napisz", "do mnie."]} accentFrom={1} size="lg" />
+          <SectionHeading id="contact-title" index="09" label="Kontakt" lines={["Chcesz ze mną", "trenować?"]} accentFrom={1} size="lg" />
           <Reveal delay={0.2}>
             <p className="mt-10 text-[1.1rem] leading-[1.6] text-bone/70">
-              Napisz kilka słów o sobie.<br />Sprawdźmy, jak mogę Ci pomóc.
+              Napisz, co chcesz osiągnąć i jak teraz trenujesz. Jeśli zastanawiasz się, którą formę współpracy wybrać, chętnie Ci doradzę. Możesz też zadzwonić lub napisać na Instagramie.
             </p>
             {site.email && (
               <a href={`mailto:${site.email}`} className="text-link diag mt-8 !text-[0.95rem] !font-semibold text-sage">
@@ -41,10 +41,10 @@ export default function Contact() {
             <div className="rounded-lg border border-bone/10 bg-graphite/60 p-5">
               <p className="text-[0.9rem] font-bold">Trenujesz już ze mną?</p>
               <p className="mt-2 text-[0.78rem] leading-relaxed text-muted">
-                Wpisz imię i nazwisko i wybierz wolny termin, albo odwołaj i przełóż trening. Jeśli dopiero zaczynamy, napisz najpierw przez formularz.
+                W kalendarzu sprawdzisz wolne terminy, zarezerwujesz trening, przełożysz go lub odwołasz. Jeśli chcesz umówić się po raz pierwszy, napisz do mnie przez formularz.
               </p>
               <a href={site.booking} className="btn btn-ghost-light mt-4 !min-h-10 !px-4 !text-[0.78rem]">
-                Zarezerwuj trening <ArrowUpRight className="h-4 w-4" aria-hidden />
+                Przejdź do kalendarza <ArrowUpRight className="h-4 w-4" aria-hidden />
               </a>
             </div>
             <div className="flex gap-7 text-[0.8rem] font-semibold">

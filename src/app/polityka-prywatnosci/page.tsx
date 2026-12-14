@@ -21,7 +21,7 @@ export default function Page() {
       </section>
       <section>
         <h2>2. Jakie dane i w jakim celu</h2>
-        <p>Przez formularz kontaktowy przetwarzam dane, które sam(a) podajesz: imię, adres e-mail, numer telefonu (opcjonalnie), cel i preferowaną formę współpracy oraz treść wiadomości. Wykorzystuję je wyłącznie po to, żeby odpowiedzieć na Twoją wiadomość i przygotować propozycję współpracy.</p>
+        <p>Przez formularz kontaktowy przetwarzam dane, które podajesz w wiadomości: imię, adres e-mail, numer telefonu (opcjonalnie), cel i preferowaną formę współpracy oraz treść wiadomości. Wykorzystuję je wyłącznie po to, żeby odpowiedzieć na Twoją wiadomość i przygotować propozycję współpracy.</p>
       </section>
       <section>
         <h2>3. Podstawa prawna</h2>

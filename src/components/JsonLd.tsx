@@ -52,7 +52,8 @@ export default function JsonLd() {
           name: "Formy współpracy",
           itemListElement: plans.map((p) => ({
             "@type": "Offer",
-            itemOffered: { "@type": "Service", name: p.title, description: p.features.join(", ") },
+            ...(p.price ? { price: p.price.split(" ")[0], priceCurrency: "PLN" } : {}),
+            itemOffered: { "@type": "Service", name: p.title, description: [...p.tagline, ...p.features].join(" ") },
           })),
         },
         aggregateRating: { "@type": "AggregateRating", ratingValue: "5", bestRating: "5", reviewCount: site.google.count },

@@ -267,7 +267,7 @@ export default function BodyProject() {
       <div className="container-x grid items-center gap-14 lg:grid-cols-12 lg:gap-10">
         <div className="lg:col-span-5">
           <Reveal>
-            <p className="eyebrow !text-[0.62rem] text-ink/55">05 <span className="mx-1 opacity-60">/</span> BodyProject.app</p>
+            <p className="eyebrow !text-[0.62rem] text-ink/55">06 <span className="mx-1 opacity-60">/</span> BodyProject.app</p>
             <a href={site.social.bodyproject} target="_blank" rel="noopener" className="mt-7 inline-block" aria-label="BodyProject.app">
               <span className="flex items-center gap-3 font-display text-[1.25rem] font-bold tracking-[-0.03em]">
                 <span className="grid h-10 w-10 place-items-center rounded-[10px] bg-forest text-white">
@@ -294,19 +294,19 @@ export default function BodyProject() {
           <Reveal delay={0.25}>
             <p className="mt-7 max-w-md text-[0.95rem] leading-[1.85] text-ink/65">{bodyproject.text}</p>
             <ul className="mt-8 grid grid-cols-2 gap-x-5 gap-y-3">
-              {bodyproject.features.map((f) => (
-                <li key={f} className="flex items-center gap-2 text-[0.82rem] font-semibold">
+              {bodyproject.features.map(([title, detail]) => (
+                <li key={title} className="flex items-start gap-2 text-[0.82rem] font-semibold">
                   <span className="grid h-5 w-5 shrink-0 place-items-center rounded-full bg-forest text-white">
                     <Check className="h-3 w-3" strokeWidth={2.6} aria-hidden />
                   </span>
-                  {f}
+                  <span>{title}<span className="mt-1 block font-normal leading-relaxed text-ink/70">{detail}</span></span>
                 </li>
               ))}
             </ul>
             <a href={site.social.bodyproject} target="_blank" rel="noopener" className="btn btn-forest mt-10">
-              Sprawdź BodyProject <ArrowUpRight className="h-4 w-4" strokeWidth={2} />
+              Zobacz, jak działa BodyProject <ArrowUpRight className="h-4 w-4" strokeWidth={2} />
             </a>
-            <p className="mt-5 flex items-center gap-2 text-[0.72rem] text-ink/45">
+            <p className="mt-5 flex items-center gap-2 text-[0.72rem] text-ink/70">
               <Activity className="h-3.5 w-3.5" aria-hidden /> {bodyproject.note}
             </p>
           </Reveal>
