@@ -3,11 +3,14 @@ on:
   push:
     branches: [mobile-first-compact-20261214]
   workflow_dispatch:
+concurrency:
+  group: mobile-regression-${{ github.ref }}
+  cancel-in-progress: true
 permissions:
   contents: read
 jobs:
   verify:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
