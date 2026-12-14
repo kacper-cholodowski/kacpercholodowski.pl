@@ -1,3 +1,4 @@
+import { guides } from "@/content/guides";
 import type { MetadataRoute } from "next";
 import { site } from "@/content/site";
 
@@ -8,5 +9,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${site.url}/` },
     { url: `${site.url}/polityka-prywatnosci/` },
     { url: `${site.url}/regulamin/` },
+    ...guides.map(g => ({ url: site.url + "/" + g.slug + "/" })),
   ];
 }

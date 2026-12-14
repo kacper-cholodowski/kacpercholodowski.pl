@@ -102,6 +102,11 @@ export default function Offer() {
             <Card key={plan.id} plan={plan} i={i} />
           ))}
         </div>
+        <div className="mt-8 flex flex-wrap gap-x-8 gap-y-4 text-sage">
+          <a className="text-link" href="/cennik/">Pełny cennik</a>
+          <a className="text-link" href="/blog/pierwszy-trening-personalny/">Jak wygląda pierwszy trening?</a>
+          <a className="text-link" href="/prowadzenie-online/">Jak pracujemy online?</a>
+        </div>
       </div>
     </section>
   );

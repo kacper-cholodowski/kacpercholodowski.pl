@@ -122,6 +122,7 @@ export default function Results() {
         )}
 
         <Gallery />
+        <a href="/metamorfozy/" className="text-link mt-7 text-sage">Porównaj zdjęcia przed i po</a>
         <p className="mt-6 text-xs leading-relaxed text-muted">To indywidualne wyniki podopiecznych. Tempo zmian zależy m.in. od punktu wyjścia, stanu zdrowia i regularności treningów.</p>
       </div>
     </section>

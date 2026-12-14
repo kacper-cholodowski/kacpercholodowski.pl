@@ -1,3 +1,4 @@
+import { guides } from "@/content/guides";
 import { ArrowUpRight } from "lucide-react";
 import { nav, site, sectionHref } from "@/content/site";
 import Brand from "./Brand";
@@ -27,6 +28,9 @@ export default function Footer() {
           <a href={`mailto:${site.email}`}>{site.email}</a>
           <a href={site.mapsUrl} target="_blank" rel="noopener noreferrer">Jak dojechać do FitLife?</a>
         </address>
+        <nav aria-label="Usługi i poradnik" className="mt-10 grid grid-cols-2 gap-4 border-y border-bone/10 py-8 text-bone md:grid-cols-3">
+          {guides.filter(g=>!g.slug.includes("/")).map(g=><a key={g.slug} href={"/"+g.slug+"/"} className="hover:text-sage">{g.label}</a>)}
+        </nav>
         <nav aria-label="Nawigacja w stopce" className="mt-12">
           <ul className="flex flex-wrap gap-x-6 gap-y-3 text-[0.78rem] text-muted">
             {links.map((l) => (
