@@ -63,7 +63,7 @@ export default function Navbar() {
       <a href="#main" className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-[60] focus:rounded-full focus:bg-bone focus:px-4 focus:py-2 focus:text-ink">
         Przejdź do treści
       </a>
-      <nav aria-label="Główna nawigacja" className="container-x flex h-[4.5rem] items-center justify-between gap-6 lg:h-[5.75rem]">
+      <nav aria-label="Główna nawigacja" className="container-x flex h-[4.5rem] items-center justify-between gap-2 lg:gap-6 lg:h-[5.75rem]">
         <a href={sectionHref("#top")} className="group flex items-center gap-3 text-bone" aria-label="Kacper Chołodowski – strona główna">
           <Brand />
         </a>
@@ -88,7 +88,7 @@ export default function Navbar() {
           <a href={site.booking} className="hidden px-3 text-[0.8rem] font-semibold text-bone/70 transition-colors hover:text-sage xl:inline-block">
             Rezerwacja
           </a>
-          <a href={sectionHref("#kontakt")} className="btn btn-ghost-light hidden !min-h-11 !gap-6 !px-4 !text-[0.8rem] sm:inline-flex">
+          <a href={sectionHref("#kontakt")} className="btn btn-ghost-light hidden !min-h-11 !gap-6 !px-4 !text-[0.8rem] md:inline-flex">
             Zapytaj o współpracę <ArrowUpRight className="h-4 w-4" strokeWidth={1.8} />
           </a>
           <button
