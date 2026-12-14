@@ -92,13 +92,25 @@ export const hero = {
 };
 
 export const about = {
-  lead: "Zanim cokolwiek rozpiszę, pytam o pracę, sen, kontuzje i to, co lubisz jeść.",
+  label: "Kim jestem",
+  name: ["Kacper", "Chołodowski"],
+  /** Wstęp – fragmenty w ** ** są pogrubione */
+  lead: "Od 9 lat trenuję i **startuję w Classic Physique**. Redukcję, budowanie masy i przygotowanie sylwetki znam z własnej skóry, a teraz prowadzę w tym innych – **w FitLife w Zamościu i online**.",
   caption: "European Festival of Bodybuilding / IFBB Pro League",
-  checks: ["Zawodnik Classic Physique", "Stacjonarnie i online", "Twórca BodyProject"],
+  /** Rozwijane po kliknięciu „Czytaj więcej” */
   paragraphs: [
-    "Mam na imię Kacper. Trenuję od 9 lat i startuję w zawodach Classic Physique, więc redukcję, budowanie masy i pracę nad sylwetką znam też z własnego doświadczenia.",
     "Trenuję głównie osoby, które chcą zrzucić kilka albo kilkadziesiąt kilogramów, zbudować mięśnie albo wrócić do formy po przerwie. Są wśród nich zupełni początkujący i ludzie, którzy ćwiczą od lat.",
-    "Treningi 1:1 prowadzę w FitLife w Revia Park w Zamościu. Z osobami spoza miasta pracuję online. Zrobiłem też aplikację BodyProject, w której podopieczni mają jadłospis, plan treningowy i pomiary.",
+    "Zanim cokolwiek rozpiszę, pytam o pracę, sen, kontuzje i to, co lubisz jeść. Plan ma pasować do Twojego dnia, a nie odwrotnie.",
+    "Z osobami spoza Zamościa pracuję online. Zrobiłem do tego aplikację BodyProject, w której podopieczni mają jadłospis, plan treningowy i pomiary.",
+  ],
+  /** Siatka osiągnięć – tytuł + krótki podpis. Wpisuj tylko potwierdzone informacje. */
+  credentials: [
+    { title: "Zawodnik Classic Physique", sub: "Sporty sylwetkowe" },
+    { title: "European Festival of Bodybuilding", sub: "IFBB Pro League / NPC Worldwide Poland" },
+    { title: "9 lat doświadczenia", sub: "Trening i dieta na co dzień" },
+    { title: "FitLife, Revia Park", sub: "Treningi 1:1 w Zamościu" },
+    { title: "Prowadzenie online", sub: "Plan, dieta i kontakt w aplikacji" },
+    { title: "Twórca BodyProject", sub: "Aplikacja dla podopiecznych" },
   ],
   highlights: [
     { value: "9 lat", label: "doświadczenia" },

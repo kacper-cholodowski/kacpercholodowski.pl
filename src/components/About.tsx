@@ -1,18 +1,18 @@
 "use client";
 
-import { useRef } from "react";
-import { motion, useScroll, useTransform } from "motion/react";
-import { ArrowUpRight, Check } from "lucide-react";
+import { useRef, useState } from "react";
+import { AnimatePresence, motion, useScroll, useTransform } from "motion/react";
+import { ArrowUpRight, Plus } from "lucide-react";
 import { about, images } from "@/content/site";
 import CountUp from "./CountUp";
 import Photo from "./Photo";
 import Reveal from "./Reveal";
-import SectionHeading from "./SectionHeading";
 
 const ease = [0.22, 1, 0.36, 1] as const;
 
 export default function About() {
   const ref = useRef<HTMLDivElement>(null);
+  const [more, setMore] = useState(false);
   const { scrollYProgress } = useScroll({ target: ref, offset: ["start end", "end start"] });
   const imgY = useTransform(scrollYProgress, [0, 1], ["-6%", "6%"]);
   const badgeY = useTransform(scrollYProgress, [0, 1], [40, -40]);
@@ -66,27 +66,83 @@ export default function About() {
         </div>
 
         <div className="lg:col-span-6 lg:col-start-7">
-          <SectionHeading id="about-title" index="01" label="O mnie" lines={["Trener", "i zawodnik."]} tone="light" size="lg" />
+          <motion.p
+            initial={{ opacity: 0, x: -12 }}
+            whileInView={{ opacity: 1, x: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.7, ease }}
+            className="eyebrow !text-[0.62rem] text-ink/55"
+          >
+            01 <span className="mx-1 opacity-60">/</span> {about.label}
+          </motion.p>
+          <h2 id="about-title" className="mt-5 font-display text-[clamp(2.3rem,6.2vw,4.4rem)] font-extrabold uppercase leading-[0.95] tracking-[-0.045em]">
+            {about.name.map((line, i) => (
+              <span key={line} className="block overflow-hidden pb-[0.06em]">
+                <motion.span
+                  className="block"
+                  initial={{ y: "105%" }}
+                  whileInView={{ y: "0%" }}
+                  viewport={{ once: true }}
+                  transition={{ duration: 1, delay: 0.08 * i, ease }}
+                >
+                  {line}
+                </motion.span>
+              </span>
+            ))}
+          </h2>
           <Reveal delay={0.15}>
-            <p className="mt-8 max-w-sm text-[1.45rem] font-medium leading-[1.35] tracking-[-0.02em]">{about.lead}</p>
+            <p className="mt-8 max-w-xl text-[1.02rem] leading-[1.8] text-ink/65">
+              {about.lead.split("**").map((part, i) =>
+                i % 2 ? <strong key={i} className="font-semibold text-ink">{part}</strong> : <span key={i}>{part}</span>
+              )}
+            </p>
           </Reveal>
-          <div className="mt-8 space-y-4 text-[0.95rem] leading-[1.85] text-ink/65">
-            {about.paragraphs.map((p, i) => (
-              <Reveal key={i} delay={0.2 + 0.05 * i}>
-                <p>{p}</p>
+
+          <Reveal delay={0.2}>
+            <button
+              type="button"
+              onClick={() => setMore((v) => !v)}
+              aria-expanded={more}
+              aria-controls="about-more"
+              className="eyebrow mt-6 inline-flex items-center gap-2 border-b border-ink/40 pb-1 !text-[0.62rem] text-ink transition-colors hover:border-ink"
+            >
+              {more ? "Zwiń" : "Czytaj więcej"} <Plus className={`h-3 w-3 transition-transform duration-300 ${more ? "rotate-45" : ""}`} strokeWidth={2.2} aria-hidden />
+            </button>
+          </Reveal>
+          <AnimatePresence initial={false}>
+            {more && (
+              <motion.div
+                id="about-more"
+                initial={{ height: 0, opacity: 0 }}
+                animate={{ height: "auto", opacity: 1 }}
+                exit={{ height: 0, opacity: 0 }}
+                transition={{ duration: 0.45, ease }}
+                className="overflow-hidden"
+              >
+                <div className="max-w-xl space-y-4 pt-6 text-[0.95rem] leading-[1.8] text-ink/65">
+                  {about.paragraphs.map((p) => (
+                    <p key={p}>{p}</p>
+                  ))}
+                </div>
+              </motion.div>
+            )}
+          </AnimatePresence>
+
+          <dl className="mt-9 grid grid-cols-1 gap-x-8 gap-y-5 border-t border-ink/10 pt-8 sm:grid-cols-2">
+            {about.credentials.map((c, i) => (
+              <Reveal key={c.title} delay={0.25 + i * 0.05}>
+                <dt className="font-display text-[0.92rem] font-bold tracking-[-0.02em] text-ink">{c.title}</dt>
+                <dd className="eyebrow mt-1.5 !text-[0.54rem] leading-relaxed text-ink/50">{c.sub}</dd>
               </Reveal>
             ))}
-          </div>
-          <ul className="mt-8 flex flex-wrap gap-x-6 gap-y-3">
-            {about.checks.map((c, i) => (
-              <Reveal as="li" key={c} delay={0.3 + i * 0.07} className="flex items-center gap-2 text-[0.8rem] font-semibold">
-                <Check className="h-4 w-4 text-forest" strokeWidth={2} aria-hidden /> {c}
-              </Reveal>
-            ))}
-          </ul>
-          <Reveal delay={0.45} className="mt-10">
-            <a href="#wspolpraca" className="text-link diag">
-              Poznaj możliwości współpracy <ArrowUpRight className="h-4 w-4" strokeWidth={1.8} />
+          </dl>
+
+          <Reveal delay={0.5} className="mt-10 flex flex-wrap items-center gap-x-7 gap-y-4">
+            <a href="#kontakt" className="btn btn-forest">
+              Rozpocznij współpracę <ArrowUpRight className="h-4 w-4" strokeWidth={1.8} />
+            </a>
+            <a href="#metamorfozy" className="text-link diag">
+              Zobacz metamorfozy <ArrowUpRight className="h-4 w-4" strokeWidth={1.8} />
             </a>
           </Reveal>
         </div>
