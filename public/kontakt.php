@@ -102,7 +102,7 @@ $text = "Nowa wiadomość ze strony kacpercholodowski.pl\n\n"
 $subject = 'Nowe zgłoszenie: ' . $oneLine($name) . ' – ' . $oneLine($form);
 
 try {
-    smtp_send($cfg, $cfg['to'], $subject, $text, $oneLine($email), $oneLine($name));
+    smtp_send($cfg, 'trener@kacpercholodowski.pl', $subject, $text, $oneLine($email), $oneLine($name));
 } catch (Throwable $e) {
     error_log('[kontakt] ' . $e->getMessage());
     respond(502, ['ok' => false, 'error' => 'Nie udało się wysłać wiadomości. Spróbuj ponownie albo zadzwoń.']);

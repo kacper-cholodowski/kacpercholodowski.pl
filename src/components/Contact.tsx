@@ -17,7 +17,7 @@ export default function Contact() {
               Napisz, co chcesz osiągnąć i jak teraz trenujesz. Jeśli zastanawiasz się, którą formę współpracy wybrać, chętnie Ci doradzę. Możesz też zadzwonić lub napisać na Instagramie.
             </p>
             {site.email && (
-              <a href={`mailto:${site.email}`} className="text-link diag mt-8 !text-[0.95rem] !font-semibold text-sage">
+              <a href={`mailto:${site.email}`} className="text-link diag mt-8 !normal-case !tracking-normal !text-[0.95rem] !font-semibold text-sage">
                 {site.email} <ArrowUpRight className="h-4 w-4" strokeWidth={1.8} />
               </a>
             )}

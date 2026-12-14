@@ -36,7 +36,7 @@ export const site = {
   },
 
   /** Kontakt bezpośredni. Pusty e-mail/telefon = nie wyświetla się. */
-  email: "trenercholodowski@gmail.com",
+  email: "trener@kacpercholodowski.pl",
   phone: "535 396 806",
   get phoneIntl() { return `+48${this.phone.replace(/\s/g, "")}`; },
 
@@ -57,7 +57,7 @@ export const site = {
     companyAddress: "ul. Lubelska 40 lok. 37, 22-400 Zamość",
     nip: "9222918192",
     regon: "529675174",
-    contactEmail: "trenercholodowski@gmail.com",
+    contactEmail: "trener@kacpercholodowski.pl",
     updated: "grudzień 2026",
   },
 };

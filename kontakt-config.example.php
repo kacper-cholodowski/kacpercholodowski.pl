@@ -12,5 +12,5 @@ return [
     'pass'     => 'HASLO_DO_SKRZYNKI',
     'from'     => 'formularz@kacpercholodowski.pl',
     'fromName' => 'Strona kacpercholodowski.pl',
-    'to'       => 'trenercholodowski@gmail.com',    // gdzie mają przychodzić zgłoszenia
+    // Adres odbiorcy zgłoszeń jest określony w public/kontakt.php.
 ];
