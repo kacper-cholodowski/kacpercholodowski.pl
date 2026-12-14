@@ -7,14 +7,13 @@ export const metadata: Metadata = {
   alternates: { canonical: "/regulamin" },
 };
 
-// WZÓR – przed publikacją uzupełnij i skonsultuj treść z prawnikiem.
 export default function Page() {
   const l = site.legal;
   return (
     <LegalPage title="Regulamin">
       <section>
         <h2>1. Postanowienia ogólne</h2>
-        <p>Regulamin określa zasady korzystania ze strony internetowej oraz świadczenia usług treningu personalnego i prowadzenia online przez {l.companyName}, {l.companyAddress}, NIP {l.nip}.</p>
+        <p>Regulamin określa zasady korzystania ze strony internetowej oraz świadczenia usług treningu personalnego i prowadzenia online przez {l.companyName}, {l.companyAddress}, NIP {l.nip}, REGON {l.regon}.</p>
       </section>
       <section>
         <h2>2. Usługi</h2>
@@ -26,11 +25,11 @@ export default function Page() {
       </section>
       <section>
         <h2>3. Zawarcie umowy i płatności</h2>
-        <p>[uzupełnij: sposób zawarcia umowy, ceny, formy płatności, pakiety treningów, terminy ważności pakietów].</p>
+        <p>Zakres współpracy, cenę i formę płatności ustalamy przed jej rozpoczęciem i potwierdzamy wiadomością e-mail, SMS lub na komunikatorze. Ceny podane na stronie: trening personalny 1:1 (60 minut) – 120 zł, prowadzenie online – 349 zł miesięcznie. Ceny pakietów BodyProject są podane na bodyproject.app.</p>
       </section>
       <section>
         <h2>4. Odwoływanie treningów</h2>
-        <p>[uzupełnij: ile godzin wcześniej można odwołać trening bez utraty jednostki treningowej].</p>
+        <p>Zasady odwoływania i przekładania treningów ustalamy przed pierwszym treningiem.</p>
       </section>
       <section>
         <h2>5. Zdrowie i bezpieczeństwo</h2>

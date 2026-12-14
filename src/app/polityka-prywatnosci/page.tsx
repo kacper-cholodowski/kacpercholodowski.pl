@@ -8,7 +8,6 @@ export const metadata: Metadata = {
   robots: { index: true, follow: true },
 };
 
-// WZÓR – przed publikacją uzupełnij dane w src/content/site.ts (legal) i skonsultuj treść z prawnikiem.
 export default function Page() {
   const l = site.legal;
   return (
@@ -16,7 +15,7 @@ export default function Page() {
       <section>
         <h2>1. Administrator danych</h2>
         <p>
-          Administratorem Twoich danych osobowych jest {l.companyName}, {l.companyAddress}, NIP {l.nip}. W sprawach danych
+          Administratorem Twoich danych osobowych jest {l.companyName}, {l.companyAddress}, NIP {l.nip}, REGON {l.regon}. W sprawach danych
           osobowych możesz pisać na adres: {l.contactEmail}.
         </p>
       </section>
@@ -38,7 +37,7 @@ export default function Page() {
       </section>
       <section>
         <h2>5. Okres przechowywania</h2>
-        <p>Wiadomości przechowuję przez czas potrzebny do prowadzenia korespondencji, a następnie nie dłużej niż [uzupełnij, np. 12 miesięcy], chyba że rozpoczniemy współpracę.</p>
+        <p>Wiadomości przechowuję przez czas potrzebny do prowadzenia korespondencji, a następnie nie dłużej niż 12 miesięcy, chyba że rozpoczniemy współpracę.</p>
       </section>
       <section>
         <h2>6. Twoje prawa</h2>

@@ -48,10 +48,11 @@ export const site = {
 
   /** Dane do polityki prywatności i regulaminu */
   legal: {
-    companyName: "[uzupełnij: nazwa działalności]",
-    companyAddress: "[uzupełnij: adres działalności]",
-    nip: "[uzupełnij: NIP]",
-    contactEmail: "[uzupełnij: e-mail do spraw danych osobowych]",
+    companyName: "Kacper Chołodowski – Trener Personalny",
+    companyAddress: "ul. Lubelska 40 lok. 37, 22-400 Zamość",
+    nip: "9222918192",
+    regon: "529675174",
+    contactEmail: "trenercholodowski@gmail.com",
     updated: "grudzień 2026",
   },
 };
@@ -251,7 +252,7 @@ export const plans: Plan[] = [
     ],
     price: "120 zł",
     priceUnit: "/ trening 60 min",
-    priceNote: "Cenę ustalimy po krótkiej rozmowie",
+    priceNote: "",
     cta: "Umów pierwszy trening",
     formValue: "Treningi personalne (Zamość)",
   },
@@ -271,9 +272,9 @@ export const plans: Plan[] = [
       "Kontakt bezpośrednio ze mną",
       "Dostęp do aplikacji BodyProject",
     ],
-    price: null,
+    price: "349 zł",
     priceUnit: "/ miesiąc",
-    priceNote: "Cena zależy od zakresu – ustalimy ją w rozmowie",
+    priceNote: "",
     cta: "Rozpocznij prowadzenie",
     formValue: "Prowadzenie online",
   },
@@ -386,7 +387,7 @@ export const faq = [
   },
   {
     q: "Jaki jest koszt współpracy?",
-    a: "Trening personalny 1:1 (60 minut) kosztuje 120 zł. Cenę prowadzenia online ustalimy po krótkiej rozmowie, bo zależy od zakresu opieki. Pakiety BodyProject zaczynają się od 99 zł miesięcznie.",
+    a: "Trening personalny 1:1 (60 minut) kosztuje 120 zł. Prowadzenie online to 349 zł miesięcznie. Pakiety BodyProject zaczynają się od 99 zł miesięcznie.",
   },
 ];
 

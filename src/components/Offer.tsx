@@ -67,7 +67,7 @@ function Card({ plan, i }: { plan: Plan; i: number }) {
             {plan.price} <span className={`font-sans text-xs font-medium ${muted}`}>{plan.priceUnit}</span>
           </p>
         )}
-        <p className={`mt-1 text-[0.75rem] ${muted}`}>{plan.priceNote}</p>
+        {plan.priceNote && <p className={`mt-1 text-[0.75rem] ${muted}`}>{plan.priceNote}</p>}
       </div>
 
       {plan.href ? (
