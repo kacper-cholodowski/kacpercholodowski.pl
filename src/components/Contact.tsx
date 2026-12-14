@@ -9,11 +9,11 @@ import { FacebookIcon, InstagramIcon } from "./SocialIcons";
 export default function Contact() {
   return (
     <section id="kontakt" aria-labelledby="contact-title" className="grain relative bg-ink py-24 text-bone sm:py-32 lg:py-36">
-      <div className="container-x grid gap-14 lg:grid-cols-12 lg:gap-10">
+      <div className="container-x grid gap-6 lg:grid-cols-12 lg:gap-10">
         <div className="lg:col-span-5">
           <SectionHeading id="contact-title" index="09" label="Kontakt" lines={["Chcesz ze mną", "trenować?"]} accentFrom={1} size="lg" />
           <Reveal delay={0.2}>
-            <p className="mt-10 text-[1.1rem] leading-[1.6] text-bone/70">
+            <p className="mt-4 lg:mt-10 text-[1.1rem] leading-[1.6] text-bone/70">
               Napisz, co chcesz osiągnąć i jak teraz trenujesz. Jeśli zastanawiasz się, którą formę współpracy wybrać, chętnie Ci doradzę. Możesz też zadzwonić lub napisać na Instagramie.
             </p>
             {site.email && (
@@ -27,7 +27,7 @@ export default function Contact() {
               </a>
             )}
           </Reveal>
-          <Reveal delay={0.3} className="mt-9 space-y-6">
+          <Reveal delay={0.3} className="mt-5 space-y-3 lg:mt-9 lg:space-y-6">
             <div className="flex items-start gap-4">
               <MapPin className="mt-0.5 h-5 w-5 shrink-0 text-bone/80" strokeWidth={1.5} aria-hidden />
               <div>
@@ -57,7 +57,7 @@ export default function Contact() {
             </div>
           </Reveal>
           {images.contact.src && (
-            <Reveal delay={0.35} className="mt-10 max-w-[15rem] sm:max-w-[18rem]">
+            <Reveal delay={0.35} className="hidden lg:block mt-10 max-w-[15rem] sm:max-w-[18rem]">
               <Photo image={images.contact} label="Portret trenera" sizes="300px" className="aspect-[3/4]" />
             </Reveal>
           )}
