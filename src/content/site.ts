@@ -201,12 +201,6 @@ export const transformations: Transformation[] = [
     ratio: 1076 / 1800,
     published: true,
   },
-  {
-    before: { src: "/images/metamorfozy/m4-przed.jpg?v=2", alt: "Podopieczny przed redukcją" },
-    after: { src: "/images/metamorfozy/m4-po.jpg?v=2", alt: "Podopieczny po redukcji – widoczne mięśnie brzucha" },
-    ratio: 679 / 1400,
-    published: true,
-  },
 ];
 
 export const results = [
@@ -233,6 +227,12 @@ export const gallery: GalleryItem[] = [
   g("05", 658 / 1331),
   g("06", 996 / 1800, "Darek · rekompozycja"),
   g("07", 359 / 1400),
+  {
+    before: { src: "/images/metamorfozy/m4-przed.jpg?v=2", alt: "Podopieczny przed redukcją" },
+    after: { src: "/images/metamorfozy/m4-po.jpg?v=2", alt: "Podopieczny po redukcji – widoczne mięśnie brzucha" },
+    ratio: 679 / 1400,
+    caption: "",
+  },
   g("09", 658 / 1331),
   g("10", 1446 / 1400),
   g("11", 746 / 1386),
