@@ -54,9 +54,9 @@ export default function Navbar() {
   return (
     <>
     <header
-      className={`fixed inset-x-0 top-0 z-50 transition-[background-color,backdrop-filter,border-color,transform] duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] ${
+      className={`fixed inset-x-0 top-0 z-50 transition-[background-color,backdrop-filter,border-color,transform] duration-200 lg:duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] ${
         scrolled || open
-          ? "border-b border-bone/[0.08] bg-ink/85 backdrop-blur-xl backdrop-saturate-150"
+          ? "border-b border-bone/[0.08] bg-ink/95 lg:bg-ink/85 lg:backdrop-blur-xl lg:backdrop-saturate-150"
           : "border-b border-transparent bg-transparent"
       } ${hidden && !open ? "-translate-y-full" : "translate-y-0"}`}
     >
@@ -112,7 +112,7 @@ export default function Navbar() {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
-            transition={{ duration: 0.35 }}
+            transition={{ duration: 0.2 }}
             className="fixed inset-x-0 bottom-0 top-[4.5rem] z-[49] flex flex-col justify-between overflow-y-auto bg-ink px-5 pb-[max(2rem,env(safe-area-inset-bottom))] pt-8 lg:hidden"
           >
             <ul className="flex flex-col">
@@ -121,7 +121,7 @@ export default function Navbar() {
                   key={l.href}
                   initial={{ opacity: 0, y: 16 }}
                   animate={{ opacity: 1, y: 0 }}
-                  transition={{ delay: 0.05 + i * 0.05, duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
+                  transition={{ delay: Math.min(i * 0.018, 0.08), duration: 0.24, ease: [0.22, 1, 0.36, 1] }}
                   className="border-b border-bone/10"
                 >
                   <a
