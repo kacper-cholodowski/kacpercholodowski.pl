@@ -5,11 +5,13 @@ import { motion, useScroll, useTransform } from "motion/react";
 import { ArrowDown, ArrowRight, ArrowUpRight } from "lucide-react";
 import { hero, images } from "@/content/site";
 import Photo from "./Photo";
+import useCompactMotion from "./useCompactMotion";
 
 const ease = [0.22, 1, 0.36, 1] as const;
 
 export default function Hero() {
   const ref = useRef<HTMLElement>(null);
+  const compact = useCompactMotion();
   const { scrollYProgress } = useScroll({ target: ref, offset: ["start start", "end start"] });
   const imgY = useTransform(scrollYProgress, [0, 1], ["0%", "16%"]);
   const imgScale = useTransform(scrollYProgress, [0, 1], [1, 1.08]);
@@ -30,7 +32,7 @@ export default function Hero() {
         transition={{ duration: 1.5, delay: 0.1, ease }}
         className="mobile-hero-photo absolute inset-0 -z-10 lg:left-auto lg:w-[58%]"
       >
-        <motion.div style={{ y: imgY, scale: imgScale }} className="h-full w-full">
+        <motion.div style={compact ? undefined : { y: imgY, scale: imgScale }} className="h-full w-full">
           <motion.div
             initial={{ scale: 1.18 }}
             animate={{ scale: 1 }}
@@ -52,11 +54,11 @@ export default function Hero() {
       <div aria-hidden className="absolute inset-0 -z-10 bg-[linear-gradient(to_top,#0A0E1C_10%,rgba(10,14,28,0.86)_45%,rgba(10,14,28,0.2)_100%)] lg:bg-[linear-gradient(to_right,#0A0E1C_42%,rgba(10,14,28,0.5)_58%,rgba(10,14,28,0)_78%)]" />
       <div aria-hidden className="absolute inset-x-0 bottom-0 -z-10 h-48 bg-gradient-to-t from-ink to-transparent" />
 
-      <motion.div style={{ y: textY, opacity: fade }} className="mobile-hero-copy container-x flex flex-1 flex-col justify-end pb-8 pt-28 sm:pb-24 sm:pt-32 lg:justify-center lg:pb-28 lg:pt-44">
+      <motion.div style={compact ? undefined : { y: textY, opacity: fade }} className="mobile-hero-copy container-x flex flex-1 flex-col justify-end pb-8 pt-28 sm:pb-24 sm:pt-32 lg:justify-center lg:pb-28 lg:pt-44">
         <motion.p
           initial={{ opacity: 0, y: 12 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8, delay: 0.35, ease }}
+          transition={{ duration: compact ? 0.25 : 0.8, delay: compact ? 0 : 0.35, ease }}
           className="eyebrow flex flex-wrap items-center gap-x-3 gap-y-1 !text-[0.62rem] text-sage"
         >
           <span className="relative mr-1 flex h-1.5 w-1.5">
@@ -89,7 +91,7 @@ export default function Hero() {
         <motion.div
           initial={{ opacity: 0, y: 18 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.9, delay: 0.85, ease }}
+          transition={{ duration: compact ? 0.32 : 0.9, delay: compact ? 0.04 : 0.85, ease }}
           className="max-w-[29rem]"
         >
           <p className="mt-4 lg:mt-8 text-[1.15rem] font-medium tracking-[-0.02em] sm:text-[1.4rem]">{hero.subtitle}</p>
