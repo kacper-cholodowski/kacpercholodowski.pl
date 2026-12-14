@@ -13,9 +13,9 @@ export default function Footer() {
     { href: site.social.bodyproject, label: "BodyProject.app", ext: true },
   ];
   return (
-    <footer className="border-t border-bone/[0.08] bg-ink pb-28 pt-16 text-bone lg:pb-10">
+    <footer className="border-t border-bone/[0.08] bg-ink pb-24 pt-8 lg:pt-16 text-bone lg:pb-10">
       <div className="container-x">
-        <div className="flex flex-col gap-10 sm:flex-row sm:items-center sm:justify-between">
+        <div className="flex flex-col gap-4 lg:gap-10 sm:flex-row sm:items-center sm:justify-between">
           <a href={sectionHref("#top")} aria-label="Kacper Chołodowski – na górę strony"><Brand /></a>
           <p className="text-[0.78rem] leading-relaxed text-muted">Trener personalny w Zamościu<br />{site.gym} · {site.gymPlace}, ul. {site.streetAddress}</p>
           <a href={sectionHref("#top")} className="eyebrow group flex items-center gap-3 !text-[0.6rem] hover:text-sage">
@@ -28,10 +28,10 @@ export default function Footer() {
           <a href={`mailto:${site.email}`}>{site.email}</a>
           <a href={site.mapsUrl} target="_blank" rel="noopener noreferrer">Jak dojechać do FitLife?</a>
         </address>
-        <nav aria-label="Usługi i poradnik" className="mt-10 grid grid-cols-2 gap-4 border-y border-bone/10 py-8 text-bone md:grid-cols-3">
+        <nav aria-label="Usługi i poradnik" className="mt-5 grid grid-cols-2 gap-3 border-y border-bone/10 py-4 lg:mt-10 lg:gap-4 lg:py-8 text-bone md:grid-cols-3">
           {guides.filter(g=>!g.slug.includes("/")).map(g=><a key={g.slug} href={"/"+g.slug+"/"} className="hover:text-sage">{g.label}</a>)}
         </nav>
-        <nav aria-label="Nawigacja w stopce" className="mt-12">
+        <nav aria-label="Nawigacja w stopce" className="mt-6 lg:mt-12">
           <ul className="flex flex-wrap gap-x-6 gap-y-3 text-[0.78rem] text-muted">
             {links.map((l) => (
               <li key={l.label}>
