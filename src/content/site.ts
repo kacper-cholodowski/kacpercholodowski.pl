@@ -106,8 +106,8 @@ export const goals = [
     "Nie wiesz, od czego zacząć? Przeprowadzę Cię przez wszystko od zera – od ustawienia maszyn i bezpiecznej techniki, po proste nawyki żywieniowe w aplikacji BodyProject.app. Pełne wsparcie zarówno na sali, jak i poza nią."
   ],
   [
-    "Powrót do formy po przerwie",
-    "Długa pauza, kontuzja albo brak czasu wybiły Cię z rytmu? Wrócimy do obciążeń bezpiecznym tempem, a dzięki gotowym jadłospisom i śledzeniu postępów w aplikacji BodyProject.app odzyskasz regularność bez stresu i wywracania całego dnia do góry nogami."
+    "Powrót po przerwie lub kontuzji",
+    "Wracasz po kontuzji albo dłuższej przerwie? Boli Cię dół pleców i nie wiesz, jak ćwiczyć? Dobierzemy ruchy i obciążenia do Twoich możliwości. Stopniowo wzmocnimy mięśnie tułowia, bioder i nóg, a w BodyProject.app zapiszemy Twoje postępy."
   ]
 ];
 
@@ -393,6 +393,10 @@ export const faq = [
   {
     "q": "Jak wygląda pierwszy trening personalny?",
     "a": "Najpierw porozmawiamy o Twoim celu, doświadczeniu i ewentualnych dolegliwościach. Później przejdziemy do ćwiczeń. Sprawdzę Twoją technikę i dobierzemy obciążenia."
+  },
+  {
+    "q": "Czy mogę trenować po kontuzji lub przy bólu odcinka lędźwiowego?",
+    "a": "To zależy od przyczyny bólu i etapu powrotu do sprawności. Jeśli uraz jest świeży, ból się nasila albo nie wiesz, czy możesz już ćwiczyć, najpierw skonsultuj się z lekarzem lub fizjoterapeutą. Gdy możesz wrócić do treningu, uwzględnię zalecenia specjalisty. Zaczniemy od ruchów, które dobrze tolerujesz, i stopniowo zwiększymy obciążenie. Przy przewlekłym bólu dolnej części pleców odpowiednio dobrane ćwiczenia mogą pomóc zmniejszyć dolegliwości i ułatwić codzienne czynności."
   },
   {
     "q": "Czy prowadzisz również kobiety?",
