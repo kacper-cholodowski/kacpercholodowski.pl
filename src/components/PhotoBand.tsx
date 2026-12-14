@@ -23,14 +23,14 @@ export default function PhotoBand() {
           whileInView={{ clipPath: "inset(0 0% 0 0)" }}
           viewport={{ once: true, margin: "0px 0px -10% 0px" }}
           transition={{ duration: 1.4, ease }}
-          className="relative col-span-12 aspect-[3/2] overflow-hidden lg:col-span-7"
+          className="vignette graded relative col-span-12 aspect-[3/2] overflow-hidden lg:col-span-7"
         >
           <motion.div style={{ y: y1 }} className="absolute -inset-y-[6%] inset-x-0">
             <Photo image={a} sizes="(min-width: 1024px) 56vw, 100vw" className="h-full w-full" imgClassName="object-[50%_30%]" />
           </motion.div>
         </motion.div>
         <motion.div style={{ y: y2 }} className="col-span-12 lg:col-span-5 lg:self-end">
-          <Photo image={b} sizes="(min-width: 1024px) 38vw, 100vw" className="aspect-[4/5] sm:aspect-[3/2] lg:aspect-[4/5]" imgClassName="object-[0%_40%]" />
+          <Photo image={b} sizes="(min-width: 1024px) 38vw, 100vw" className="vignette graded aspect-[4/5] sm:aspect-[3/2] lg:aspect-[4/5]" imgClassName="object-[0%_40%]" />
         </motion.div>
         {images.form?.length > 0 && (
           <div className="col-span-12 mt-14 grid grid-cols-3 gap-2 sm:mt-16 sm:gap-5 lg:mt-24">
@@ -42,7 +42,7 @@ export default function PhotoBand() {
                 viewport={{ once: true, margin: "0px 0px -10% 0px" }}
                 transition={{ duration: 1, delay: i * 0.12, ease }}
               >
-                <Photo image={img} sizes="(min-width: 1024px) 30vw, 33vw" className="aspect-[1/2] w-full lg:aspect-[3/5]" imgClassName="object-[50%_20%]" />
+                <Photo image={img} sizes="(min-width: 1024px) 30vw, 33vw" className="vignette vignette-sm graded aspect-[1/2] w-full lg:aspect-[3/5]" imgClassName="object-[50%_20%]" />
               </motion.div>
             ))}
           </div>

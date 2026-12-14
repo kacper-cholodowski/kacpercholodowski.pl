@@ -28,7 +28,7 @@ export default function About() {
             whileInView={{ clipPath: "inset(0% 0 0 0)" }}
             viewport={{ once: true, margin: "0px 0px -15% 0px" }}
             transition={{ duration: 1.3, ease }}
-            className="relative aspect-[3/4] w-[82%] overflow-hidden"
+            className="vignette graded relative aspect-[3/4] w-[82%] overflow-hidden"
           >
             <motion.div style={{ y: imgY }} className="absolute -inset-y-[8%] inset-x-0">
               <Photo image={images.aboutMain} label="Zdjęcie: zawody" sizes="(min-width: 1024px) 34vw, 82vw" className="h-full w-full" imgClassName="object-[50%_40%]" />
@@ -44,7 +44,7 @@ export default function About() {
               transition={{ duration: 1, delay: 0.3, ease }}
               className="absolute -bottom-[6%] right-0 w-[44%] border-[6px] border-bone shadow-[0_30px_60px_-20px_rgba(10,14,28,0.4)]"
             >
-              <Photo image={images.aboutSecond} sizes="(min-width: 1024px) 16vw, 44vw" className="aspect-[4/5] w-full" imgClassName="object-[66%_50%]" />
+              <Photo image={images.aboutSecond} sizes="(min-width: 1024px) 16vw, 44vw" className="vignette vignette-sm graded aspect-[4/5] w-full" imgClassName="object-[66%_50%]" />
             </motion.div>
           )}
           <motion.div style={{ y: badgeY }} className="absolute right-0 top-[6%] w-[34%] max-w-[8.5rem]">

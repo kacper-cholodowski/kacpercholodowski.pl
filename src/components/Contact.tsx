@@ -58,7 +58,7 @@ export default function Contact() {
           </Reveal>
           {images.contact.src && (
             <Reveal delay={0.35} className="mt-10 max-w-[15rem] sm:max-w-[18rem]">
-              <Photo image={images.contact} label="Portret trenera" sizes="300px" className="aspect-[3/4]" />
+              <Photo image={images.contact} label="Portret trenera" sizes="300px" className="vignette vignette-sm graded aspect-[3/4]" />
             </Reveal>
           )}
         </div>
