@@ -43,7 +43,7 @@ export const site = {
     instagram: "https://www.instagram.com/kacper_cholodowski/",
     instagramHandle: "@kacper_cholodowski",
     // TODO: wklej dokładny adres profilu na Facebooku
-    facebook: "https://www.facebook.com/",
+    facebook: "https://www.facebook.com/people/Kacper-Cho%C5%82odowski-Trener-Personalny/100082867238268/",
     bodyproject: "https://bodyproject.app",
   },
 
