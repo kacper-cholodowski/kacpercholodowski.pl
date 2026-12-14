@@ -34,11 +34,11 @@ export default function SectionHeading({ id, index, label, lines, accentFrom = 9
       >
         {index} <span className="mx-1 opacity-60">/</span> {label}
       </motion.p>
-      <h2 id={id} className={`h-section mt-6 ${size === "lg" ? "!text-[clamp(2rem,10vw,3.45rem)] sm:!text-[clamp(3.4rem,6.5vw,5.25rem)]" : ""}`}>
+      <h2 id={id} className={`h-section mt-3 lg:mt-6 ${size === "lg" ? "!text-[clamp(2rem,8vw,3.45rem)] lg:!text-[clamp(3.4rem,6.5vw,5.25rem)]" : ""}`}>
         {lines.map((line, i) => (
           <span key={i} className="block overflow-hidden pb-[0.08em]">
             <motion.span
-              className={`block ${i >= accentFrom ? accent : ""}`}
+              className={`mobile-heading-line block ${i >= accentFrom ? accent : ""}`}
               initial={{ y: "108%" }}
               animate={{ y: inView ? "0%" : "108%" }}
               transition={{ duration: 1, delay: 0.08 + i * 0.1, ease }}
