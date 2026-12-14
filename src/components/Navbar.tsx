@@ -127,7 +127,7 @@ export default function Navbar() {
                   <a
                     href={sectionHref(l.href)}
                     onClick={() => setOpen(false)}
-                    className="flex items-center justify-between py-4 font-display text-[1.6rem] font-bold tracking-[-0.03em] text-bone"
+                    className="flex items-center justify-between py-3 font-display text-lg font-semibold tracking-[-0.02em] text-bone"
                   >
                     {l.label}
                     <span className="font-sans text-xs font-semibold text-bone/35">0{i + 1}</span>
@@ -135,7 +135,7 @@ export default function Navbar() {
                 </motion.li>
               ))}
             </ul>
-            <div className="mt-10 space-y-6">
+            <div className="mt-8 space-y-5">
               <a href={sectionHref("#kontakt")} onClick={() => setOpen(false)} className="btn btn-sage w-full">
                 Rozpocznij współpracę <ArrowUpRight className="h-4 w-4" />
               </a>
