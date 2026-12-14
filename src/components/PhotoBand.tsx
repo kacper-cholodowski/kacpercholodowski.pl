@@ -26,11 +26,11 @@ export default function PhotoBand() {
           className="relative col-span-12 aspect-[3/2] overflow-hidden lg:col-span-7"
         >
           <motion.div style={{ y: y1 }} className="absolute -inset-y-[6%] inset-x-0">
-            <Photo image={a} sizes="(min-width: 1024px) 56vw, 100vw" className="h-full w-full" imgClassName="object-[48%_40%]" />
+            <Photo image={a} sizes="(min-width: 1024px) 56vw, 100vw" className="h-full w-full" imgClassName="object-[50%_30%]" />
           </motion.div>
         </motion.div>
         <motion.div style={{ y: y2 }} className="col-span-12 lg:col-span-5 lg:self-end">
-          <Photo image={b} sizes="(min-width: 1024px) 38vw, 100vw" className="aspect-[3/2] lg:aspect-[4/5]" imgClassName="object-[28%_50%]" />
+          <Photo image={b} sizes="(min-width: 1024px) 38vw, 100vw" className="aspect-[4/5] sm:aspect-[3/2] lg:aspect-[4/5]" imgClassName="object-[0%_40%]" />
         </motion.div>
         <p className="eyebrow col-span-12 mt-2 !text-[0.54rem] text-ink/45">
           Z treningów <span className="mx-1 opacity-60">/</span> {site.gym}, {site.gymPlace}, {site.city}

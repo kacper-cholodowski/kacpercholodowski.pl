@@ -96,12 +96,12 @@ export const about = {
   caption: "European Festival of Bodybuilding / IFBB Pro League",
   checks: ["Zawodnik Classic Physique", "Stacjonarnie i online", "Twórca BodyProject"],
   paragraphs: [
-    "Mam na imię Kacper. Trenuję od około 8 lat i startuję w zawodach Classic Physique, więc redukcję, budowanie masy i pracę nad sylwetką znam też z własnego doświadczenia.",
+    "Mam na imię Kacper. Trenuję od 9 lat i startuję w zawodach Classic Physique, więc redukcję, budowanie masy i pracę nad sylwetką znam też z własnego doświadczenia.",
     "Trenuję głównie osoby, które chcą zrzucić kilka albo kilkadziesiąt kilogramów, zbudować mięśnie albo wrócić do formy po przerwie. Są wśród nich zupełni początkujący i ludzie, którzy ćwiczą od lat.",
     "Treningi 1:1 prowadzę w FitLife w Revia Park w Zamościu. Z osobami spoza miasta pracuję online. Zrobiłem też aplikację BodyProject, w której podopieczni mają jadłospis, plan treningowy i pomiary.",
   ],
   highlights: [
-    { value: "8 lat", label: "doświadczenia treningowego" },
+    { value: "9 lat", label: "doświadczenia" },
     { value: "Classic Physique", label: "zawodnik sportów sylwetkowych" },
     { value: "Zamość + online", label: "treningi stacjonarne i online" },
     { value: "BodyProject", label: "twórca aplikacji" },

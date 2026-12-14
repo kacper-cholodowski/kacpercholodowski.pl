@@ -56,10 +56,10 @@ export default function About() {
               className="aspect-square bg-sage p-4 shadow-[0_30px_60px_-20px_rgba(10,14,28,0.35)] sm:p-5"
             >
               <p className="font-display text-[2.2rem] font-extrabold leading-none tracking-[-0.06em] sm:text-[2.7rem]">
-                <CountUp to={8} />
+                <CountUp to={9} />
                 <span className="ml-1 text-[1.05rem] font-bold tracking-[-0.03em]">lat</span>
               </p>
-              <p className="mt-3 text-[0.72rem] leading-snug text-ink/70">doświadczenia<br />treningowego</p>
+              <p className="mt-3 text-[0.72rem] leading-snug text-ink/70">doświadczenia</p>
             </motion.div>
           </motion.div>
           <p className="eyebrow mt-5 max-w-[50%] !text-[0.54rem] leading-relaxed text-ink/45">{about.caption}</p>
