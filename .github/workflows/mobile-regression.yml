@@ -1,0 +1,43 @@
+name: Mobile regression checks
+on:
+  push:
+    branches: [mobile-first-compact-20261214]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: candidate
+      - uses: actions/checkout@v4
+        with:
+          ref: 624b5b18b5eb46327ccd726938f55d535a0e1287
+          path: baseline
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Build both versions
+        run: |
+          for dir in baseline candidate; do
+            (cd "$dir" && npm ci && npm run build && npm run typecheck) || exit 1
+          done
+        env:
+          NEXT_PUBLIC_SITE_URL: https://kacpercholodowski.pl
+      - name: Install browser
+        run: |
+          npm install --no-save --package-lock=false playwright@1.58.2
+          npx playwright install --with-deps chromium webkit
+      - name: Browser regression tests
+        run: |
+          python3 -m http.server 8100 --directory baseline/out > /tmp/baseline.log 2>&1 &
+          python3 -m http.server 8101 --directory candidate/out > /tmp/candidate.log 2>&1 &
+          node candidate/scripts/mobile-regression.cjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: mobile-regression
+          path: mobile-report/
