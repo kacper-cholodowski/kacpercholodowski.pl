@@ -102,7 +102,7 @@ export default function ContactForm() {
             onSubmit={onSubmit}
             noValidate
             aria-describedby={serverError ? "form-error" : undefined}
-            className="grid gap-x-5 gap-y-6 sm:grid-cols-2"
+            className="grid gap-x-5 gap-y-4 lg:gap-y-6 sm:grid-cols-2"
           >
             <div>
               <label htmlFor="name" className={labelCls}>Jak masz na imię?</label>
