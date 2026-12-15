@@ -36,19 +36,19 @@ export const guides: Guide[] = [
     "title": "Treningi personalne w Zamościu",
     "label": "Treningi 1 na 1",
     "description": "Jak wygląda 60 minut z trenerem w FitLife? Poznaj różnice między konsultacją techniki a regularnymi treningami personalnymi w Zamościu.",
-    "lead": "Możesz przyjść do mnie z gotowym planem i konkretnym pytaniem. Możemy też zacząć od podstaw i spotykać się regularnie. Każdy trening personalny trwa 60 minut.",
+    "lead": "Możesz zgłosić się z gotowym planem i konkretnym zagadnieniem technicznym albo rozpocząć treningi od podstaw w ramach regularnej współpracy. Każda jednostka treningowa trwa 60 minut.",
     "blocks": [
       [
-        "Jedno spotkanie z konkretnym celem",
-        "Jeśli chcesz sprawdzić przysiad, zacznijmy od pokazania mi, jak zwykle go wykonujesz. Obejrzymy ustawienie stóp, przebieg ruchu i sposób, w jaki dobierasz ciężar. Po każdej zmianie zrobimy kolejną próbę, żeby sprawdzić, co Ci pomaga."
+        "Konsultacja techniczna (pojedyncze spotkanie)",
+        "Jeśli chcesz zweryfikować technikę konkretnego ćwiczenia, na przykład przysiadu, rozpoczynamy od oceny Twojego obecnego wzorca ruchowego. Analizuję ustawienie stóp, tor ruchu oraz dobór obciążenia. Po wprowadzeniu korekt wykonujemy kolejne serie próbne, aby utrwalić prawidłowy ruch."
       ],
       [
-        "Kiedy warto spotykać się regularnie?",
-        "Jeżeli trudno Ci samodzielnie ocenić, kiedy dołożyć ciężar, przydadzą się kolejne spotkania. Zapisujemy obciążenia i powtórzenia. Na kolejnym treningu wracamy do tych liczb i sprawdzamy, czy technika nadal jest powtarzalna."
+        "Regularna współpraca 1:1",
+        "Jeżeli zależy Ci na systematycznym progresie i stałej kontroli techniki, rekomenduję regularne treningi. Dokumentuję Twoje obciążenia i liczbę powtórzeń, a na kolejnych spotkaniach weryfikujemy postępy oraz decydujemy o zwiększeniu bodźca treningowego."
       ],
       [
-        "Co zabrać na konsultację?",
-        "Jeżeli trenujesz samodzielnie, przyda się zapis ostatnich kilku treningów. Nawet prosta notatka w telefonie z nazwami ćwiczeń, seriami i ciężarami ułatwi nam pracę."
+        "Jak przygotować się do konsultacji?",
+        "Jeśli trenujesz samodzielnie, zabierz ze sobą zapis ostatnich jednostek treningowych. Wystarczy notatka z nazwami ćwiczeń, liczbą serii oraz stosowanymi ciężarami – pozwoli to sprawnie ocenić dotychczasową pracę."
       ]
     ],
     "related": [
@@ -60,22 +60,22 @@ export const guides: Guide[] = [
   },
   {
     "slug": "odchudzanie-zamosc",
-    "title": "Odchudzanie w Zamościu",
+    "title": "Redukcja tkanki tłuszczowej w Zamościu",
     "label": "Redukcja",
     "description": "Trening i odżywianie podczas redukcji. Zobacz, jak Kacper Chołodowski planuje tydzień, korzysta z BodyProject i ocenia postępy podopiecznych.",
-    "lead": "Zanim ustalimy, co zmienić, opowiedz mi o zwykłym dniu pracy. O której jesz pierwszy posiłek? Kiedy najczęściej brakuje Ci czasu na gotowanie? Od tego zaczynam planowanie redukcji.",
+    "lead": "Planowanie redukcji rozpoczynam od analizy Twojego trybu dnia. Ustalamy, o której godzinie spożywasz pierwszy posiłek, jak wygląda Twój grafik pracy oraz ile czasu możesz przeznaczyć na przygotowanie jedzenia. Skuteczny plan żywieniowy musi być dopasowany do Twoich realnych możliwości.",
     "blocks": [
       [
-        "Posiłki na pracujący tydzień",
-        "Jeśli obiad jesz w pracy, przy wyborze posiłków uwzględnimy, czy możesz go podgrzać i ile masz czasu na przerwę. W BodyProject możesz zamienić danie i sprawdzić listę produktów przed wyjściem do sklepu."
+        "Żywienie dopasowane do rytmu pracy",
+        "Jeżeli jesz w miejscu pracy, dobieramy posiłki odpowiednie do warunków, którymi dysponujesz (np. brak możliwości podgrzania dania lub krótka przerwa). W aplikacji BodyProject masz możliwość wymiany posiłku na inny o zbliżonej wartości odżywczej oraz dostęp do automatycznej listy zakupów."
       ],
       [
-        "Co warto zapisywać?",
-        "Podczas prowadzenia online w raporcie omawiamy pomiary, treningi i samopoczucie. Napisz też, które elementy planu były trudne do wykonania. Jeśli regularnie wypada Ci trening w piątek, sprawdźmy najpierw, czy inny termin będzie wygodniejszy."
+        "Monitorowanie postępów",
+        "Podczas współpracy analizujemy pomiary obwodów, masę ciała, wyniki siłowe oraz regenerację. Równie istotna jest informacja zwrotna dotycząca realizacji założeń – jeśli konkretny dzień treningowy regularnie koliduje z Twoimi obowiązkami, modyfikujemy harmonogram."
       ],
       [
-        "Dwa przykłady z mojej pracy",
-        "Weronika schudła 7 kg i zmniejszyła obwód pasa o 14 cm. Patrycja schudła 10 kg, trenując w domu. To indywidualne wyniki. Na pierwszej rozmowie ustalimy, po czym Ty poznasz, że robisz postępy."
+        "Przykłady z praktyki trenerskiej",
+        "Weronika zredukowała masę ciała o 7 kg oraz zmniejszyła obwód pasa o 14 cm przy intensywnym trybie pracy. Patrycja osiągnęła spadek masy ciała o 10 kg, trenując wyłącznie w warunkach domowych. Tempo zmian jest kwestią indywidualną – na pierwszej konsultacji określamy mierzalne wskaźniki Twoich postępów."
       ]
     ],
     "related": [
@@ -90,19 +90,19 @@ export const guides: Guide[] = [
     "title": "Trening dla kobiet w Zamościu",
     "label": "Trening dla kobiet",
     "description": "Pierwsze treningi siłowe w FitLife w Zamościu, nauka techniki i powrót po przerwie. Zobacz, jak możesz przygotować się do zajęć.",
-    "lead": "Chciałabyś ćwiczyć samodzielnie, ale na siłowni wybierasz ciągle te same dwie maszyny? Na wspólnym treningu możemy przejść przez cały zestaw ćwiczeń, który później powtórzysz sama.",
+    "lead": "Jeśli chcesz trenować samodzielnie, ale brakuje Ci pewności w obsłudze sprzętu i doborze ćwiczeń, podczas wspólnych treningów wypracujemy kompletny plan, który następnie zrealizujesz bez pomocy trenera.",
     "blocks": [
       [
-        "Kiedy maszyna jest zajęta",
-        "Pokażę Ci, jak ustawić sprzęt i co możesz zrobić, gdy akurat ktoś z niego korzysta. Przy każdym ćwiczeniu warto zapisać ustawienia i ciężar, żeby za tydzień łatwiej było zacząć."
+        "Swoboda na sali treningowej",
+        "Podczas zajęć omawiamy prawidłową regulację maszyn oraz dobór alternatywnych ćwiczeń na wypadek, gdy dane stanowisko jest zajęte. Zapisujemy ustawienia sprzętu oraz obciążenia robocze, dzięki czemu każda kolejna sesja przebiega sprawnie."
       ],
       [
-        "Twój cel decyduje o planie",
-        "Jeśli zależy Ci na wzmocnieniu pośladków, przyjrzymy się między innymi temu, jak wykonujesz wyprost biodra. Jeśli marzy Ci się pierwsze samodzielne podciągnięcie, zaplanujemy, jak stopniowo zmniejszać potrzebną pomoc."
+        "Plan dopasowany do celu sylwetkowego",
+        "W zależności od Twoich priorytetów dobieramy odpowiednie narzędzia treningowe. Jeśli celem jest rozwój mięśni pośladkowych, koncentrujemy się na prawidłowej mechanice wyprostu biodra i stopniowej progresji obciążenia. Jeżeli pracujemy nad pierwszym samodzielnym podciągnięciem, wdrażamy plan oparty na kontrolowanym zmniejszaniu asysty."
       ],
       [
-        "Po dłuższej przerwie",
-        "Możesz zabrać stary plan i powiedzieć mi, które ćwiczenia lubiłaś. Ustalimy, od czego chcesz zacząć teraz i które dni w tygodniu możesz przeznaczyć na siłownię."
+        "Powrót do aktywności po przerwie",
+        "Jeśli wracasz do treningów po dłuższej nieobecności, analizujemy Twoje wcześniejsze doświadczenia oraz aktualne możliwości organizmu, aby bezpiecznie odbudować sprawność i siłę."
       ]
     ],
     "related": [
@@ -117,19 +117,19 @@ export const guides: Guide[] = [
     "title": "Cennik treningów personalnych w Zamościu",
     "label": "Cennik",
     "description": "Trening personalny w Zamościu kosztuje 150 zł za 60 minut. W pakiecie lub przy stałej współpracy 120 zł za spotkanie. Online 349 zł miesięcznie.",
-    "lead": "Pojedynczy trening i spotkanie w pakiecie trwają po 60 minut. Przy stałej współpracy lub w pakiecie oszczędzasz 30 zł na każdym treningu.",
+    "lead": "Zarówno pojedyncza konsultacja, jak i treningi w pakiecie trwają 60 minut. Przy stałej współpracy lub zakupie pakietu koszt jednej jednostki jest niższy o 30 zł.",
     "blocks": [
       [
-        "Ile zapłacisz za miesiąc?",
-        "Przy czterech spotkaniach w ramach stałej współpracy koszt treningów wyniesie 480 zł, a przy ośmiu 960 zł. To przykładowe wyliczenia. Liczbę spotkań ustalamy wspólnie."
+        "Przykładowy koszt miesięczny",
+        "Przy jednym treningu w tygodniu (4 spotkania w miesiącu) koszt opieki trenerskiej wynosi 480 zł. Przy dwóch treningach w tygodniu (8 spotkań) – 960 zł. Częstotliwość spotkań ustalamy indywidualnie. Cena obejmuje usługę trenerską; wstęp do klubu FitLife wymaga posiadania własnego karnetu lub karty sportowej."
       ],
       [
-        "Opieka online",
-        "W cenie prowadzenia online otrzymujesz dostęp do BodyProject, plan treningowy, jadłospis i moją cotygodniową analizę raportu. Samodzielne korzystanie z aplikacji ma osobny cennik na BodyProject.app."
+        "Zakres prowadzenia online",
+        "W ramach opłaty miesięcznej (349 zł) otrzymujesz indywidualny plan treningowy, plan żywieniowy w aplikacji BodyProject oraz moją cotygodniową analizę raportów. Samodzielny dostęp do aplikacji bez opieki trenerskiej rozliczany jest według osobnego cennika na stronie BodyProject.app."
       ],
       [
-        "Zanim zarezerwujesz",
-        "Przy pierwszym kontakcie ustalimy liczbę spotkań, terminy i sposób płatności. Przed zmianą lub odwołaniem treningu sprawdź aktualne zasady w regulaminie."
+        "Warunki organizacyjne",
+        "Przed rozpoczęciem współpracy ustalamy liczbę spotkań, stałe terminy oraz formę płatności. Zasady odwoływania i przekładania treningów określa regulamin."
       ]
     ],
     "related": [
@@ -155,22 +155,22 @@ export const guides: Guide[] = [
   },
   {
     "slug": "prowadzenie-online",
-    "title": "Prowadzenie online z Kacprem",
+    "title": "Prowadzenie online",
     "label": "Prowadzenie online",
     "description": "Indywidualny plan treningowy, jadłospis w BodyProject i cotygodniowy kontakt z Kacprem Chołodowskim. Sprawdź, jak wygląda prowadzenie online.",
-    "lead": "Trenujesz w domu albo na swojej siłowni. Ja układam plan i co tydzień sprawdzam Twój raport. Wszystko, czego potrzebujemy do współpracy, znajdziesz w BodyProject.",
+    "lead": "Trenujesz w domu lub na wybranej siłowni według mojego planu, a co tydzień poddajemy analizie Twoje raporty. Cały proces współpracy prowadzony jest w aplikacji BodyProject.",
     "blocks": [
       [
-        "Od czego zaczynamy?",
-        "W ankiecie podajesz cel, dostępny sprzęt i czas na trening. Jeśli masz w domu tylko hantle, napisz mi, ile ważą i czy możesz regulować obciążenie. Dzięki temu dobiorę ćwiczenia, które rzeczywiście wykonasz."
+        "Rozpoczęcie współpracy",
+        "Na wstępie wypełniasz szczegółową ankietę dotyczącą celu, dyspozycyjności oraz dostępnego sprzętu. Jeśli trenujesz w domu i dysponujesz wyłącznie hantlami, określasz ich wagę oraz możliwość regulacji – na tej podstawie dobieram odpowiednie warianty ćwiczeń."
       ],
       [
-        "Jak wygląda zwykły dzień?",
-        "W aplikacji sprawdzasz jadłospis, wymieniasz posiłki i korzystasz z listy zakupów. Przed kolejną serią możesz podejrzeć wynik z poprzedniego treningu. Po ćwiczeniu zapisujesz obciążenie i powtórzenia."
+        "Przebieg tygodnia treningowego",
+        "W aplikacji masz dostęp do planu żywieniowego z funkcją wymiany posiłków oraz automatycznej listy zakupów. Przed każdą serią możesz sprawdzić swoje wyniki z poprzedniej jednostki, a po jej zakończeniu zapisujesz aktualny ciężar i liczbę powtórzeń."
       ],
       [
-        "Co robię po otrzymaniu raportu?",
-        "Porównuję Twoje pomiary, wyniki na treningach i to, jak udało Ci się zrealizować plan. W odpowiedzi wyjaśniam, co zostawiamy i dlaczego warto coś zmienić. Jeśli coś jest niejasne, piszesz do mnie w aplikacji."
+        "Analiza cotygodniowych raportów",
+        "Raz w tygodniu weryfikuję Twoje pomiary antropometryczne, zdjęcia sylwetki, progres siłowy oraz stopień realizacji planu. W odpowiedzi otrzymujesz podsumowanie oraz ewentualne korekty treningu i podaży kalorycznej. W razie pytań pozostajemy w stałym kontakcie przez aplikację."
       ]
     ],
     "related": [
@@ -185,19 +185,19 @@ export const guides: Guide[] = [
     "title": "Kacper Chołodowski",
     "label": "O mnie",
     "description": "Poznaj Kacpra Chołodowskiego, trenera z FitLife w Zamościu, zawodnika Classic Physique i twórcę aplikacji BodyProject.",
-    "lead": "Trenuję siłowo od 9 lat. Startuję w kategorii Classic Physique, a na co dzień prowadzę podopiecznych w FitLife w Zamościu i online.",
+    "lead": "Posiadam 9-letnie doświadczenie treningowe oraz doświadczenie startowe w zawodach sylwetkowych w kategorii Classic Physique. Na co dzień prowadzę treningi personalne w klubie FitLife w Zamościu oraz współpracuję z podopiecznymi online.",
     "blocks": [
       [
-        "Co zabieram ze sceny na siłownię?",
-        "Przygotowania do zawodów nauczyły mnie cierpliwości. Wiem, jak łatwo ocenić kilka tygodni pracy po jednym słabszym treningu. Dlatego zanim wprowadzę zmianę, zaglądam do wcześniejszych zapisów."
+        "Doświadczenie startowe w pracy z podopiecznymi",
+        "Przygotowania do zawodów nauczyły mnie konsekwencji oraz analitycznego podejścia do oceny postępów. Pojedyncze wahanie masy ciała czy słabsza dyspozycja dnia nie są podstawą do pochopnych zmian. Każda decyzja dotycząca modyfikacji planu wynika z analizy wyników z dłuższego okresu."
       ],
       [
-        "Co chcę Ci przekazać?",
-        "Zależy mi, żeby po wspólnych treningach było Ci łatwiej ćwiczyć samodzielnie. Tłumaczę, dlaczego wybieramy dane ćwiczenie, po czym poznać dobrze dobrany ciężar i kiedy warto go zwiększyć."
+        "Edukacja i samodzielność podopiecznego",
+        "Moim celem jest przekazanie Ci wiedzy, która pozwoli na świadomy i samodzielny trening. Wyjaśniam celowość poszczególnych ćwiczeń, zasady doboru obciążenia oraz kryteria jego zwiększania."
       ],
       [
-        "Po co stworzyłem BodyProject?",
-        "Chciałem, żeby podopieczni mogli otworzyć telefon przy maszynie i od razu sprawdzić wynik z poprzedniego tygodnia. Dziś w tej samej aplikacji znajdą też jadłospis i pomiary."
+        "Aplikacja BodyProject",
+        "Stworzyłem BodyProject, aby uporządkować proces treningowy i żywieniowy moich podopiecznych. W jednym narzędziu znajdują się plan treningowy z historią wyników, jadłospis oraz dziennik pomiarów."
       ]
     ],
     "related": [

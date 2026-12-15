@@ -48,7 +48,7 @@ export default function Guide({ index }: { index: number }) {
       {g.blocks.length > 0 && <div className="bg-bone py-14 text-ink sm:py-20">
         <div className="container-x"><div className="mx-auto max-w-3xl">
           {g.slug==="cennik" && <dl className="mb-12 divide-y divide-sage/25 rounded-lg bg-graphite px-6 text-bone">{plans.map(p=>
-            <div className="flex flex-wrap items-baseline justify-between gap-3 py-5" key={p.id}><dt className="font-semibold">{p.id==="pakiet"?"Pakiet lub stała współpraca":p.title}</dt><dd><strong className="text-2xl text-sage">{p.price}</strong> {p.priceUnit}</dd></div>)}</dl>}
+            <div className="flex flex-wrap items-baseline justify-between gap-3 py-5" key={p.id}><dt className="font-semibold">{p.id === "personalne" ? "Pojedynczy trening personalny" : p.id === "pakiet" ? "Pakiet lub stała współpraca" : p.title}</dt><dd><strong className="text-2xl text-sage">{p.price}</strong> {p.id === "online" ? p.priceUnit : "/ 60 min"}</dd></div>)}</dl>}
           {g.blocks.map(([heading,body])=><section key={heading} className="mb-10">
             <h2 className="h-section !text-[clamp(1.9rem,4vw,2.7rem)]">{heading}</h2>
             <p className="mt-3 text-lg leading-[1.75]">{body}</p>
