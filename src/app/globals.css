@@ -224,3 +224,32 @@ nav a:not([aria-label]) { font-weight: 600; font-size: .94rem; }
   .btn { gap: .875rem; padding: .8rem 1rem; }
   .btn svg { flex-shrink: 0; }
 }
+
+/* Hero: tekst jest widoczny od pierwszego renderowania. */
+@keyframes kc-enter {
+  from { transform: translateY(12%); }
+  to { transform: translateY(0); }
+}
+@keyframes kc-cue {
+  0%, 100% { transform: translateY(-2px); }
+  50% { transform: translateY(3px); }
+}
+@keyframes kc-drift {
+  from { transform: translateY(0); }
+  to { transform: translateY(7%); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .kc-word { animation: kc-enter .48s cubic-bezier(.22,1,.36,1) backwards; }
+  #hero-title > span + span .kc-word { animation-delay: .055s; }
+  .kc-cue { animation: kc-cue 2s ease-in-out infinite; }
+  @supports (animation-timeline: view()) {
+    @media (min-width: 1024px) and (pointer: fine) {
+      .kc-hero { view-timeline-name: --kc-hero; }
+      .kc-portrait {
+        animation: kc-drift linear both;
+        animation-timeline: --kc-hero;
+        animation-range: exit 0% exit 100%;
+      }
+    }
+  }
+}

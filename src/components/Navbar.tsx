@@ -54,9 +54,9 @@ export default function Navbar() {
   return (
     <>
     <header
-      className={`fixed inset-x-0 top-0 z-50 transition-[background-color,backdrop-filter,border-color,transform] duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] ${
+      className={`fixed inset-x-0 top-0 z-50 transition-[background-color,border-color,transform] duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] ${
         scrolled || open
-          ? "border-b border-bone/[0.08] bg-ink/85 backdrop-blur-xl backdrop-saturate-150"
+          ? "border-b border-bone/[0.08] bg-ink/95"
           : "border-b border-transparent bg-transparent"
       } ${hidden && !open ? "-translate-y-full" : "translate-y-0"}`}
     >
