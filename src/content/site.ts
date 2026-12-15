@@ -115,7 +115,7 @@ export const goals = [
 export const about = {
   label: "O mnie",
   name: ["Cześć,", "jestem Kacper."],
-  lead: "Posiadam 9 lat doświadczenia oraz startuję w zawodach sylwetkowych w kategorii **Classic Physique**. Na co dzień prowadzę treningi personalne w klubie **FitLife w Zamościu** oraz współpracuję z podopiecznymi online.",
+  lead: "Posiadam 9-letnie doświadczenie oraz startuję w zawodach sylwetkowych w kategorii **Classic Physique**. Na co dzień prowadzę treningi personalne w klubie **FitLife w Zamościu** oraz współpracuję z podopiecznymi online.",
   caption: "European Festival of Bodybuilding / IFBB Pro League",
   paragraphs: [
     "Przygotowania startowe nauczyły mnie cierpliwości – wiem, że formy nie ocenia się po jednym słabszym dniu czy skoku wagi. Dlatego zanim rozpiszę plan, pytam o Twoją pracę, czas, ulubione jedzenie i dotychczasowe przeszkody, a postępy oceniam całościowo: po obwodach, sile i samopoczuciu.",
