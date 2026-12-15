@@ -4,6 +4,9 @@ import { site } from "@/content/site";
 
 export const metadata: Metadata = {
   title: "Regulamin",
+  description: "Zasady współpracy z Kacprem Chołodowskim, rezerwacji treningów personalnych, zmiany terminów, odwoływania spotkań i rozliczeń.",
+  openGraph: { title: "Regulamin | Kacper Chołodowski", description: "Zasady współpracy z Kacprem Chołodowskim, rezerwacji treningów personalnych, zmiany terminów, odwoływania spotkań i rozliczeń.", url: "/regulamin/", locale: "pl_PL", type: "website" },
+  twitter: { card: "summary", title: "Regulamin | Kacper Chołodowski", description: "Zasady współpracy z Kacprem Chołodowskim, rezerwacji treningów personalnych, zmiany terminów, odwoływania spotkań i rozliczeń." },
   alternates: { canonical: "/regulamin/" },
 };
 

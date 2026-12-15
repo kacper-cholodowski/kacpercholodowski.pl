@@ -25,16 +25,16 @@ export default function Hero() {
     >
       {/* Zdjęcie – odsłaniane od prawej, z paralaksą i lekko wygaszonym kolorem */}
       <motion.div
-        initial={{ clipPath: "inset(0 0 0 100%)" }}
+        initial={false}
         animate={{ clipPath: "inset(0 0 0 0%)" }}
         transition={{ duration: 1.5, delay: 0.1, ease }}
         className="absolute inset-0 -z-10 lg:left-auto lg:w-[58%]"
       >
         <motion.div style={{ y: imgY, scale: imgScale }} className="h-full w-full">
           <motion.div
-            initial={{ scale: 1.18 }}
+            initial={{ scale: 1.035 }}
             animate={{ scale: 1 }}
-            transition={{ duration: 2.2, delay: 0.1, ease }}
+            transition={{ duration: 0.65, ease }}
             className="h-full w-full"
           >
             <Photo
@@ -54,7 +54,7 @@ export default function Hero() {
 
       <motion.div style={{ y: textY, opacity: fade }} className="container-x flex flex-1 flex-col justify-end pb-32 pt-32 lg:justify-center lg:pb-28 lg:pt-44">
         <motion.p
-          initial={{ opacity: 0, y: 12 }}
+          initial={false}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.35, ease }}
           className="eyebrow flex flex-wrap items-center gap-x-3 gap-y-1 !text-[0.62rem] text-sage"
@@ -76,9 +76,9 @@ export default function Hero() {
             <span key={word} className="block overflow-hidden pb-[0.04em]">
               <motion.span
                 className="block text-[clamp(2.9rem,15.5vw,5.6rem)] sm:text-[clamp(5rem,12vw,6.6rem)] lg:text-[clamp(5.5rem,8.8vw,8.5rem)]"
-                initial={{ y: "110%", rotate: 3 }}
+                initial={{ y: "6%", rotate: 0 }}
                 animate={{ y: "0%", rotate: 0 }}
-                transition={{ duration: 1.15, delay: 0.45 + i * 0.13, ease }}
+                transition={{ duration: 0.38, delay: i * 0.04, ease }}
               >
                 {word}
               </motion.span>
@@ -87,7 +87,7 @@ export default function Hero() {
         </h1>
 
         <motion.div
-          initial={{ opacity: 0, y: 18 }}
+          initial={false}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.9, delay: 0.85, ease }}
           className="max-w-[29rem]"
@@ -110,7 +110,7 @@ export default function Hero() {
       <motion.div
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
-        transition={{ delay: 1.4, duration: 1 }}
+        transition={{ delay: 0.15, duration: 0.4 }}
         className="container-x absolute inset-x-0 bottom-6 hidden items-center justify-between sm:flex"
       >
         <a href="#dla-kogo" className="group flex items-center gap-4 text-bone/70 transition-colors hover:text-sage">

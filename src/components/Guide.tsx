@@ -7,7 +7,13 @@ import Gallery from "./Gallery";
 
 export function guideMetadata(i: number): Metadata {
   const g = guides[i];
-  const title = g.title.includes(site.name) ? g.title + " – trener personalny" : g.title + " | " + site.name;
+  const titles: Record<string, string> = {
+    "trener-personalny-zamosc": "FitLife Zamość – dojazd i zapisy na trening",
+    "prowadzenie-online": "Prowadzenie online – trening i żywienie",
+    "o-mnie": "O mnie – trener personalny w Zamościu",
+    "blog": "Poradnik treningowy – trening siłowy i technika",
+  };
+  const title = (titles[g.slug] ?? g.title) + " | " + site.name;
   const url = site.url + "/" + g.slug + "/";
   const picture = site.url + images[g.image].src;
   return { title: { absolute: title }, description: g.description, alternates: { canonical: url },
@@ -22,8 +28,8 @@ export default function Guide({ index }: { index: number }) {
   const trail = [{ name: site.name, item: site.url + "/" }, ...(article ? [{ name: "Poradnik", item: site.url + "/blog/" }] : []), { name: g.title, item: url }];
   const schema = { "@context": "https://schema.org", "@graph": [
     { "@type": "BreadcrumbList", itemListElement: trail.map((e,i) => ({ "@type":"ListItem", position:i+1, ...e })) },
-    { "@type": article ? "BlogPosting" : "WebPage", url, name:g.title, description:g.description, inLanguage:"pl-PL", image:site.url+photo.src,
-      ...(article ? { headline:g.title, datePublished:"2026-12-14", author:{"@type":"Person", name:site.name, url:site.url+"/o-mnie/"} } : {}) }
+    { "@type": article ? "BlogPosting" : "WebPage", "@id":url+"#page", isPartOf:{"@id":site.url+"/#website"}, url, name:g.title, description:g.description, inLanguage:"pl-PL", image:site.url+photo.src,
+      ...(article ? { headline:g.title, datePublished:"2026-12-14", author:{"@type":"Person", "@id":site.url+"/#kacper", name:site.name, url:site.url+"/o-mnie/"} } : {}) }
   ] };
   return <main id="main" className="bg-ink text-bone">
     <script type="application/ld+json" dangerouslySetInnerHTML={{__html: JSON.stringify(schema).replace(/</g,"\\u003c")}} />

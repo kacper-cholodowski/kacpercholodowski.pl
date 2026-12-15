@@ -15,9 +15,9 @@ export const site = {
   name: "Kacper Chołodowski",
   shortName: "KC",
   url: (process.env.NEXT_PUBLIC_SITE_URL || "https://kacpercholodowski.pl").replace(/\/$/, ""),
-  title: "Trener personalny Zamość – Kacper Chołodowski | Online",
+  title: "Trener personalny w Zamościu | Kacper Chołodowski",
   description:
-    "Kacper Chołodowski – trener personalny w Zamościu. FitLife, Revia Park. Trening 60 min za 150 zł, w pakiecie lub przy stałej współpracy 120 zł. Prowadzenie online.",
+    "Treningi personalne w FitLife w Zamościu i prowadzenie online. Sprawdź efekty podopiecznych, porównaj ceny i umów pierwszy trening z Kacprem Chołodowskim.",
   ogImage: "/og.jpg",
 
   city: "Zamość",
@@ -100,7 +100,7 @@ export const goals = [
   ],
   [
     "Budowa sylwetki i siły",
-    "Trenujesz od miesięcy, ale w lustrze niewiele się zmienia? Sprawdzimy Twoją technikę i dobór ćwiczeń, a w aplikacji dopniemy kalorie oraz makroskładniki. Wszystkie ciężary i postępy zapisujesz w telefonie, dzięki czemu dokładnie widzisz, czy idziesz do przodu."
+    "Przeanalizujemy technikę, dobór ćwiczeń i obciążenia. W aplikacji BodyProject ustalimy kaloryczność jadłospisu i proporcje makroskładników. Zapisane ciężary i liczba powtórzeń pozwolą nam ocenić postępy."
   ],
   [
     "Pierwsze kroki na siłowni",
@@ -312,7 +312,7 @@ export const plans: Plan[] = [
     number: "03",
     title: "Prowadzenie online",
     subtitle: "W aplikacji BodyProject",
-    tagline: ["Trenujesz na swojej siłowni lub w domu, a ja prowadzę Cię krok po kroku.", "Żadnych gotowców z szuflady – pełna kontrola w aplikacji."],
+    tagline: ["Trenujesz na swojej siłowni lub w domu, a ja prowadzę Cię krok po kroku.", "W aplikacji BodyProject znajdziesz plan dopasowany do Twojego celu i dostępnego sprzętu."],
     icon: "devices",
     vertical: "Z całej Polski",
     features: [
@@ -335,7 +335,7 @@ export const steps = [
   {
     "number": "01",
     "title": "Napisz do mnie",
-    "text": "Daj znać, jaki masz cel i czy miałeś już styczność z treningiem. Możesz wypełnić formularz poniżej, zadzwonić albo napisać wiadomość na Instagramie."
+    "text": "Opisz swój cel i dotychczasowe doświadczenie treningowe. Skorzystaj z formularza, zadzwoń lub napisz na Instagramie."
   },
   {
     "number": "02",
@@ -350,7 +350,7 @@ export const steps = [
   {
     "number": "04",
     "title": "Kontrola efektów i korekty",
-    "text": "W trakcie współpracy na bieżąco monitorujemy Twoją siłę, obwody i samopoczucie. Gdy ciało adaptuje się do wysiłku, wprowadzamy zmiany, żeby progres nie stawał w miejscu."
+    "text": "W trakcie współpracy na bieżąco monitorujemy Twoją siłę, obwody i samopoczucie. Na tej podstawie dostosowujemy obciążenia, liczbę serii i częstotliwość treningów."
   }
 ];
 

@@ -87,7 +87,7 @@ export default function ContactForm() {
             <CheckCircle2 className="h-10 w-10 text-sage" strokeWidth={1.4} aria-hidden />
             <h3 className="mt-6 font-display text-2xl font-bold tracking-[-0.03em]">Dziękuję za wiadomość!</h3>
             <p className="mt-3 max-w-sm leading-relaxed text-bone/70">
-              Zapoznam się z Twoją wiadomością i odezwę się do Ciebie, żeby omówić szczegóły współpracy.
+              Skontaktuję się z Tobą, aby omówić cel treningowy i ustalić szczegóły współpracy.
             </p>
             <button type="button" onClick={() => setStatus("idle")} className="btn btn-ghost-light mt-8">
               Wyślij kolejną wiadomość

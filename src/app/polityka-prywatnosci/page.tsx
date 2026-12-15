@@ -4,6 +4,9 @@ import { site } from "@/content/site";
 
 export const metadata: Metadata = {
   title: "Polityka prywatności",
+  description: "Informacje o przetwarzaniu danych osobowych na stronie Kacpra Chołodowskiego, formularzu kontaktowym, plikach cookies i prawach użytkowników.",
+  openGraph: { title: "Polityka prywatności | Kacper Chołodowski", description: "Informacje o przetwarzaniu danych osobowych na stronie Kacpra Chołodowskiego, formularzu kontaktowym, plikach cookies i prawach użytkowników.", url: "/polityka-prywatnosci/", locale: "pl_PL", type: "website" },
+  twitter: { card: "summary", title: "Polityka prywatności | Kacper Chołodowski", description: "Informacje o przetwarzaniu danych osobowych na stronie Kacpra Chołodowskiego, formularzu kontaktowym, plikach cookies i prawach użytkowników." },
   alternates: { canonical: "/polityka-prywatnosci/" },
   robots: { index: true, follow: true },
 };

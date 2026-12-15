@@ -14,7 +14,7 @@ export default function Contact() {
           <SectionHeading id="contact-title" index="09" label="Kontakt" lines={["Chcesz ze mną", "trenować?"]} accentFrom={1} size="lg" />
           <Reveal delay={0.2}>
             <p className="mt-10 text-[1.1rem] leading-[1.6] text-bone/70">
-              Napisz, co chcesz osiągnąć i jak teraz trenujesz. Jeśli zastanawiasz się, którą formę współpracy wybrać, chętnie Ci doradzę. Możesz też zadzwonić lub napisać na Instagramie.
+              Opisz swój cel i podaj dogodne terminy. Jeśli zastanawiasz się nad wyborem między treningami w FitLife a prowadzeniem online, pomogę Ci dobrać formę współpracy.
             </p>
             {site.email && (
               <a href={`mailto:${site.email}`} className="text-link diag mt-8 !normal-case !tracking-normal !text-[0.95rem] !font-semibold text-sage">

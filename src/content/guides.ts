@@ -8,7 +8,7 @@ export const guides: Guide[] = [
     "slug": "trener-personalny-zamosc",
     "title": "Trener personalny w Zamościu",
     "label": "Gdzie trenujemy",
-    "description": "Treningi z Kacprem Chołodowskim w FitLife w Revia Park. Sprawdź adres, przygotowanie do spotkania i sposób umawiania pierwszego treningu.",
+    "description": "FitLife, Revia Park, ul. Lubelska 40 w Zamościu. Sprawdź dojazd do klubu, przygotowanie do pierwszego treningu i zasady rezerwacji kolejnych spotkań.",
     "lead": "Treningi stacjonarne prowadzę w klubie FitLife w Revia Park przy ul. Lubelskiej 40 w Zamościu. Termin pierwszego spotkania ustalamy bezpośrednio – wystarczy, że w wiadomości wskażesz dni oraz przedziały godzinowe, które najlepiej pasują do Twojego harmonogramu.",
     "blocks": [
       [
@@ -62,7 +62,7 @@ export const guides: Guide[] = [
     "slug": "odchudzanie-zamosc",
     "title": "Redukcja tkanki tłuszczowej w Zamościu",
     "label": "Redukcja",
-    "description": "Trening i odżywianie podczas redukcji. Zobacz, jak Kacper Chołodowski planuje tydzień, korzysta z BodyProject i ocenia postępy podopiecznych.",
+    "description": "Redukcja tkanki tłuszczowej w Zamościu. Zobacz, jak łączę trening siłowy i jadłospis w BodyProject z pracą zmianową i jak mierzymy efekty współpracy.",
     "lead": "Planowanie redukcji rozpoczynam od analizy Twojego trybu dnia. Ustalamy, o której godzinie spożywasz pierwszy posiłek, jak wygląda Twój grafik pracy oraz ile czasu możesz przeznaczyć na przygotowanie jedzenia. Skuteczny plan żywieniowy musi być dopasowany do Twoich realnych możliwości.",
     "blocks": [
       [

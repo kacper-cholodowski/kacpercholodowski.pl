@@ -10,8 +10,8 @@ import Footer from "@/components/Footer";
 import MobileCta from "@/components/MobileCta";
 
 const bebas = Bebas_Neue({ subsets: ["latin", "latin-ext"], weight: "400", variable: "--font-bebas", display: "swap" });
-const condensed = Barlow_Condensed({ subsets: ["latin", "latin-ext"], weight: ["600", "700"], variable: "--font-condensed", display: "swap" });
-const barlow = Barlow({ subsets: ["latin", "latin-ext"], weight: ["400", "500", "600", "700"], variable: "--font-barlow", display: "swap" });
+const condensed = Barlow_Condensed({ preload: false, subsets: ["latin", "latin-ext"], weight: ["600", "700"], variable: "--font-condensed", display: "swap" });
+const barlow = Barlow({ preload: false, subsets: ["latin", "latin-ext"], weight: ["400", "500", "600", "700"], variable: "--font-barlow", display: "swap" });
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
