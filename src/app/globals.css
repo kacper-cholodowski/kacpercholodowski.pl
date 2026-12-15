@@ -225,31 +225,42 @@ nav a:not([aria-label]) { font-weight: 600; font-size: .94rem; }
   .btn svg { flex-shrink: 0; }
 }
 
-/* Hero: tekst jest widoczny od pierwszego renderowania. */
+/* Hero: entrance and scroll transforms run on separate layers. */
 @keyframes kc-enter {
-  from { transform: translateY(12%); }
-  to { transform: translateY(0); }
+  from { transform: translate3d(0, 100%, 0); }
+  to { transform: translate3d(0, 0, 0); }
+}
+@keyframes kc-rise {
+  from { opacity: .18; transform: translate3d(0, 22px, 0); }
+  to { opacity: 1; transform: translate3d(0, 0, 0); }
+}
+@keyframes kc-focus {
+  from { transform: scale(1.09); }
+  to { transform: scale(1); }
 }
 @keyframes kc-cue {
-  0%, 100% { transform: translateY(-2px); }
-  50% { transform: translateY(3px); }
+  0%, 100% { transform: translateY(-4px); }
+  50% { transform: translateY(4px); }
 }
-@keyframes kc-drift {
-  from { transform: translateY(0); }
-  to { transform: translateY(7%); }
-}
+@keyframes kc-drift { from { transform: translateY(0); } to { transform: translateY(12%); } }
+@keyframes kc-lift { from { transform: translateY(0); } to { transform: translateY(-7%); } }
 @media (prefers-reduced-motion: no-preference) {
-  .kc-word { animation: kc-enter .48s cubic-bezier(.22,1,.36,1) backwards; }
-  #hero-title > span + span .kc-word { animation-delay: .055s; }
+  .kc-hero { --kc-ease: cubic-bezier(.2,.8,.25,1); }
+  .kc-portrait img { animation: kc-focus 1.65s var(--kc-ease) backwards; transform-origin: 50% 29%; }
+  .kc-copy > .eyebrow { animation: kc-rise .6s var(--kc-ease) backwards; }
+  .kc-word { animation: kc-enter .82s var(--kc-ease) .06s backwards; }
+  #hero-title > span + span .kc-word { animation-delay: .16s; }
+  .kc-details > * { animation: kc-rise .72s var(--kc-ease) .25s backwards; }
+  .kc-details > :nth-child(2) { animation-delay: .34s; }
+  .kc-details > :last-child { animation-delay: .43s; }
   .kc-cue { animation: kc-cue 2s ease-in-out infinite; }
-  @supports (animation-timeline: view()) {
-    @media (min-width: 1024px) and (pointer: fine) {
-      .kc-hero { view-timeline-name: --kc-hero; }
-      .kc-portrait {
-        animation: kc-drift linear both;
-        animation-timeline: --kc-hero;
-        animation-range: exit 0% exit 100%;
-      }
+  @supports (animation-timeline: view()) and (animation-range: exit-crossing 0% exit-crossing 100%) {
+    .kc-hero { view-timeline-name: --kc-hero; view-timeline-inset: 0; }
+    .kc-portrait, .kc-copy {
+      animation: kc-drift auto linear both;
+      animation-timeline: --kc-hero;
+      animation-range: exit-crossing 0% exit-crossing 100%;
     }
+    .kc-copy { animation-name: kc-lift; }
   }
 }
