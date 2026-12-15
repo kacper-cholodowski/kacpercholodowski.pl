@@ -185,7 +185,7 @@ export const guides: Guide[] = [
     "title": "Kacper Chołodowski",
     "label": "O mnie",
     "description": "Poznaj Kacpra Chołodowskiego, trenera z FitLife w Zamościu, zawodnika Classic Physique i twórcę aplikacji BodyProject.",
-    "lead": "Posiadam 9-letnie doświadczenie treningowe oraz doświadczenie startowe w zawodach sylwetkowych w kategorii Classic Physique. Na co dzień prowadzę treningi personalne w klubie FitLife w Zamościu oraz współpracuję z podopiecznymi online.",
+    "lead": "Posiadam 9-letnie doświadczenie, jestem czynnym zawodnikiem w kategorii Classic Physique. Na co dzień prowadzę treningi personalne w klubie FitLife w Zamościu oraz współpracuję z podopiecznymi online.",
     "blocks": [
       [
         "Doświadczenie startowe w pracy z podopiecznymi",
