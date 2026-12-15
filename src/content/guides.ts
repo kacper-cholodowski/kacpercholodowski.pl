@@ -9,19 +9,19 @@ export const guides: Guide[] = [
     "title": "Trener personalny w Zamościu",
     "label": "Gdzie trenujemy",
     "description": "Treningi z Kacprem Chołodowskim w FitLife w Revia Park. Sprawdź adres, przygotowanie do spotkania i sposób umawiania pierwszego treningu.",
-    "lead": "Spotykamy się w FitLife w Revia Park przy ul. Lubelskiej 40 w Zamościu. O pierwszym terminie porozmawiajmy bezpośrednio. Wystarczy, że podasz mi dwa dni i godziny, które Ci odpowiadają.",
+    "lead": "Treningi stacjonarne prowadzę w klubie FitLife w Revia Park przy ul. Lubelskiej 40 w Zamościu. Termin pierwszego spotkania ustalamy bezpośrednio – wystarczy, że w wiadomości wskażesz dni oraz przedziały godzinowe, które najlepiej pasują do Twojego harmonogramu.",
     "blocks": [
       [
         "Pierwsza wizyta w FitLife",
-        "Jeśli nigdy wcześniej nie było Ci po drodze na siłownię, powiedz mi o tym przy zapisie. Ustalimy, gdzie się spotkamy. Na miejscu pokażę Ci, gdzie są potrzebne nam maszyny i jak je ustawić. Weź strój sportowy, obuwie na zmianę i wodę."
+        "Jeżeli nie miałeś wcześniej styczności z siłownią, poinformuj mnie o tym przy zapisie. Na trening należy zabrać strój sportowy, obuwie na zmianę oraz wodę."
       ],
       [
-        "Jak wybrać godzinę?",
-        "Sprawdź, kiedy możesz spokojnie przeznaczyć godzinę na ćwiczenia. Do tego dolicz czas na dojazd i przebranie się. Jeśli pracujesz na zmiany, wyślij mi przykładowy grafik. Sprawdzę, które godziny mamy wspólne."
+        "Jak zaplanować dogodną godzinę?",
+        "Wybierz porę dnia, w której możesz przeznaczyć pełną godzinę na jednostkę treningową, doliczając około 15–20 minut na dojazd i przygotowanie w szatni. W przypadku pracy zmianowej prześlij swój przykładowy grafik – dopasujemy terminy do Twojej dyspozycyjności."
       ],
       [
-        "Masz już termin?",
-        "Na kolejne spotkania zapisz się w kalendarzu dla podopiecznych. Jeśli interesuje Cię pojedyncza konsultacja techniki, przy pierwszym kontakcie podaj też nazwy ćwiczeń, które chcesz omówić."
+        "Rezerwacja kolejnych spotkań",
+        "Na następne jednostki treningowe zapisujesz się samodzielnie za pośrednictwem kalendarza online dla podopiecznych. Jeżeli umawiasz się na pojedynczą konsultację techniczną, podaj w pierwszej wiadomości nazwy konkretnych ćwiczeń, które chcesz poddać analizie."
       ]
     ],
     "related": [
