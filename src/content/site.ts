@@ -89,8 +89,8 @@ export const images = {
 export const hero = {
   eyebrow: ["Trener personalny", "Zamość"],
   caption: "FitLife · Revia Park, Zamość",
-  subtitle: "Skuteczna redukcja masy ciała, budowa sylwetki oraz ustrukturyzowany plan treningowy bez działania na wyczucie.",
-  text: "Prowadzę treningi personalne w Zamościu (FitLife, Revia Park) oraz współpracę online. Jeżeli rozpoczynasz przygodę z siłownią – nauczę Cię poprawnej techniki od podstaw. Jeżeli trenujesz od dłuższego czasu, lecz Twoje postępy uległy zatrzymaniu – przeanalizujemy dotychczasowy plan oraz żywienie, aby wyeliminować błędy blokujące progres.",
+  subtitle: "Redukcja tkanki tłuszczowej, budowa sylwetki oraz przemyślany plan treningowy oparty na konkretnych założeniach.",
+  text: "Prowadzę treningi personalne w Zamościu. Jeśli dopiero zaczynasz, nauczę Cię poprawnej techniki. Jeśli trenujesz już od dłuższego czasu, ale brakuje efektów – przeanalizujemy Twój dotychczasowy plan oraz żywienie i wprowadzimy zmiany, które przywrócą progres.",
 };
 
 export const goals = [
