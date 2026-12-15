@@ -212,7 +212,7 @@ export const guides: Guide[] = [
     "title": "Poradnik treningowy",
     "label": "Poradnik",
     "description": "Kacper Chołodowski odpowiada na pytania o pierwszy trening w Zamościu, współpracę z trenerem i samodzielne ćwiczenia.",
-    "lead": "Zebrałem tu pytania, które warto sobie zadać przed pierwszą wizytą na siłowni albo zmianą sposobu trenowania.",
+    "lead": "Zebrałem tutaj odpowiedzi na najczęstsze pytania osób przygotowujących się do pierwszego treningu personalnego lub planujących zmianę dotychczasowego systemu pracy na siłowni.",
     "blocks": [],
     "related": [
       9,
@@ -225,28 +225,28 @@ export const guides: Guide[] = [
     "slug": "blog/pierwszy-trening-personalny",
     "title": "Jak wygląda pierwszy trening personalny?",
     "label": "Pierwszy trening",
-    "description": "Co zabrać do FitLife w Zamościu, o czym powiedzieć trenerowi i co zapisać po pierwszej godzinie na siłowni.",
-    "lead": "„Czy przed spotkaniem muszę już umieć ćwiczyć?” Możesz przyjść na pierwszy trening bez znajomości nazw ćwiczeń. Przyda mi się za to informacja, kiedy masz czas i czego chcesz się nauczyć.",
+    "description": "Co zabrać do klubu FitLife w Zamościu, jakie informacje przekazać trenerowi przed rozpoczęciem współpracy oraz co warto zanotować po pierwszej jednostce treningowej.",
+    "lead": "„Czy przed pierwszym spotkaniem muszę posiadać podstawową wiedzę treningową?” Nie ma takiej potrzeby. Możesz rozpocząć współpracę bez znajomości nazw ćwiczeń czy obsługi maszyn. Na start potrzebuję jedynie informacji o Twojej dyspozycyjności czasowej oraz celu, jaki chcesz osiągnąć.",
     "blocks": [
       [
-        "Przed wyjściem z domu",
-        "Przygotuj wygodny strój, buty na zmianę i wodę. Jeśli masz już plan, zrób mu zdjęcie. Możesz też zapisać w telefonie jedno pytanie, na którym szczególnie Ci zależy. Na przykład jak ustawić suwnicę, żeby następnym razem skorzystać z niej bez pomocy."
+        "Przygotowanie do wizyty",
+        "Zabierz ze sobą wygodny strój sportowy, czyste obuwie na zmianę oraz wodę. Jeżeli korzystasz obecnie z planu treningowego, warto mieć go zapisanego w telefonie. Możesz również przygotować jedno konkretne zagadnienie techniczne, które chcesz omówić w pierwszej kolejności – na przykład prawidłowe ustawienie suwnicy lub tor ruchu w wyciskaniu."
       ],
       [
-        "Pierwsze minuty w FitLife",
-        "Rozmawiamy o tym, co robisz w ciągu dnia, czy masz za sobą jakieś treningi i ile czasu możesz przeznaczyć na kolejne. Powiedz mi też o ograniczeniach, które powinniśmy uwzględnić. Jeśli pracujesz na zmiany, możemy porównać dwa różne tygodnie Twojego grafiku."
+        "Wywiad wstępny w FitLife",
+        "Spotkanie rozpoczynamy od krótkiej rozmowy dotyczącej Twojego trybu dnia, dotychczasowej aktywności fizycznej oraz ewentualnych przebytych urazów. Na tej podstawie określamy bezpieczny punkt wyjścia. Jeżeli pracujesz w systemie zmianowym, analizujemy Twój grafik, aby zaplanować realną częstotliwość treningów."
       ],
       [
-        "Czego uczymy się przy maszynie?",
-        "Weźmy wiosłowanie na maszynie. Najpierw pokażę Ci regulację siedziska i ustawienie uchwytów. Potem wykonasz próbę z lekkim obciążeniem. Sprawdzimy, jak wygląda ruch w kolejnych powtórzeniach. Na koniec poproszę Cię o samodzielne ustawienie stanowiska. To często moment, w którym pojawiają się najlepsze pytania."
+        "Praca przy stanowisku treningowym",
+        "Na przykładzie konkretnego ćwiczenia, takiego jak wiosłowanie na maszynie, omawiamy prawidłową regulację siedziska oraz ustawienie uchwytów. Następnie wykonujesz serię próbną z niewielkim obciążeniem, podczas której weryfikuję tor ruchu i pracę stawów. Na zakończenie samodzielnie konfigurujesz stanowisko, aby utrwalić zdobyte wskazówki."
       ],
       [
-        "Co zapisać po treningu?",
-        "Zanotuj nazwę ćwiczenia, ustawienie maszyny, ciężar i liczbę powtórzeń. Dodaj jedno zdanie o tym, co pomogło Ci wykonać ruch. Po tygodniu taka wskazówka bywa równie przydatna jak sama liczba kilogramów."
+        "Dokumentacja po treningu",
+        "Po zakończonej jednostce warto zapisać nazwę ćwiczenia, ustawienia maszyny, zastosowane obciążenie oraz liczbę powtórzeń, dodając krótką uwagę techniczną. Tego typu notatki pozwalają zachować ciągłość progresji w kolejnych tygodniach."
       ],
       [
-        "Jak umówić spotkanie?",
-        "Pierwszy trening w FitLife w Zamościu trwa godzinę i kosztuje 150 zł. W wiadomości wystarczą dwa pasujące Ci terminy i krótka informacja o tym, co chcesz przećwiczyć."
+        "Rezerwacja terminu",
+        "Pierwszy trening personalny w FitLife w Zamościu trwa 60 minut i kosztuje 150 zł. W celu umówienia spotkania wystarczy przesłać dwa dogodne terminy oraz krótki opis swojego celu."
       ]
     ],
     "related": [
@@ -260,28 +260,28 @@ export const guides: Guide[] = [
     "slug": "blog/trener-czy-samodzielnie",
     "title": "Trening z trenerem czy samodzielnie?",
     "label": "Jak wybrać współpracę",
-    "description": "Jedno spotkanie, stałe treningi w Zamościu czy prowadzenie online? Porównaj trzy sytuacje i koszty przed podjęciem decyzji.",
-    "lead": "Wybierając formę współpracy, zacznij od jednego pytania. W którym momencie najczęściej potrzebujesz pomocy? Inaczej pracuję z osobą, która chce sprawdzić jedno ćwiczenie, a inaczej z kimś, kto co tydzień układa trening od początku.",
+    "description": "Pojedyncza konsultacja, regularne treningi w Zamościu czy prowadzenie online? Porównanie trzech modeli współpracy oraz ich kosztów przed podjęciem decyzji.",
+    "lead": "Wybór odpowiedniej formy współpracy warto rozpocząć od określenia momentu, w którym potrzebujesz merytorycznego wsparcia. Innego zakresu pomocy wymaga osoba chcąca zweryfikować technikę jednego ćwiczenia, a innego ktoś, kto potrzebuje kompleksowego zaplanowania całego tygodnia treningowego i żywieniowego.",
     "blocks": [
       [
-        "Masz plan i wątpliwości przy jednym ćwiczeniu",
-        "Jeśli regularnie chodzisz na siłownię, zapisujesz wyniki i wiesz, co robić w kolejnych tygodniach, możliwe, że wystarczy jedno spotkanie. Przynieś swój plan. Powiedz, w którym momencie tracisz pewność ruchu. Podczas godziny pracy możemy przećwiczyć ten fragment i omówić, na co zwracać uwagę później."
+        "Posiadasz plan, ale masz wątpliwości techniczne",
+        "Jeżeli trenujesz regularnie, dokumentujesz swoje wyniki i potrafisz planować kolejne tygodnie, wystarczająca może okazać się pojedyncza konsultacja. Przynieś swój obecny plan i wskaż ćwiczenie, w którym brakuje Ci pewności ruchu. W trakcie 60-minutowego spotkania przeanalizujemy technikę, wprowadzimy korekty i sprawdzimy ich wpływ na pracę mięśni."
       ],
       [
-        "Potrzebujesz kogoś obok podczas serii",
-        "Kiedy uczysz się obsługi kilku maszyn, każda kolejna regulacja może być zagadką. Przy regularnych spotkaniach obserwuję, jak radzisz sobie z ustawieniem stanowiska, doborem obciążenia i techniką. Z czasem coraz więcej decyzji podejmujesz samodzielnie."
+        "Potrzebujesz nadzoru na sali treningowej",
+        "Podczas nauki obsługi wielu maszyn i wolnych ciężarów prawidłowa konfiguracja stanowiska oraz dobór obciążeń bywają wyzwaniem. W ramach regularnych spotkań 1:1 na bieżąco kontroluję technikę, rejestruję postępy i decyduję o zwiększeniu obciążenia, stopniowo przygotowując Cię do samodzielnej pracy."
       ],
       [
-        "Na sali radzisz sobie dobrze, ale brakuje Ci planu na tydzień",
-        "Jeżeli ćwiczysz na własnej siłowni i zależy Ci na regularnej informacji zwrotnej, rozważ prowadzenie online. Zapisujesz treningi i wysyłasz raport. Omawiamy, które ćwiczenia udało się wykonać, co wypadło z grafiku i jak zaplanować kolejny tydzień."
+        "Radzisz sobie na siłowni, ale brakuje Ci struktury i kontroli efektów",
+        "Jeśli wykonujesz treningi poprawnie technicznie, lecz potrzebujesz spójnego planu oraz regularnej analizy postępów, optymalnym rozwiązaniem jest prowadzenie online. Swoje treningi i pomiary rejestrujesz w aplikacji BodyProject, a na podstawie cotygodniowych raportów wspólnie korygujemy plan oraz podaż kaloryczną."
       ],
       [
-        "Porównaj koszty i zakres pomocy",
-        "Jedna konsultacja treningowa kosztuje 150 zł. Cztery spotkania przy stałej współpracy to 480 zł. Miesiąc prowadzenia online kosztuje 349 zł i obejmuje pracę nad treningiem i jadłospisem. Przy wyborze zdecyduj, czy najbardziej przyda Ci się pomoc na sali, czy omówienie całego tygodnia."
+        "Porównanie kosztów i zakresu opieki",
+        "Pojedyncza konsultacja treningowa kosztuje 150 zł. Pakiet czterech spotkań w ramach stałej współpracy to wydatek 480 zł (120 zł za jednostkę). Miesięczne prowadzenie online kosztuje 349 zł i obejmuje zarówno plan treningowy, jak i żywieniowy wraz z cotygodniową analizą raportów. Decyzja zależy od tego, czy potrzebujesz bezpośredniej korekty na sali, czy kompleksowego nadzoru nad całym procesem."
       ],
       [
-        "Kiedy zostać przy samodzielnym treningu?",
-        "Jeśli potrafisz ułożyć tydzień, znasz ćwiczenia i widzisz postępy, możesz dalej ćwiczyć samodzielnie. Wróć do tego pytania, gdy pojawi się konkretna trudność. Wtedy łatwiej ocenisz, za jaką pomoc warto zapłacić."
+        "Kiedy pozostać przy samodzielnym treningu?",
+        "Jeżeli potrafisz samodzielnie zaplanować mikrocykl treningowy, znasz poprawną technikę wykonywanych ćwiczeń i notujesz systematyczny progres, możesz z powodzeniem kontynuować pracę bez wsparcia trenera. Konsultacja będzie zasadna w momencie pojawienia się stagnacji lub nowych celów sylwetkowych."
       ]
     ],
     "related": [

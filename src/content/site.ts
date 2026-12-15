@@ -89,14 +89,14 @@ export const images = {
 export const hero = {
   eyebrow: ["Trener personalny", "Zamość"],
   caption: "FitLife · Revia Park, Zamość",
-  subtitle: "Pomogę Ci zrzucić zbędne kilogramy, zbudować mięśnie i ogarnąć trening bez zgadywania, co robić na sali.",
-  text: "Prowadzę treningi personalne w Zamościu i pracuję z podopiecznymi online. Jeśli dopiero zaczynasz – nauczę Cię poprawnej techniki od podstaw. Jeśli trenujesz już od jakiegoś czasu, ale efekty stanęły w miejscu – przeanalizujemy Twój obecny plan i poprawimy to, co blokuje progres.",
+  subtitle: "Skuteczna redukcja masy ciała, budowa sylwetki oraz ustrukturyzowany plan treningowy bez działania na wyczucie.",
+  text: "Prowadzę treningi personalne w Zamościu (FitLife, Revia Park) oraz współpracę online. Jeżeli rozpoczynasz przygodę z siłownią – nauczę Cię poprawnej techniki od podstaw. Jeżeli trenujesz od dłuższego czasu, lecz Twoje postępy uległy zatrzymaniu – przeanalizujemy dotychczasowy plan oraz żywienie, aby wyeliminować błędy blokujące progres.",
 };
 
 export const goals = [
   [
     "Redukcja tkanki tłuszczowej",
-    "Ułożymy trening oraz prosty system żywieniowy w mojej aplikacji BodyProject.app. Dostajesz konkretne przepisy, gotową listę zakupów i jasne wytyczne – chudniesz bez głodówek i codziennego zastanawiania się, co zjeść."
+    "Połączymy trening siłowy z przejrzystym planem żywieniowym w aplikacji BodyProject.app. Otrzymujesz konkretne przepisy, automatyczną listę zakupów oraz jasne wytyczne – redukujesz wagę bez restrykcyjnych głodówek i codziennego zastanawiania się nad wyborem posiłków."
   ],
   [
     "Budowa sylwetki i siły",
@@ -104,18 +104,18 @@ export const goals = [
   ],
   [
     "Pierwsze kroki na siłowni",
-    "Nie wiesz, za co się złapać po wejściu na salę? Przeprowadzę Cię przez wszystko od zera – od bezpiecznej techniki podstawowych ruchów, po proste nawyki żywieniowe. Uczysz się ćwiczyć pewnie i bez kontuzji."
+    "Nie wiesz, od czego rozpocząć trening na sali? Przeprowadzę Cię przez cały proces od podstaw – od regulacji sprzętu i bezpiecznej techniki bazowych ćwiczeń, po proste nawyki żywieniowe. Nauczysz się trenować świadomie oraz oceniać, kiedy należy zwiększyć obciążenie."
   ],
   [
     "Powrót po przerwie lub kontuzji",
-    "Wracasz po urazie, dłuższej przerwie albo dokucza Ci odcinek lędźwiowy? Dobierzemy ćwiczenia i obciążenia bezpieczne dla Twojego aktualnego stanu."
+    "Wracasz do aktywności po urazie, dłuższej przerwie lub zmagasz się z dolegliwościami odcinka lędźwiowego? Dobierzemy ćwiczenia i obciążenia bezpieczne dla Twojego aktualnego stanu zdrowia, stopniowo odbudowując sprawność."
   ]
 ];
 
 export const about = {
   label: "O mnie",
   name: ["Cześć,", "jestem Kacper."],
-  lead: "Mam za sobą 9 lat doświadczenia i starty w zawodach kulturystycznych w kategorii **Classic Physique**. Na co dzień prowadzę treningi personalne w **FitLife w Zamościu** oraz pracuję z podopiecznymi online.",
+  lead: "Posiadam 9 lat doświadczenia oraz startuję w zawodach sylwetkowych w kategorii **Classic Physique**. Na co dzień prowadzę treningi personalne w klubie **FitLife w Zamościu** oraz współpracuję z podopiecznymi online.",
   caption: "European Festival of Bodybuilding / IFBB Pro League",
   paragraphs: [
     "Przygotowania startowe nauczyły mnie cierpliwości – wiem, że formy nie ocenia się po jednym słabszym dniu czy skoku wagi. Dlatego zanim rozpiszę plan, pytam o Twoją pracę, czas, ulubione jedzenie i dotychczasowe przeszkody, a postępy oceniam całościowo: po obwodach, sile i samopoczuciu.",
