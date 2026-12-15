@@ -43,7 +43,7 @@ export default function Guide({ index }: { index: number }) {
       {g.slug === "metamorfozy" && <div className="container-x pb-16">
         <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">{transformations.filter(t=>t.published && t.name).map(t=>
           <figure key={t.name}><div className="flex gap-1">{[t.before,t.after].map(img=><div key={img.src} className="relative w-1/2" style={{aspectRatio:t.ratio}}><Image src={img.src} alt={img.alt} fill className="object-contain" sizes="(min-width:1024px) 16vw, 46vw"/></div>)}</div>
-            <figcaption className="mt-4"><h2 className="h-section !text-3xl">{t.name} · {t.result} {t.resultDetail}</h2><p className="mt-2 leading-relaxed text-muted">{t.description}</p></figcaption>
+            <figcaption className="mt-4"><h2 className="h-section !text-3xl">{t.name} / {t.result}{t.resultDetail && ` ${t.resultDetail}`}{t.duration && ` (${t.duration})`}</h2><p className="mt-2 leading-relaxed text-muted">{t.description}</p></figcaption>
           </figure>)}</div><Gallery /></div>}
       {g.blocks.length > 0 && <div className="bg-bone py-14 text-ink sm:py-20">
         <div className="container-x"><div className="mx-auto max-w-3xl">

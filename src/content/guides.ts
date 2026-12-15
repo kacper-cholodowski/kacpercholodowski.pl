@@ -144,7 +144,7 @@ export const guides: Guide[] = [
     "title": "Metamorfozy podopiecznych",
     "label": "Metamorfozy",
     "description": "Zdjęcia przed i po oraz wyniki podopiecznych Kacpra Chołodowskiego. Treningi w Zamościu i współpraca online.",
-    "lead": "Zobacz, jak zmieniały się sylwetki moich podopiecznych. Każda osoba zaczynała w innym miejscu. Podane wyniki dotyczą wyłącznie pokazanych osób.",
+    "lead": "Poniżej znajdują się rezultaty osób, z którymi współpracowałem. Każdy z podopiecznych rozpoczynał z innym poziomem wytrenowania, trybem pracy i celem sylwetkowym. Przedstawione efekty dotyczą wyłącznie zaprezentowanych osób i są wynikiem indywidualnej pracy.",
     "blocks": [],
     "related": [
       2,
