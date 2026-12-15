@@ -59,7 +59,7 @@ export default function About() {
                 <CountUp to={9} />
                 <span className="ml-1 text-[1.05rem] font-bold tracking-[-0.03em]">lat</span>
               </p>
-              <p className="mt-3 text-[0.72rem] leading-snug text-ink/70">treningu siłowego</p>
+              <p className="mt-3 text-[0.72rem] leading-snug text-ink/70">doświadczenia</p>
             </motion.div>
           </motion.div>
           <p className="eyebrow mt-5 max-w-[50%] !text-[0.54rem] leading-relaxed text-ink/45">{about.caption}</p>
