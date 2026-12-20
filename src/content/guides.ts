@@ -1,6 +1,8 @@
 export type Guide = {
   slug: string; title: string; label: string; description: string; lead: string;
   blocks: string[][]; related: number[]; image: "hero" | "contact" | "aboutMain" | "aboutSecond";
+  /** Data publikacji artykułu (RRRR-MM-DD) */
+  date?: string;
 };
 
 export const guides: Guide[] = [
@@ -290,5 +292,149 @@ export const guides: Guide[] = [
       4
     ],
     "image": "hero"
+  },
+{
+    "slug": "blog/jak-zaczac-chodzic-na-silownie",
+    "title": "Jak zacząć chodzić na siłownię od stycznia?",
+    "label": "Start na siłowni",
+    "description": "Noworoczne postanowienie i pierwsze wejście na siłownię w Zamościu. Jak zaplanować pierwsze tygodnie, żeby nie skończyć w lutym – praktyczne wskazówki trenera.",
+    "lead": "Styczeń to miesiąc, w którym na siłowniach w Zamościu pojawia się najwięcej nowych osób – i ten, po którym najwięcej z nich rezygnuje. Zwykle nie z braku chęci, tylko dlatego, że zaczynają za mocno, bez planu i z oczekiwaniem efektów po dwóch tygodniach. Poniżej opisuję, jak wejść w trening tak, żeby w marcu dalej Ci się chciało.",
+    "blocks": [
+      [
+        "Zacznij od kalendarza, nie od karnetu",
+        "Zanim kupisz karnet, wpisz do kalendarza konkretne dni i godziny treningów – tak samo jak wizytę u lekarza czy spotkanie w pracy. Na początek wystarczą dwa lub trzy stałe terminy w tygodniu. Jeśli pracujesz na zmiany, zaplanuj treningi tydzień do przodu, od razu po otrzymaniu grafiku."
+      ],
+      [
+        "Pierwsze dwa tygodnie: technika zamiast ciężaru",
+        "Na starcie Twoim celem nie jest zmęczenie się do upadku, tylko nauczenie się kilku podstawowych ruchów: przysiadu, zawiasu biodrowego, wyciskania, przyciągania i noszenia ciężaru. Wybierz obciążenie, z którym spokojnie zrobisz o 2–3 powtórzenia więcej, niż masz w planie. Zakwasy przez cały tydzień nie są miarą dobrego treningu."
+      ],
+      [
+        "Prosty plan na początek",
+        "Najlepiej sprawdza się trening całego ciała 2–3 razy w tygodniu: 5–6 ćwiczeń, po 2–3 serie każde. Taki układ jest krótki, łatwy do zapamiętania i pozwala ćwiczyć każdą partię kilka razy w tygodniu. Dzielenie treningu na „dzień klatki” i „dzień nóg” zostaw na później."
+      ],
+      [
+        "Notuj każdy trening",
+        "Zapisuj ćwiczenie, obciążenie i liczbę powtórzeń – w notatniku albo w aplikacji. Po miesiącu zobaczysz czarno na białym, że podnosisz więcej niż na początku, nawet jeśli w lustrze zmiany są jeszcze niewielkie. To właśnie te zapiski najbardziej motywują do dalszej pracy."
+      ],
+      [
+        "Kiedy warto skorzystać z trenera?",
+        "Jeśli nigdy nie ćwiczyłeś na siłowni, nie wiesz, jak ustawić maszyny, albo masz za sobą kontuzję, jeden lub kilka treningów personalnych na starcie oszczędzi Ci tygodni zgadywania. W FitLife w Revia Park pokażę Ci technikę podstawowych ćwiczeń i ułożę plan, który będziesz w stanie realizować samodzielnie."
+      ]
+    ],
+    "related": [
+      14,
+      12,
+      1
+    ],
+    "image": "hero",
+    "date": "2026-12-20"
+  },
+  {
+    "slug": "blog/ile-razy-w-tygodniu-trenowac",
+    "title": "Ile razy w tygodniu trenować, żeby widzieć efekty?",
+    "label": "Częstotliwość treningów",
+    "description": "Dwa, trzy czy pięć treningów tygodniowo? Ile razy w tygodniu ćwiczyć na siłowni, żeby schudnąć lub zbudować mięśnie – i dlaczego regularność wygrywa z intensywnością.",
+    "lead": "To jedno z pytań, które słyszę najczęściej przy pierwszej rozmowie. Krótka odpowiedź brzmi: tyle, ile jesteś w stanie utrzymać przez kolejne miesiące. Dłuższa zależy od Twojego celu, doświadczenia i tego, ile czasu realnie masz w tygodniu.",
+    "blocks": [
+      [
+        "Dla początkujących: 2–3 treningi",
+        "Jeśli dopiero zaczynasz, dwa lub trzy treningi całego ciała w tygodniu w zupełności wystarczą, żeby zobaczyć poprawę siły i sylwetki. Między treningami zostaw przynajmniej jeden dzień przerwy – mięśnie rosną i regenerują się właśnie wtedy, a nie w trakcie ćwiczeń."
+      ],
+      [
+        "Dla średniozaawansowanych: 3–4 treningi",
+        "Gdy technika jest już opanowana, a ciężary rosną, możesz przejść na 3–4 jednostki w tygodniu, np. w podziale na górę i dół ciała. Pozwala to wykonać więcej serii na daną partię mięśniową bez wydłużania pojedynczego treningu do dwóch godzin."
+      ],
+      [
+        "Redukcja a liczba treningów",
+        "Przy odchudzaniu o efekcie decyduje przede wszystkim sposób odżywiania, a trening siłowy pomaga zachować mięśnie i poprawia wygląd sylwetki. Do tego codzienna aktywność – spacery, schody zamiast windy, liczba kroków. Pięć ciężkich treningów przy chaotycznym jedzeniu da mniej niż trzy dobre treningi i uporządkowana dieta."
+      ],
+      [
+        "Lepiej mniej, ale regularnie",
+        "Trzy treningi w tygodniu przez pół roku dadzą Ci znacznie więcej niż sześć treningów przez trzy tygodnie i miesiąc przerwy. Jeśli masz gorszy tydzień, zrób chociaż jeden krótszy trening zamiast odpuszczać całkowicie – ciągłość jest ważniejsza niż idealny plan."
+      ],
+      [
+        "Jak dopasować plan do siebie?",
+        "Na pierwszym spotkaniu w FitLife w Zamościu ustalamy, ile dni w tygodniu realnie możesz poświęcić na trening, i do tego dobieram plan – a nie odwrotnie. Jeśli trenujesz poza Zamościem, ten sam proces prowadzę online w aplikacji BodyProject."
+      ]
+    ],
+    "related": [
+      11,
+      10,
+      6
+    ],
+    "image": "aboutMain",
+    "date": "2026-12-20"
+  },
+  {
+    "slug": "blog/powrot-do-formy-po-swietach",
+    "title": "Powrót do formy po świętach – od czego zacząć?",
+    "label": "Po świętach",
+    "description": "Kilka dni świątecznego jedzenia i przerwa od treningów. Jak bez głodówek i „detoksów” wrócić do formy po świętach – wskazówki trenera personalnego z Zamościa.",
+    "lead": "Po świętach waga często pokazuje 1–2 kg więcej, a trening idzie ciężej niż przed przerwą. To normalne i w dużej części jest to woda oraz zawartość przewodu pokarmowego, a nie tkanka tłuszczowa. Najgorsze, co możesz zrobić, to rzucić się na głodówkę i codzienne treningi. Oto spokojniejszy i skuteczniejszy plan.",
+    "blocks": [
+      [
+        "Nie panikuj na wadze",
+        "Wyższy wynik zaraz po świętach to głównie efekt większej ilości soli, węglowodanów i jedzenia w żołądku. Jeśli od razu wrócisz do normalnego jedzenia, większa część tej różnicy zniknie sama w ciągu kilku do kilkunastu dni. Waż się rano, po toalecie, i patrz na średnią z tygodnia, a nie na pojedynczy pomiar."
+      ],
+      [
+        "Wróć do zwykłego jedzenia, nie do diety-cud",
+        "Zamiast „detoksów” i soków wróć do regularnych posiłków z dobrym źródłem białka, warzywami i węglowodanami dopasowanymi do aktywności. Pij więcej wody i ogranicz słodycze, które zostały po świętach – najlepiej po prostu nie trzymaj ich na widoku."
+      ],
+      [
+        "Pierwszy tydzień treningów lżej",
+        "Po przerwie zacznij od obciążeń o około 10–20% mniejszych niż przed świętami i zrób trochę mniej serii. Już po tygodniu–dwóch wrócisz do swoich wyników, a unikniesz przeciążenia i bolesnych zakwasów, które zniechęcają na starcie."
+      ],
+      [
+        "Ruch poza siłownią",
+        "Codzienne spacery to najprostszy sposób, żeby zwiększyć wydatek energetyczny bez obciążania organizmu. Postaw sobie realny cel kroków na dzień i trzymaj się go przez cały styczeń – to często daje więcej niż dodatkowy trening."
+      ],
+      [
+        "Plan na nowy rok",
+        "Jeśli chcesz, żeby powrót do formy był czymś więcej niż zrywem na dwa tygodnie, umów się na trening w FitLife w Zamościu albo wybierz prowadzenie online. Ustalimy cel na najbliższe miesiące i plan, który zmieści się w Twoim grafiku."
+      ]
+    ],
+    "related": [
+      11,
+      2,
+      6
+    ],
+    "image": "contact",
+    "date": "2026-12-20"
+  },
+  {
+    "slug": "blog/plan-treningowy-dla-poczatkujacych",
+    "title": "Plan treningowy dla początkujących – pierwsze 4 tygodnie",
+    "label": "Plan na start",
+    "description": "Przykładowy plan treningowy na siłownię dla początkujących: trening całego ciała 3 razy w tygodniu, ćwiczenia, serie i progresja na pierwszy miesiąc.",
+    "lead": "Poniżej znajdziesz prosty plan, od którego możesz zacząć samodzielnie. To dwa treningi całego ciała – A i B – wykonywane na zmianę trzy razy w tygodniu, np. w poniedziałek, środę i piątek. Plan jest ogólny: jeśli masz kontuzje, choroby lub nie jesteś pewny techniki, skonsultuj go wcześniej z trenerem.",
+    "blocks": [
+      [
+        "Trening A",
+        "Przysiad z hantlą przy klatce (goblet), wyciskanie hantli na ławce, wiosłowanie na maszynie lub hantlą, wypychanie nóg na suwnicy, plank. Każde ćwiczenie wykonaj w 3 seriach po 8–12 powtórzeń, a plank w 3 seriach po 20–30 sekund. Przerwy między seriami: około 1,5–2 minuty."
+      ],
+      [
+        "Trening B",
+        "Martwy ciąg rumuński z hantlami, ściąganie drążka wyciągu górnego, wyciskanie hantli nad głowę na siedząco, wykroki w miejscu, noszenie hantli (spacer farmera). Serie i powtórzenia jak w treningu A; spacer farmera wykonuj na odcinku około 20–30 metrów."
+      ],
+      [
+        "Jak rozpisać tydzień?",
+        "W pierwszym tygodniu robisz A–B–A, w drugim B–A–B i tak dalej. Dzięki temu każdą partię mięśni ćwiczysz kilka razy w tygodniu, a pojedynczy trening trwa około 45–60 minut razem z rozgrzewką."
+      ],
+      [
+        "Progresja przez 4 tygodnie",
+        "Gdy w danym ćwiczeniu zrobisz we wszystkich seriach górną granicę powtórzeń (12) z dobrą techniką, na kolejnym treningu zwiększ ciężar o najmniejszy możliwy krok. W tygodniach 1–2 skup się na technice, w tygodniach 3–4 na stopniowym dokładaniu obciążenia. Każdy trening zapisuj."
+      ],
+      [
+        "Rozgrzewka i bezpieczeństwo",
+        "Przed treningiem zrób 5–10 minut lekkiego cardio, a potem 1–2 lekkie serie pierwszego ćwiczenia. Jeśli któryś ruch powoduje ból (a nie zwykłe zmęczenie mięśni), przerwij go i skonsultuj technikę. Jeżeli chcesz, żebym sprawdził Twoje wykonanie, wystarczy jeden trening personalny w FitLife w Zamościu."
+      ]
+    ],
+    "related": [
+      11,
+      9,
+      1
+    ],
+    "image": "aboutSecond",
+    "date": "2026-12-20"
   }
 ];

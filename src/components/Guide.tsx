@@ -21,15 +21,20 @@ export function guideMetadata(i: number): Metadata {
     twitter: { card: "summary_large_image", title, description: g.description, images: [picture] } };
 }
 
+const MONTHS = ["stycznia","lutego","marca","kwietnia","maja","czerwca","lipca","sierpnia","września","października","listopada","grudnia"];
+const plDate = (d: string) => { const [y, m, day] = d.split("-").map(Number); return `${day} ${MONTHS[m - 1]} ${y}`; };
+
 export default function Guide({ index }: { index: number }) {
   const g = guides[index], photo = images[g.image];
+  const date = g.date ?? "2026-12-14";
+  const articles = guides.filter(x => x.slug.startsWith("blog/")).sort((a, b) => (b.date ?? "2026-12-14").localeCompare(a.date ?? "2026-12-14"));
   const url = site.url + "/" + g.slug + "/";
   const article = g.slug.startsWith("blog/");
   const trail = [{ name: site.name, item: site.url + "/" }, ...(article ? [{ name: "Poradnik", item: site.url + "/blog/" }] : []), { name: g.title, item: url }];
   const schema = { "@context": "https://schema.org", "@graph": [
     { "@type": "BreadcrumbList", itemListElement: trail.map((e,i) => ({ "@type":"ListItem", position:i+1, ...e })) },
     { "@type": article ? "BlogPosting" : "WebPage", "@id":url+"#page", isPartOf:{"@id":site.url+"/#website"}, url, name:g.title, description:g.description, inLanguage:"pl-PL", image:site.url+photo.src,
-      ...(article ? { headline:g.title, datePublished:"2026-12-14", author:{"@type":"Person", "@id":site.url+"/#kacper", name:site.name, url:site.url+"/o-mnie/"} } : {}) }
+      ...(article ? { headline:g.title, datePublished:date, author:{"@type":"Person", "@id":site.url+"/#kacper", name:site.name, url:site.url+"/o-mnie/"} } : {}) }
   ] };
   return <main id="main" className="bg-ink text-bone">
     <script type="application/ld+json" dangerouslySetInnerHTML={{__html: JSON.stringify(schema).replace(/</g,"\\u003c")}} />
@@ -38,7 +43,7 @@ export default function Guide({ index }: { index: number }) {
         <div className="min-w-0">
           <div className="mb-7 flex flex-wrap gap-3 text-sm text-sage"><a href="/">Strona główna</a><span>/</span>{article ? <a href="/blog/">Poradnik</a> : <span>{g.label}</span>}</div>
           <h1 className="text-balance text-[clamp(2.5rem,7vw,5.75rem)] leading-[1.03] tracking-[.018em] [font-family:var(--font-bebas)]">{g.title}</h1>
-          {article && <p className="mt-5 text-sm text-sage"><a href="/o-mnie/">{site.name}</a> · 14 grudnia 2026</p>}
+          {article && <p className="mt-5 text-sm text-sage"><a href="/o-mnie/">{site.name}</a> · {plDate(date)}</p>}
           <p className="mt-7 max-w-xl text-lg leading-relaxed text-bone/85">{g.lead}</p>
           {!article && g.slug !== "blog" && <a className="btn btn-sage mt-8" href="/#kontakt">Zapytaj o współpracę <ArrowUpRight size={18}/></a>}
         </div>
@@ -70,7 +75,7 @@ export default function Guide({ index }: { index: number }) {
     </article>
     <section className="container-x py-16">
       <h2 className="eyebrow mb-7 text-sage">{g.slug==="blog"?"Artykuły":"Zobacz również"}</h2>
-      <div className={"grid gap-px border border-sage/20 bg-sage/20 "+(g.slug==="blog"?"md:grid-cols-2":"md:grid-cols-3")}>{(g.slug==="blog"?g.related.slice(0,2):g.related).map(n=>guides[n]).map(p=>
+      <div className={"grid gap-px border border-sage/20 bg-sage/20 "+(g.slug==="blog"?"md:grid-cols-2":"md:grid-cols-3")}>{(g.slug==="blog"?articles:g.related.map(n=>guides[n])).map(p=>
         <a href={"/"+p.slug+"/"} key={p.slug} className="block bg-graphite p-7 transition-colors hover:bg-graphite-2">
           <ArrowUpRight className="mb-6 text-sage"/><h3 className="text-3xl leading-tight [font-family:var(--font-bebas)]">{p.title}</h3>
           <p className="mt-3 leading-relaxed text-muted">{p.description}</p>
