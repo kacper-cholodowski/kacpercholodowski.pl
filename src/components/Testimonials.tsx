@@ -19,7 +19,7 @@ function GoogleMark({ className = "h-4 w-4" }: { className?: string }) {
 
 function Stars({ className = "h-3.5 w-3.5" }: { className?: string }) {
   return (
-    <span className="flex gap-0.5 text-[#f4b740]" aria-label="5 na 5 gwiazdek">
+    <span role="img" className="flex gap-0.5 text-[#f4b740]" aria-label="5 na 5 gwiazdek">
       {[0, 1, 2, 3, 4].map((i) => (
         <Star key={i} className={`${className} fill-current`} strokeWidth={0} aria-hidden />
       ))}
@@ -63,6 +63,10 @@ export default function Testimonials() {
   const track = useRef<HTMLUListElement>(null);
   const [page, setPage] = useState(0);
   const [pages, setPages] = useState(1);
+  // Przyciąganie kart (scroll-snap) włączamy dopiero po pierwszym dotyku/przewinięciu.
+  // Włączone od razu sprawia, że Chrome uznaje stronę za przewiniętą i Google nie mierzy LCP.
+  const [snap, setSnap] = useState(false);
+  const enableSnap = () => setSnap(true);
 
   useEffect(() => {
     const el = track.current;
@@ -98,6 +102,7 @@ export default function Testimonials() {
   const scroll = (dir: 1 | -1) => {
     const el = track.current;
     if (!el) return;
+    setSnap(true);
     const card = el.querySelector("li");
     el.scrollBy({ left: dir * ((card?.clientWidth ?? 320) + 16), behavior: "smooth" });
   };
@@ -129,7 +134,11 @@ export default function Testimonials() {
         <ul
           ref={track}
           aria-label="Opinie podopiecznych"
-          className="no-scrollbar mt-14 flex snap-x snap-mandatory gap-4 overflow-x-auto scroll-smooth px-5 pb-2 sm:px-8 lg:px-[max(3rem,calc((100vw_-_84rem)/2_+_3rem))]"
+          onPointerDown={enableSnap}
+          onTouchStart={enableSnap}
+          onWheel={enableSnap}
+          onFocus={enableSnap}
+          className={`no-scrollbar mt-14 flex ${snap ? "snap-x snap-mandatory" : ""} gap-4 overflow-x-auto scroll-smooth px-5 pb-2 sm:px-8 lg:px-[max(3rem,calc((100vw_-_84rem)/2_+_3rem))]`}
         >
           {testimonials.map((t) => (
             <li key={t.name} className="w-[86%] shrink-0 snap-start sm:w-[24rem]">

@@ -64,7 +64,7 @@ export default function Navbar() {
         Przejdź do treści
       </a>
       <nav aria-label="Główna nawigacja" className="container-x flex h-[4.5rem] items-center justify-between gap-6 lg:h-[5.75rem]">
-        <a href={sectionHref("#top")} className="group flex items-center gap-3 text-bone" aria-label="Kacper Chołodowski – strona główna">
+        <a href={sectionHref("#top")} className="group flex items-center gap-3 text-bone" aria-label="KC. Kacper Chołodowski – strona główna">
           <Brand />
         </a>
 

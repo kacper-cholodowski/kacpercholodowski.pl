@@ -5,7 +5,7 @@
  *  Zdjęcia: wrzuć plik do /public/images/... i wpisz ścieżkę,
  *  np. "/images/trener/hero.jpg". Pusta ścieżka ("") = elegancki
  *  placeholder z opisem, co ma się tam znaleźć.
- *  Next.js sam zamieni zdjęcia na AVIF/WebP w odpowiednich rozmiarach.
+ *  Przy buildzie skrypt robi z nich lżejsze WebP w kilku rozmiarach.
  * ============================================================
  */
 
@@ -17,7 +17,7 @@ export const site = {
   url: (process.env.NEXT_PUBLIC_SITE_URL || "https://kacpercholodowski.pl").replace(/\/$/, ""),
   title: "Trener personalny w Zamościu | Kacper Chołodowski",
   description:
-    "Treningi personalne w FitLife w Zamościu i prowadzenie online. Sprawdź efekty podopiecznych, porównaj ceny i umów pierwszy trening z Kacprem Chołodowskim.",
+    "Trener personalny w Zamościu: treningi 1:1 w FitLife (Revia Park) i prowadzenie online. Zobacz efekty podopiecznych, ceny i umów pierwszy trening.",
   ogImage: "/og.jpg",
 
   city: "Zamość",
@@ -32,7 +32,8 @@ export const site = {
   google: {
     rating: "5,0",
     count: 25,
-    url: "https://www.google.com/maps/search/?api=1&query=Kacper+Cho%C5%82odowski+-+Trener+Personalny",
+    /** Profil Firmy w Google (stały link po numerze CID) */
+    url: "https://www.google.com/maps?cid=8508388342781472155",
   },
 
   /** Kontakt bezpośredni. Pusty e-mail/telefon = nie wyświetla się. */
@@ -212,8 +213,8 @@ export const results = [
 /** Galeria – zawsze „przed” po lewej, „po” po prawej. ratio = szerokość / wysokość jednego zdjęcia. */
 export type GalleryItem = { before: Img; after: Img; ratio: number; caption?: string };
 const g = (n: string, ratio: number, caption?: string): GalleryItem => ({
-  before: { src: `/images/metamorfozy/para-${n}-przed.jpg?v=2`, alt: `${caption ?? "Podopieczny"} – zdjęcie przed rozpoczęciem współpracy` },
-  after: { src: `/images/metamorfozy/para-${n}-po.jpg?v=2`, alt: `${caption ?? "Podopieczny"} – zdjęcie po współpracy` },
+  before: { src: `/images/metamorfozy/para-${n}-przed.jpg?v=2`, alt: `Metamorfoza podopiecznego${caption ? ` (${caption})` : ""} – sylwetka przed treningami z Kacprem Chołodowskim` },
+  after: { src: `/images/metamorfozy/para-${n}-po.jpg?v=2`, alt: `Metamorfoza podopiecznego${caption ? ` (${caption})` : ""} – sylwetka po współpracy z trenerem personalnym` },
   ratio,
   caption,
 });

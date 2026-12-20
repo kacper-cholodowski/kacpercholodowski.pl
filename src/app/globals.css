@@ -207,7 +207,7 @@
 }
 
 /* Zachowaj firmowy krój w monogramie i na ekranach aplikacji. */
-:is(h1,h2,h3).font-display, :is(h1,h2,h3).font-display > button,
+:is(h1,h2,h3).font-display, :is(h1,h2,h3).font-display > button, .kc-hero .kc-name.font-display,
 main dt.font-display, #wspolpraca article p.font-display {
   font-family: var(--font-bebas), sans-serif;
   font-weight: 400;
@@ -247,9 +247,9 @@ nav a:not([aria-label]) { font-weight: 600; font-size: .94rem; }
 @media (prefers-reduced-motion: no-preference) {
   .kc-hero { --kc-ease: cubic-bezier(.2,.8,.25,1); }
   .kc-portrait img { animation: kc-focus 1.65s var(--kc-ease) backwards; transform-origin: 50% 29%; }
-  .kc-copy > .eyebrow { animation: kc-rise .6s var(--kc-ease) backwards; }
+  .kc-eyebrow { animation: kc-rise .6s var(--kc-ease) backwards; }
   .kc-word { animation: kc-enter .82s var(--kc-ease) .06s backwards; }
-  #hero-title > span + span .kc-word { animation-delay: .16s; }
+  .kc-name > span:last-child .kc-word { animation-delay: .16s; }
   .kc-details > * { animation: kc-rise .72s var(--kc-ease) .25s backwards; }
   .kc-details > :nth-child(2) { animation-delay: .34s; }
   .kc-details > :last-child { animation-delay: .43s; }

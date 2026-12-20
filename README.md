@@ -29,7 +29,7 @@ Wszystkie treści, zdjęcia, ceny, metamorfozy i opinie są w **jednym pliku: `s
 | Dane do polityki prywatności i regulaminu | `site.legal` | – |
 | Obrazek do udostępnień (1200×630) | `site.ogImage` | `public/og.jpg` |
 
-Zdjęcia możesz wrzucać jako JPG/PNG – Next.js sam serwuje je jako AVIF/WebP w rozmiarze dopasowanym do ekranu. Pusta ścieżka (`src: ""`) pokazuje placeholder z opisem, co ma się tam znaleźć.
+Zdjęcia możesz wrzucać jako JPG/PNG. Przy każdym buildzie skrypt `scripts/optimize-images.mjs` robi z nich lżejsze pliki WebP w kilku szerokościach (folder `public/img/`, nie trafia do repozytorium), a przeglądarka pobiera rozmiar dopasowany do ekranu. Pusta ścieżka (`src: ""`) pokazuje placeholder z opisem, co ma się tam znaleźć.
 
 **Zalecane proporcje:** hero – pionowe, min. 1600 px wysokości; O mnie – 4:5 i 3:4; metamorfozy – oba zdjęcia w tych samych proporcjach i kadrze (najlepiej 4:5); ekrany aplikacji – zrzuty z telefonu.
 
@@ -81,6 +81,16 @@ z jednego IP, sprawdzanie domeny źródłowej, wysyłka przez uwierzytelniony SM
 - `sitemap.xml` i `robots.txt` generowane automatycznie
 - Semantyczny HTML, jeden H1, poprawna hierarchia nagłówków
 - Frazy lokalne wplecione w treść naturalnie (Zamość, online, redukcja, masa mięśniowa)
+- H1 strony głównej zawiera frazę „Trener personalny Zamość” (wygląd bez zmian)
+- Nazwa firmy w danych strukturalnych = nazwa Profilu Firmy w Google („Kacper Chołodowski - Trener Personalny”)
+- Daty zmian w `sitemap.xml` (`UPDATED` w `src/app/sitemap.ts`, `date` przy wpisach bloga)
+- Karuzela opinii włącza przyciąganie kart (scroll-snap) dopiero po dotknięciu – włączone od razu psuło pomiar LCP w Google PageSpeed
+- Stary adres `/trener-personalny-zamosc/` przekierowuje (301) na `/fitlife-zamosc/`
+
+### Nowy wpis na blogu
+
+Dopisz obiekt na końcu `src/content/guides.ts` (ze `slug: "blog/..."` i `date`) i dodaj plik
+`src/app/blog/<slug>/page.tsx` jak przy innych wpisach. Lista na `/blog/` i sitemap zaktualizują się same.
 
 Po publikacji: dodaj stronę do Google Search Console (prześlij sitemapę) i podlinkuj ją w profilu Google Firmy, na Instagramie i Facebooku – to dla lokalnego SEO daje najwięcej.
 

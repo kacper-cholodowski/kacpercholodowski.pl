@@ -248,7 +248,7 @@ function Phones() {
           </motion.div>
         ))}
       </div>
-      <div className="relative mt-2 grid grid-cols-3 text-center text-[0.6rem] font-semibold uppercase tracking-[0.2em] text-ink/45">
+      <div className="relative mt-2 grid grid-cols-3 text-center text-[0.6rem] font-semibold uppercase tracking-[0.2em] text-ink/65">
         <span>Dieta</span>
         <span>Trening</span>
         <span>Pomiary</span>

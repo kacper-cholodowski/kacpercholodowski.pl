@@ -8,7 +8,7 @@ import Gallery from "./Gallery";
 export function guideMetadata(i: number): Metadata {
   const g = guides[i];
   const titles: Record<string, string> = {
-    "trener-personalny-zamosc": "FitLife Zamość – dojazd i zapisy na trening",
+    "fitlife-zamosc": "FitLife Zamość – dojazd i zapisy na trening",
     "prowadzenie-online": "Prowadzenie online – trening i żywienie",
     "o-mnie": "O mnie – trener personalny w Zamościu",
     "blog": "Poradnik treningowy – trening siłowy i technika",
@@ -29,7 +29,7 @@ export default function Guide({ index }: { index: number }) {
   const schema = { "@context": "https://schema.org", "@graph": [
     { "@type": "BreadcrumbList", itemListElement: trail.map((e,i) => ({ "@type":"ListItem", position:i+1, ...e })) },
     { "@type": article ? "BlogPosting" : "WebPage", "@id":url+"#page", isPartOf:{"@id":site.url+"/#website"}, url, name:g.title, description:g.description, inLanguage:"pl-PL", image:site.url+photo.src,
-      ...(article ? { headline:g.title, datePublished:"2026-12-14", author:{"@type":"Person", "@id":site.url+"/#kacper", name:site.name, url:site.url+"/o-mnie/"} } : {}) }
+      ...(article ? { headline:g.title, datePublished:g.date ?? "2026-12-14", dateModified:g.date ?? "2026-12-14", author:{"@type":"Person", "@id":site.url+"/#kacper", name:site.name, url:site.url+"/o-mnie/"} } : {}) }
   ] };
   return <main id="main" className="bg-ink text-bone">
     <script type="application/ld+json" dangerouslySetInnerHTML={{__html: JSON.stringify(schema).replace(/</g,"\\u003c")}} />
@@ -38,7 +38,7 @@ export default function Guide({ index }: { index: number }) {
         <div className="min-w-0">
           <div className="mb-7 flex flex-wrap gap-3 text-sm text-sage"><a href="/">Strona główna</a><span>/</span>{article ? <a href="/blog/">Poradnik</a> : <span>{g.label}</span>}</div>
           <h1 className="text-balance text-[clamp(2.5rem,7vw,5.75rem)] leading-[1.03] tracking-[.018em] [font-family:var(--font-bebas)]">{g.title}</h1>
-          {article && <p className="mt-5 text-sm text-sage"><a href="/o-mnie/">{site.name}</a> · 14 grudnia 2026</p>}
+          {article && <p className="mt-5 text-sm text-sage"><a href="/o-mnie/">{site.name}</a> · {new Date((g.date ?? "2026-12-14") + "T12:00:00").toLocaleDateString("pl-PL", { day: "numeric", month: "long", year: "numeric" })}</p>}
           <p className="mt-7 max-w-xl text-lg leading-relaxed text-bone/85">{g.lead}</p>
           {!article && g.slug !== "blog" && <a className="btn btn-sage mt-8" href="/#kontakt">Zapytaj o współpracę <ArrowUpRight size={18}/></a>}
         </div>
@@ -60,7 +60,7 @@ export default function Guide({ index }: { index: number }) {
             <p className="mt-3 text-lg leading-[1.75]">{body}</p>
           </section>)}
           <div className="flex flex-wrap gap-6 font-semibold text-forest underline underline-offset-4">
-            {g.slug==="trener-personalny-zamosc" && <><a href={site.mapsUrl}>Wyznacz trasę do FitLife</a><a href={site.booking}>Kalendarz podopiecznych</a></>}
+            {g.slug==="fitlife-zamosc" && <><a href={site.mapsUrl}>Wyznacz trasę do FitLife</a><a href={site.booking}>Kalendarz podopiecznych</a></>}
             {g.slug==="cennik" && <a href="/regulamin/">Zasady rezerwacji i odwołań</a>}
             {["prowadzenie-online","cennik","o-mnie","odchudzanie-zamosc"].includes(g.slug) && <a href={site.social.bodyproject}>Zobacz BodyProject.app</a>}
             <a href={"tel:"+site.phoneIntl}>Zadzwoń · {site.phone}</a>
@@ -70,7 +70,7 @@ export default function Guide({ index }: { index: number }) {
     </article>
     <section className="container-x py-16">
       <h2 className="eyebrow mb-7 text-sage">{g.slug==="blog"?"Artykuły":"Zobacz również"}</h2>
-      <div className={"grid gap-px border border-sage/20 bg-sage/20 "+(g.slug==="blog"?"md:grid-cols-2":"md:grid-cols-3")}>{(g.slug==="blog"?g.related.slice(0,2):g.related).map(n=>guides[n]).map(p=>
+      <div className={"grid gap-px border border-sage/20 bg-sage/20 "+(g.slug==="blog"?"md:grid-cols-2":"md:grid-cols-3")}>{(g.slug==="blog"?guides.filter(x=>x.slug.startsWith("blog/")).sort((a,b)=>(b.date??"").localeCompare(a.date??"")):g.related.map(n=>guides[n])).map(p=>
         <a href={"/"+p.slug+"/"} key={p.slug} className="block bg-graphite p-7 transition-colors hover:bg-graphite-2">
           <ArrowUpRight className="mb-6 text-sage"/><h3 className="text-3xl leading-tight [font-family:var(--font-bebas)]">{p.title}</h3>
           <p className="mt-3 leading-relaxed text-muted">{p.description}</p>

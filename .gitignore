@@ -7,3 +7,5 @@ out
 *.tsbuildinfo
 .DS_Store
 kontakt-config.php
+# zdjęcia generowane przy buildzie (scripts/optimize-images.mjs)
+public/img

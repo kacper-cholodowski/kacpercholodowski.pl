@@ -1,12 +1,14 @@
 export type Guide = {
   slug: string; title: string; label: string; description: string; lead: string;
   blocks: string[][]; related: number[]; image: "hero" | "contact" | "aboutMain" | "aboutSecond";
+  /** Data publikacji wpisu na blogu (RRRR-MM-DD) */
+  date?: string;
 };
 
 export const guides: Guide[] = [
   {
-    "slug": "trener-personalny-zamosc",
-    "title": "Trener personalny w Zamościu",
+    "slug": "fitlife-zamosc",
+    "title": "Treningi w FitLife Zamość",
     "label": "Gdzie trenujemy",
     "description": "FitLife, Revia Park, ul. Lubelska 40 w Zamościu. Sprawdź dojazd do klubu, przygotowanie do pierwszego treningu i zasady rezerwacji kolejnych spotkań.",
     "lead": "Treningi stacjonarne prowadzę w klubie FitLife w Revia Park przy ul. Lubelskiej 40 w Zamościu. Termin pierwszego spotkania ustalamy bezpośrednio – wystarczy, że w wiadomości wskażesz dni oraz przedziały godzinowe, które najlepiej pasują do Twojego harmonogramu.",
@@ -223,6 +225,7 @@ export const guides: Guide[] = [
   },
   {
     "slug": "blog/pierwszy-trening-personalny",
+    "date": "2026-12-14",
     "title": "Jak wygląda pierwszy trening personalny?",
     "label": "Pierwszy trening",
     "description": "Co zabrać do klubu FitLife w Zamościu, jakie informacje przekazać trenerowi przed rozpoczęciem współpracy oraz co warto zanotować po pierwszej jednostce treningowej.",
@@ -258,6 +261,7 @@ export const guides: Guide[] = [
   },
   {
     "slug": "blog/trener-czy-samodzielnie",
+    "date": "2026-12-14",
     "title": "Trening z trenerem czy samodzielnie?",
     "label": "Jak wybrać współpracę",
     "description": "Pojedyncza konsultacja, regularne treningi w Zamościu czy prowadzenie online? Porównanie trzech modeli współpracy oraz ich kosztów przed podjęciem decyzji.",
@@ -288,6 +292,82 @@ export const guides: Guide[] = [
       1,
       6,
       4
+    ],
+    "image": "hero"
+  },
+  {
+    "slug": "blog/ile-kosztuje-trener-personalny-zamosc",
+    "date": "2026-12-20",
+    "title": "Ile kosztuje trener personalny w Zamościu?",
+    "label": "Ceny treningów",
+    "description": "Ile zapłacisz za trening personalny w Zamościu, ile za pakiet, a ile za prowadzenie online? Konkretne ceny i podpowiedź, co wybrać na start.",
+    "lead": "To jedno z pierwszych pytań, jakie dostaję. I dobrze – zanim zaczniesz, chcesz wiedzieć, ile to kosztuje. Poniżej masz moje ceny i krótko piszę, co za nie dostajesz.",
+    "blocks": [
+      [
+        "Pojedynczy trening – 150 zł",
+        "Trening trwa 60 minut. Spotykamy się w FitLife w Revia Park przy ul. Lubelskiej 40. To dobra opcja na start albo gdy chcesz poprawić technikę jednego ćwiczenia. Na miejscu sprawdzam, jak się ruszasz, poprawiam błędy i mówię, co robić dalej."
+      ],
+      [
+        "Stała współpraca – 120 zł za trening",
+        "Jeśli trenujemy regularnie, jeden trening kosztuje 120 zł. Cztery spotkania to 480 zł. Oszczędzasz 30 zł na każdym treningu. Zapisuję Twoje ciężary i powtórzenia, więc z tygodnia na tydzień widzimy postęp."
+      ],
+      [
+        "Prowadzenie online – 349 zł miesięcznie",
+        "Nie musisz być w Zamościu. Dostajesz plan treningowy i jadłospis w aplikacji BodyProject. Co tydzień wysyłasz raport, a ja poprawiam plan. To dobra opcja, jeśli znasz już siłownię, ale brakuje Ci planu i kontroli."
+      ],
+      [
+        "Czy karnet na siłownię jest w cenie?",
+        "Nie. Cena dotyczy mojej pracy. Do FitLife wchodzisz na własny karnet albo kartę sportową. Jeśli nie wiesz, co wybrać, zapytaj mnie przed pierwszym treningiem."
+      ],
+      [
+        "Co wybrać na start?",
+        "Jeśli dopiero zaczynasz, umów jeden trening. Zobaczysz, jak pracuję, a ja zobaczę, od czego zacząć. Potem sam zdecydujesz, czy chcesz trenować regularnie, czy wolisz prowadzenie online."
+      ]
+    ],
+    "related": [
+      4,
+      1,
+      6
+    ],
+    "image": "contact"
+  },
+  {
+    "slug": "blog/ile-razy-w-tygodniu-trenowac",
+    "date": "2026-12-20",
+    "title": "Ile razy w tygodniu trenować, żeby były efekty?",
+    "label": "Ile treningów w tygodniu",
+    "description": "Dwa, trzy czy pięć treningów w tygodniu? Prosto wyjaśniam, ile trenować na start, przy redukcji i przy budowie mięśni, i dlaczego regularność jest ważniejsza niż liczba.",
+    "lead": "Wiele osób zaczyna od pięciu treningów w tygodniu. Po miesiącu nie ma siły ani czasu i rzuca wszystko. Lepiej zacząć od mniej i trzymać się planu. Poniżej piszę, ile trenować w zależności od celu.",
+    "blocks": [
+      [
+        "Na start: 2–3 treningi",
+        "Jeśli dopiero zaczynasz, 2–3 treningi w tygodniu w zupełności wystarczą. Ćwiczysz całe ciało na każdym treningu. Uczysz się techniki i dajesz mięśniom czas na regenerację. Ważne, żeby między treningami był przynajmniej jeden dzień przerwy."
+      ],
+      [
+        "Redukcja: trening plus dieta",
+        "Przy redukcji najważniejsza jest dieta. Trening siłowy 2–4 razy w tygodniu pomaga zachować mięśnie, kiedy chudniesz. Do tego dużo ruchu na co dzień, np. spacery. Więcej treningów nie zastąpi dobrze ustawionej diety."
+      ],
+      [
+        "Budowa mięśni: 3–5 treningów",
+        "Gdy już znasz technikę i chcesz budować sylwetkę, możesz trenować 3–5 razy w tygodniu. Wtedy zwykle dzielimy partie mięśni na różne dni. Liczy się to, żeby każdą partię ćwiczyć mniej więcej dwa razy w tygodniu i stopniowo zwiększać ciężar."
+      ],
+      [
+        "Regularność jest ważniejsza niż liczba",
+        "Trzy treningi co tydzień przez pół roku dadzą więcej niż pięć treningów przez trzy tygodnie. Wybierz liczbę, którą dasz radę utrzymać przy pracy i obowiązkach. Jeśli masz pracę zmianową, ustalamy plan pod Twój grafik."
+      ],
+      [
+        "Odpoczynek też jest częścią planu",
+        "Mięśnie rosną, kiedy odpoczywasz. Zadbaj o sen i nie trenuj ciężko tej samej partii dzień po dniu. Jeśli czujesz, że siła spada z treningu na trening, to znak, że potrzebujesz więcej odpoczynku."
+      ],
+      [
+        "Nie wiesz, ile trenować?",
+        "Napisz do mnie. Na pierwszym treningu w FitLife w Zamościu ustalimy, ile razy w tygodniu realnie możesz ćwiczyć, i ułożymy plan pod Twój cel. Jeśli nie jesteś z Zamościa, możemy współpracować online."
+      ]
+    ],
+    "related": [
+      1,
+      2,
+      6
     ],
     "image": "hero"
   }

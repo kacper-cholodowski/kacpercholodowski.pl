@@ -16,7 +16,7 @@ export default function Footer() {
     <footer className="border-t border-bone/[0.08] bg-ink pb-28 pt-16 text-bone lg:pb-10">
       <div className="container-x">
         <div className="flex flex-col gap-10 sm:flex-row sm:items-center sm:justify-between">
-          <a href={sectionHref("#top")} aria-label="Kacper Chołodowski – na górę strony"><Brand /></a>
+          <a href={sectionHref("#top")} aria-label="KC. Kacper Chołodowski – na górę strony"><Brand /></a>
           <p className="text-[0.78rem] leading-relaxed text-muted">Trener personalny w Zamościu<br />{site.gym} · {site.gymPlace}, ul. {site.streetAddress}</p>
           <a href={sectionHref("#top")} className="eyebrow group flex items-center gap-3 !text-[0.6rem] hover:text-sage">
             Wróć na górę <ArrowUpRight className="h-4 w-4 -rotate-45 transition-transform duration-500 group-hover:-translate-y-1" strokeWidth={1.8} />
@@ -43,7 +43,7 @@ export default function Footer() {
           </ul>
         </nav>
 
-        <div className="mt-10 flex flex-col gap-4 border-t border-bone/[0.08] pt-7 text-[0.68rem] text-bone/40 sm:flex-row sm:items-center sm:justify-between">
+        <div className="mt-10 flex flex-col gap-4 border-t border-bone/[0.08] pt-7 text-[0.68rem] text-bone/60 sm:flex-row sm:items-center sm:justify-between">
           <p>© {year} Kacper Chołodowski. Wszelkie prawa zastrzeżone.</p>
           <div className="flex gap-6">
             <a href="/polityka-prywatnosci/" className="hover:text-bone">Polityka prywatności</a>

@@ -19,6 +19,9 @@ ErrorDocument 404 /404.html
   # Osobiste linki rezerwacji: kacpercholodowski.pl/r#kod (część po # przeglądarka przenosi sama)
   RewriteRule ^r/?$ https://moj-kalendarz.kacperch022.workers.dev/r [R=302,L]
 
+  # Stary adres podstrony (grudzień 2026) -> nowy
+  RewriteRule ^trener-personalny-zamosc/?$ https://kacpercholodowski.pl/fitlife-zamosc/ [R=301,L]
+
   # /regulamin -> /regulamin/
   RewriteCond %{REQUEST_FILENAME} !-f
   RewriteCond %{REQUEST_URI} !\.[a-z0-9]+$ [NC]

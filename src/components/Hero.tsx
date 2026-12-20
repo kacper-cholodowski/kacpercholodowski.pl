@@ -77,30 +77,31 @@ export default function Hero() {
       <div aria-hidden className="absolute inset-x-0 bottom-0 -z-10 h-48 bg-gradient-to-t from-ink to-transparent" />
 
       <div className="kc-copy container-x flex flex-1 flex-col justify-end pb-32 pt-32 lg:justify-center lg:pb-28 lg:pt-44">
-        <p
-          className="eyebrow flex flex-wrap items-center gap-x-3 gap-y-1 !text-[0.62rem] text-sage"
-        >
-          <span className="relative mr-1 flex h-1.5 w-1.5">
-            <span className="relative inline-flex h-1.5 w-1.5 rounded-full bg-sage" />
-          </span>
-          {hero.eyebrow.map((item, i) => (
-            <span key={item} className="flex items-center gap-3">
-              {i > 0 && <span aria-hidden className="text-bone/35">/</span>}
-              {item}
+        {/* H1 zawiera frazę „Trener personalny Zamość” (dla Google) – wygląd bez zmian */}
+        <h1 id="hero-title" className="font-normal">
+          <span className="kc-eyebrow eyebrow flex flex-wrap items-center gap-x-3 gap-y-1 !text-[0.62rem] text-sage">
+            <span aria-hidden className="relative mr-1 flex h-1.5 w-1.5">
+              <span className="relative inline-flex h-1.5 w-1.5 rounded-full bg-sage" />
             </span>
-          ))}
-        </p>
-
-        <h1 id="hero-title" aria-label="Kacper Chołodowski – trener personalny w Zamościu" className="mt-7 font-display font-normal uppercase leading-[1.02] tracking-[0.015em]">
-          {["Kacper", "Chołodowski"].map((word) => (
-            <span key={word} className="block overflow-hidden pb-[0.04em]">
-              <span
-                className="kc-word block text-[clamp(2.9rem,15.5vw,5.6rem)] sm:text-[clamp(5rem,12vw,6.6rem)] lg:text-[clamp(5.5rem,8.8vw,8.5rem)]"
-              >
-                {word}
+            {hero.eyebrow.map((item, i) => (
+              <span key={item} className="flex items-center gap-3">
+                {i > 0 && <span aria-hidden className="text-bone/35">/ </span>}
+                {item}{" "}
               </span>
-            </span>
-          ))}
+            ))}
+          </span>{" "}
+          <span className="kc-name mt-7 block font-display font-normal uppercase leading-[1.02] tracking-[0.015em]">
+            <span className="sr-only">– </span>
+            {["Kacper", "Chołodowski"].map((word) => (
+              <span key={word} className="block overflow-hidden pb-[0.04em]">
+                <span
+                  className="kc-word block text-[clamp(2.9rem,15.5vw,5.6rem)] sm:text-[clamp(5rem,12vw,6.6rem)] lg:text-[clamp(5.5rem,8.8vw,8.5rem)]"
+                >
+                  {word}{" "}
+                </span>
+              </span>
+            ))}
+          </span>
         </h1>
 
         <div

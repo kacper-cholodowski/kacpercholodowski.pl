@@ -62,7 +62,7 @@ export default function About() {
               <p className="mt-3 text-[0.72rem] leading-snug text-ink/70">doświadczenia</p>
             </motion.div>
           </motion.div>
-          <p className="eyebrow mt-5 max-w-[50%] !text-[0.54rem] leading-relaxed text-ink/45">{about.caption}</p>
+          <p className="eyebrow mt-5 max-w-[50%] !text-[0.54rem] leading-relaxed text-ink/65">{about.caption}</p>
         </div>
 
         <div className="lg:col-span-6 lg:col-start-7">

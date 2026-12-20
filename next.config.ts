@@ -7,9 +7,12 @@ const nextConfig: NextConfig = {
   trailingSlash: true,
   poweredByHeader: false,
   images: {
-    // Zdjęcia są już przygotowane w rozsądnych rozmiarach; na hostingu bez Node.js
-    // Next nie może ich optymalizować w locie.
-    unoptimized: true,
+    // Hostido nie ma Node.js, więc zdjęcia przygotowuje skrypt scripts/optimize-images.mjs
+    // (WebP w kilku szerokościach), a loader wybiera właściwy rozmiar.
+    loader: "custom",
+    loaderFile: "./src/lib/imageLoader.ts",
+    deviceSizes: [480, 828, 1200, 1920],
+    imageSizes: [256, 384, 640],
   },
 };
 
