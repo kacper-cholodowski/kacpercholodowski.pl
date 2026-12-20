@@ -27,6 +27,7 @@ export default function Photo({ image, label, className = "", sizes = "100vw", p
           fill
           sizes={sizes}
           priority={priority}
+          fetchPriority={priority ? "high" : undefined}
           className={`object-cover ${imgClassName}`}
         />
       ) : (
