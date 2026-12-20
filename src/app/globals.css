@@ -264,3 +264,13 @@ nav a:not([aria-label]) { font-weight: 600; font-size: .94rem; }
     .kc-copy { animation-name: kc-lift; }
   }
 }
+
+/* Mobile only: compact section spacing, without disabling any animations. */
+@media (max-width: 639px) {
+  main > :is(#dla-kogo, #metamorfozy, #wspolpraca, section[aria-labelledby="process-title"], #bodyproject, #opinie, #faq, #kontakt) {
+    padding-block: 3.5rem;
+  }
+  main > #o-mnie { padding-top: 3.5rem; padding-bottom: 3rem; }
+  main > section[aria-label="Zdjęcia z treningów"] { padding-bottom: 3.5rem; }
+  main > #kontakt { padding-bottom: max(5rem, calc(4rem + env(safe-area-inset-bottom))); }
+}

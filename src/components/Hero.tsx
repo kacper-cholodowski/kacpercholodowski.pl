@@ -29,7 +29,7 @@ export default function Hero() {
       copy.style.transform = "translate3d(0," + progress * -7 + "%,0)";
     };
     const schedule = () => {
-      if (!frame && !reduce.matches) frame = requestAnimationFrame(update);
+      if (!frame && !reduce.matches && (window.scrollY <= height || last !== 1)) frame = requestAnimationFrame(update);
     };
     const reset = () => {
       cancelAnimationFrame(frame);
@@ -76,7 +76,7 @@ export default function Hero() {
       <div aria-hidden className="absolute inset-0 -z-10 bg-[linear-gradient(to_top,#0A0E1C_10%,rgba(10,14,28,0.86)_45%,rgba(10,14,28,0.2)_100%)] lg:bg-[linear-gradient(to_right,#0A0E1C_42%,rgba(10,14,28,0.5)_58%,rgba(10,14,28,0)_78%)]" />
       <div aria-hidden className="absolute inset-x-0 bottom-0 -z-10 h-48 bg-gradient-to-t from-ink to-transparent" />
 
-      <div className="kc-copy container-x flex flex-1 flex-col justify-end pb-32 pt-32 lg:justify-center lg:pb-28 lg:pt-44">
+      <div className="kc-copy container-x flex flex-1 flex-col justify-end pb-12 pt-24 sm:pb-28 sm:pt-32 lg:justify-center lg:pb-28 lg:pt-44">
         <p
           className="eyebrow flex flex-wrap items-center gap-x-3 gap-y-1 !text-[0.62rem] text-sage"
         >
@@ -91,7 +91,7 @@ export default function Hero() {
           ))}
         </p>
 
-        <h1 id="hero-title" aria-label="Kacper Chołodowski – trener personalny w Zamościu" className="mt-7 font-display font-normal uppercase leading-[1.02] tracking-[0.015em]">
+        <h1 id="hero-title" aria-label="Kacper Chołodowski – trener personalny w Zamościu" className="mt-5 sm:mt-7 font-display font-normal uppercase leading-[1.02] tracking-[0.015em]">
           {["Kacper", "Chołodowski"].map((word) => (
             <span key={word} className="block overflow-hidden pb-[0.04em]">
               <span
@@ -106,10 +106,10 @@ export default function Hero() {
         <div
           className="kc-details max-w-[29rem]"
         >
-          <p className="mt-8 text-[1.3rem] font-medium tracking-[-0.02em] sm:text-[1.4rem]">{hero.subtitle}</p>
-          <p className="mt-4 text-[0.95rem] leading-[1.85] text-muted">{hero.text}</p>
+          <p className="mt-5 text-[1.15rem] font-medium tracking-[-0.02em] sm:mt-8 sm:text-[1.4rem]">{hero.subtitle}</p>
+          <p className="mt-3 text-[0.95rem] leading-[1.65] text-muted sm:mt-4 sm:leading-[1.85]">{hero.text}</p>
 
-          <div className="mt-9 flex flex-col items-start gap-6">
+          <div className="mt-6 flex flex-col items-start gap-4 sm:mt-9 sm:gap-6">
             <a href="#kontakt" className="btn btn-sage w-full sm:w-auto sm:min-w-[15rem]">
               Zapytaj o współpracę <ArrowUpRight className="h-4 w-4" strokeWidth={2} />
             </a>
